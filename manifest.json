@@ -1,5 +1,5 @@
 {
-    "version":  "1.002",
+    "version":  "1.003",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -13,6 +13,19 @@
 
                             ]
               },
+    "history":  [
+                    {
+                        "version":  "1.003",
+                        "notes":  {
+                                      "fixed":  [
+
+                                                ],
+                                      "added":  [
+
+                                                ]
+                                  }
+                    }
+                ],
     "package":  "update.zip",
-    "size":  13383961
+    "size":  13385081
 }
