@@ -1,0 +1,18 @@
+{
+    "version":  "1.004",
+    "support":  [
+                    "Microsoft Store",
+                    "Steam",
+                    "Resurge"
+                ],
+    "notes":  {
+                  "fixed":  [
+
+                            ],
+                  "added":  [
+
+                            ]
+              },
+    "package":  "update.zip",
+    "size":  12769725
+}
