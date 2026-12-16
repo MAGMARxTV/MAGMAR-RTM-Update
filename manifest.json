@@ -1,5 +1,5 @@
 {
-    "version":  "1.003",
+    "version":  "1.004",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,10 +10,91 @@
 
                             ],
                   "added":  [
-
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Neues Mod-Menü: BO2 Trickshot (öffnen: ADS + Nahkampf)",
+                                                 "en":  "New mod menu: BO2 Trickshot (open: ADS + melee)",
+                                                 "fr":  "Nouveau menu mod : BO2 Trickshot (ouvrir : visée + corps à corps)",
+                                                 "es":  "Nuevo menú de mods: BO2 Trickshot (abrir: apuntar + cuerpo a cuerpo)",
+                                                 "pt":  "Novo menu de mods: BO2 Trickshot (abrir: mira + corpo a corpo)",
+                                                 "it":  "Nuovo menu mod: BO2 Trickshot (apri: mira + corpo a corpo)",
+                                                 "ru":  "Новое мод-меню: BO2 Trickshot (открыть: прицел + ближний бой)",
+                                                 "tr":  "Yeni mod menüsü: BO2 Trickshot (açmak: nişan + bıçak)",
+                                                 "pl":  "Nowe menu modów: BO2 Trickshot (otwórz: celowanie + atak wręcz)",
+                                                 "ja":  "新しいMODメニュー: BO2 Trickshot（開く：ADS＋近接）",
+                                                 "zh":  "新模组菜单: BO2 Trickshot（打开：瞄准＋近战）",
+                                                 "ko":  "새 모드 메뉴: BO2 Trickshot (열기: 조준 + 근접)",
+                                                 "nl":  "Nieuw mod-menu: BO2 Trickshot (openen: richten + melee)"
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Das Tool sucht jetzt automatisch alle 15 Minuten nach Updates",
+                                                 "en":  "The tool now checks for updates automatically every 15 minutes",
+                                                 "fr":  "L\u0027outil recherche désormais les mises à jour automatiquement toutes les 15 minutes",
+                                                 "es":  "La herramienta ahora busca actualizaciones automáticamente cada 15 minutos",
+                                                 "pt":  "A ferramenta agora procura atualizações automaticamente a cada 15 minutos",
+                                                 "it":  "Il tool ora cerca aggiornamenti automaticamente ogni 15 minuti",
+                                                 "ru":  "Программа теперь автоматически проверяет обновления каждые 15 минут",
+                                                 "tr":  "Araç artık her 15 dakikada bir otomatik olarak güncellemeleri kontrol ediyor",
+                                                 "pl":  "Narzędzie teraz automatycznie sprawdza aktualizacje co 15 minut",
+                                                 "ja":  "ツールは15分ごとに自動でアップデートを確認するようになりました",
+                                                 "zh":  "工具现在每15分钟自动检查一次更新",
+                                                 "ko":  "툴이 이제 15분마다 자동으로 업데이트를 확인합니다",
+                                                 "nl":  "De tool zoekt nu automatisch elke 15 minuten naar updates"
+                                             }
+                                }
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.004",
+                        "notes":  {
+                                      "fixed":  [
+
+                                                ],
+                                      "added":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Neues Mod-Menü: BO2 Trickshot (öffnen: ADS + Nahkampf)",
+                                                                     "en":  "New mod menu: BO2 Trickshot (open: ADS + melee)",
+                                                                     "fr":  "Nouveau menu mod : BO2 Trickshot (ouvrir : visée + corps à corps)",
+                                                                     "es":  "Nuevo menú de mods: BO2 Trickshot (abrir: apuntar + cuerpo a cuerpo)",
+                                                                     "pt":  "Novo menu de mods: BO2 Trickshot (abrir: mira + corpo a corpo)",
+                                                                     "it":  "Nuovo menu mod: BO2 Trickshot (apri: mira + corpo a corpo)",
+                                                                     "ru":  "Новое мод-меню: BO2 Trickshot (открыть: прицел + ближний бой)",
+                                                                     "tr":  "Yeni mod menüsü: BO2 Trickshot (açmak: nişan + bıçak)",
+                                                                     "pl":  "Nowe menu modów: BO2 Trickshot (otwórz: celowanie + atak wręcz)",
+                                                                     "ja":  "新しいMODメニュー: BO2 Trickshot（開く：ADS＋近接）",
+                                                                     "zh":  "新模组菜单: BO2 Trickshot（打开：瞄准＋近战）",
+                                                                     "ko":  "새 모드 메뉴: BO2 Trickshot (열기: 조준 + 근접)",
+                                                                     "nl":  "Nieuw mod-menu: BO2 Trickshot (openen: richten + melee)"
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Das Tool sucht jetzt automatisch alle 15 Minuten nach Updates",
+                                                                     "en":  "The tool now checks for updates automatically every 15 minutes",
+                                                                     "fr":  "L\u0027outil recherche désormais les mises à jour automatiquement toutes les 15 minutes",
+                                                                     "es":  "La herramienta ahora busca actualizaciones automáticamente cada 15 minutos",
+                                                                     "pt":  "A ferramenta agora procura atualizações automaticamente a cada 15 minutos",
+                                                                     "it":  "Il tool ora cerca aggiornamenti automaticamente ogni 15 minuti",
+                                                                     "ru":  "Программа теперь автоматически проверяет обновления каждые 15 минут",
+                                                                     "tr":  "Araç artık her 15 dakikada bir otomatik olarak güncellemeleri kontrol ediyor",
+                                                                     "pl":  "Narzędzie teraz automatycznie sprawdza aktualizacje co 15 minut",
+                                                                     "ja":  "ツールは15分ごとに自動でアップデートを確認するようになりました",
+                                                                     "zh":  "工具现在每15分钟自动检查一次更新",
+                                                                     "ko":  "툴이 이제 15분마다 자동으로 업데이트를 확인합니다",
+                                                                     "nl":  "De tool zoekt nu automatisch elke 15 minuten naar updates"
+                                                                 }
+                                                    }
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.003",
                         "notes":  {
@@ -27,5 +108,5 @@
                     }
                 ],
     "package":  "update.zip",
-    "size":  13385081
+    "size":  13387839
 }
