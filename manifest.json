@@ -1,5 +1,5 @@
 {
-    "version":  "1.005",
+    "version":  "1.006",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,37 +10,19 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Konto: Knopf „Zurücksetzen“ (früher „De-Rank“) setzt jetzt sauber und dauerhaft zurück – wie der Clantag-Befehl „Neuanfang“ (Prestige 1–19).",
-                                                 "en":  "Account: the \"Reset\" button (formerly \"De-Rank\") now does a clean, permanent reset like the clantag \"Fresh Start\" command (prestige 1–19).",
-                                                 "es":  "Cuenta: el botón «Restablecer» (antes «De-Rank») ahora hace un restablecimiento limpio y permanente, como el comando de clantag «Nuevo comienzo» (prestigio 1–19).",
-                                                 "fr":  "Compte : le bouton « Réinitialiser » (anciennement « De-Rank ») effectue désormais une remise à zéro propre et durable, comme la commande de clantag « Nouveau départ » (prestige 1–19).",
-                                                 "pt":  "Conta: o botão \"Redefinir\" (antes \"De-Rank\") agora faz uma redefinição limpa e permanente, como o comando de clantag \"Novo começo\" (prestígio 1–19).",
-                                                 "it":  "Account: il pulsante «Ripristina» (prima «De-Rank») ora esegue un ripristino pulito e permanente, come il comando clantag «Nuovo inizio» (prestigio 1–19).",
-                                                 "ru":  "Аккаунт: кнопка «Сбросить» (ранее «De-Rank») теперь выполняет чистый и постоянный сброс, как команда clantag «Новый старт» (престиж 1–19).",
-                                                 "tr":  "Hesap: \"Sıfırla\" düğmesi (eskiden \"De-Rank\") artık clantag \"Yeni başlangıç\" komutu gibi temiz ve kalıcı bir sıfırlama yapıyor (prestij 1–19).",
-                                                 "pl":  "Konto: przycisk „Resetuj“ (dawniej „De-Rank“) wykonuje teraz czysty, trwały reset, jak polecenie clantag „Nowy początek“ (prestiż 1–19).",
-                                                 "ja":  "アカウント：「リセット」ボタン（旧「De-Rank」）が、クランタグの「新規スタート」コマンドと同じく、クリーンで恒久的なリセットを行うようになりました（プレステージ 1〜19）。",
-                                                 "zh":  "账户：“重置”按钮（原“De-Rank”）现在可进行干净、永久的重置，与战队标签的“全新开始”命令相同（声望 1–19）。",
-                                                 "ko":  "계정: \"재설정\" 버튼(이전 \"De-Rank\")이 이제 클랜태그 \"새 시작\" 명령처럼 깔끔하고 영구적인 초기화를 수행합니다 (프레스티지 1~19).",
-                                                 "nl":  "Account: de knop \"Resetten\" (voorheen \"De-Rank\") voert nu een schone, permanente reset uit, net als het clantag-commando \"Nieuwe start\" (prestige 1–19)."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Klassen: Aufsätze heißen jetzt wie im Spiel (z. B. „Vollmantelgeschoss“, „Reflexvisier“, „ACOG-Visier“), und fehlende Aufsätze (Reflexvisier, EOTech, ACOG, Zoom u. a.) wurden ergänzt.",
-                                                 "en":  "Classes: attachments are now named like in-game (e.g. \"FMJ\", \"Reflex Sight\", \"ACOG Scope\"), and missing attachments (Reflex, EOTech, ACOG, Zoom and more) were added.",
-                                                 "es":  "Clases: los accesorios ahora se llaman como en el juego (p. ej. «Blindaje», «Mira reflex», «Mira ACOG») y se añadieron los que faltaban (Mira reflex, EOTech, ACOG, Zoom, etc.).",
-                                                 "fr":  "Classes : les accessoires portent désormais le nom du jeu (ex. « FMJ », « Reflex », « ACOG »), et les accessoires manquants (Reflex, EOTech, ACOG, Zoom, etc.) ont été ajoutés.",
-                                                 "pt":  "Classes: os acessórios agora têm o nome do jogo (ex.: \"Munição blindada\", \"Mira reflex\", \"Mira ACOG\") e os que faltavam (Reflex, EOTech, ACOG, Zoom, etc.) foram adicionados.",
-                                                 "it":  "Classi: gli accessori ora hanno il nome del gioco (es. «Blindatura», «Mirino reflex», «Mirino ACOG») e quelli mancanti (Reflex, EOTech, ACOG, Zoom, ecc.) sono stati aggiunti.",
-                                                 "ru":  "Классы: модули теперь называются как в игре (напр. «Цельнометаллическая оболочка», «Коллиматорный прицел», «Прицел ACOG»), добавлены отсутствовавшие (Reflex, EOTech, ACOG, Zoom и др.).",
-                                                 "tr":  "Sınıflar: eklentiler artık oyundaki gibi adlandırılıyor (ör. \"Çelik çekirdek\", \"Refleks nişangah\", \"ACOG dürbün\") ve eksik olanlar (Reflex, EOTech, ACOG, Zoom vb.) eklendi.",
-                                                 "pl":  "Klasy: dodatki mają teraz nazwy jak w grze (np. „Pełny płaszcz”, „Celownik refleksyjny”, „Luneta ACOG”), a brakujące (Reflex, EOTech, ACOG, Zoom i inne) zostały dodane.",
-                                                 "ja":  "クラス：アタッチメントがゲーム内と同じ名称になりました（例：「フルメタルジャケット」「リフレックスサイト」「ACOGスコープ」）。不足していたもの（Reflex、EOTech、ACOG、Zoom など）も追加。",
-                                                 "zh":  "职业：配件现在使用游戏内的名称（如“全金属被甲弹”“反射式瞄准镜”“ACOG 瞄准镜”），并补齐了缺失的配件（Reflex、EOTech、ACOG、Zoom 等）。",
-                                                 "ko":  "클래스: 부착물 이름이 이제 게임과 동일해졌고(예: \"FMJ 탄\", \"리플렉스 사이트\", \"ACOG 조준경\"), 누락됐던 부착물(Reflex, EOTech, ACOG, Zoom 등)이 추가되었습니다.",
-                                                 "nl":  "Klassen: bijlagen heten nu zoals in de game (bijv. \"FMJ\", \"Reflexvizier\", \"ACOG-vizier\") en ontbrekende bijlagen (Reflex, EOTech, ACOG, Zoom e.a.) zijn toegevoegd."
+                                                 "de":  "Update-Fenster: Du siehst jetzt die Änderungen der letzten Versionen (Verlauf), nicht nur der neuesten.",
+                                                 "en":  "Update window: you now see the changes from recent versions (history), not just the newest one.",
+                                                 "es":  "Ventana de actualización: ahora ves los cambios de las últimas versiones (historial), no solo de la más reciente.",
+                                                 "fr":  "Fenêtre de mise à jour : vous voyez désormais les changements des dernières versions (historique), pas seulement de la plus récente.",
+                                                 "pt":  "Janela de atualização: agora você vê as mudanças das últimas versões (histórico), não apenas da mais recente.",
+                                                 "it":  "Finestra di aggiornamento: ora vedi le modifiche delle ultime versioni (cronologia), non solo dell\u0027ultima.",
+                                                 "ru":  "Окно обновления: теперь видны изменения нескольких последних версий (история), а не только самой новой.",
+                                                 "tr":  "Güncelleme penceresi: artık yalnızca en yenisinin değil, son sürümlerin değişikliklerini (geçmiş) görüyorsunuz.",
+                                                 "pl":  "Okno aktualizacji: widzisz teraz zmiany z ostatnich wersji (historia), nie tylko z najnowszej.",
+                                                 "ja":  "アップデート画面：最新だけでなく、最近の複数バージョンの変更（履歴）が表示されるようになりました。",
+                                                 "zh":  "更新窗口：现在可以看到最近多个版本的更新内容（历史），而不仅是最新版本。",
+                                                 "ko":  "업데이트 창: 이제 최신 버전뿐 아니라 최근 여러 버전의 변경 사항(기록)을 볼 수 있습니다.",
+                                                 "nl":  "Updatevenster: je ziet nu de wijzigingen van de laatste versies (geschiedenis), niet alleen de nieuwste."
                                              }
                                 }
                             ],
@@ -49,6 +31,34 @@
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.006",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Update-Fenster: Du siehst jetzt die Änderungen der letzten Versionen (Verlauf), nicht nur der neuesten.",
+                                                                     "en":  "Update window: you now see the changes from recent versions (history), not just the newest one.",
+                                                                     "es":  "Ventana de actualización: ahora ves los cambios de las últimas versiones (historial), no solo de la más reciente.",
+                                                                     "fr":  "Fenêtre de mise à jour : vous voyez désormais les changements des dernières versions (historique), pas seulement de la plus récente.",
+                                                                     "pt":  "Janela de atualização: agora você vê as mudanças das últimas versões (histórico), não apenas da mais recente.",
+                                                                     "it":  "Finestra di aggiornamento: ora vedi le modifiche delle ultime versioni (cronologia), non solo dell\u0027ultima.",
+                                                                     "ru":  "Окно обновления: теперь видны изменения нескольких последних версий (история), а не только самой новой.",
+                                                                     "tr":  "Güncelleme penceresi: artık yalnızca en yenisinin değil, son sürümlerin değişikliklerini (geçmiş) görüyorsunuz.",
+                                                                     "pl":  "Okno aktualizacji: widzisz teraz zmiany z ostatnich wersji (historia), nie tylko z najnowszej.",
+                                                                     "ja":  "アップデート画面：最新だけでなく、最近の複数バージョンの変更（履歴）が表示されるようになりました。",
+                                                                     "zh":  "更新窗口：现在可以看到最近多个版本的更新内容（历史），而不仅是最新版本。",
+                                                                     "ko":  "업데이트 창: 이제 최신 버전뿐 아니라 최근 여러 버전의 변경 사항(기록)을 볼 수 있습니다.",
+                                                                     "nl":  "Updatevenster: je ziet nu de wijzigingen van de laatste versies (geschiedenis), niet alleen de nieuwste."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.005",
                         "notes":  {
@@ -96,66 +106,50 @@
                                   }
                     },
                     {
-                        "value":  [
-                                      {
-                                          "version":  "1.004",
-                                          "notes":  {
-                                                        "fixed":  [
+                        "version":  "1.004",
+                        "notes":  {
+                                      "fixed":  [
 
-                                                                  ],
-                                                        "added":  [
-                                                                      {
-                                                                          "platform":  "",
-                                                                          "text":  {
-                                                                                       "de":  "Neues Mod-Menü: BO2 Trickshot (öffnen: ADS + Nahkampf)",
-                                                                                       "en":  "New mod menu: BO2 Trickshot (open: ADS + melee)",
-                                                                                       "fr":  "Nouveau menu mod : BO2 Trickshot (ouvrir : visée + corps à corps)",
-                                                                                       "es":  "Nuevo menú de mods: BO2 Trickshot (abrir: apuntar + cuerpo a cuerpo)",
-                                                                                       "pt":  "Novo menu de mods: BO2 Trickshot (abrir: mira + corpo a corpo)",
-                                                                                       "it":  "Nuovo menu mod: BO2 Trickshot (apri: mira + corpo a corpo)",
-                                                                                       "ru":  "Новое мод-меню: BO2 Trickshot (открыть: прицел + ближний бой)",
-                                                                                       "tr":  "Yeni mod menüsü: BO2 Trickshot (açmak: nişan + bıçak)",
-                                                                                       "pl":  "Nowe menu modów: BO2 Trickshot (otwórz: celowanie + atak wręcz)",
-                                                                                       "ja":  "新しいMODメニュー: BO2 Trickshot（開く：ADS＋近接）",
-                                                                                       "zh":  "新模组菜单: BO2 Trickshot（打开：瞄准＋近战）",
-                                                                                       "ko":  "새 모드 메뉴: BO2 Trickshot (열기: 조준 + 근접)",
-                                                                                       "nl":  "Nieuw mod-menu: BO2 Trickshot (openen: richten + melee)"
-                                                                                   }
-                                                                      },
-                                                                      {
-                                                                          "platform":  "",
-                                                                          "text":  {
-                                                                                       "de":  "Das Tool sucht jetzt automatisch alle 15 Minuten nach Updates",
-                                                                                       "en":  "The tool now checks for updates automatically every 15 minutes",
-                                                                                       "fr":  "L\u0027outil recherche désormais les mises à jour automatiquement toutes les 15 minutes",
-                                                                                       "es":  "La herramienta ahora busca actualizaciones automáticamente cada 15 minutos",
-                                                                                       "pt":  "A ferramenta agora procura atualizações automaticamente a cada 15 minutos",
-                                                                                       "it":  "Il tool ora cerca aggiornamenti automaticamente ogni 15 minuti",
-                                                                                       "ru":  "Программа теперь автоматически проверяет обновления каждые 15 минут",
-                                                                                       "tr":  "Araç artık her 15 dakikada bir otomatik olarak güncellemeleri kontrol ediyor",
-                                                                                       "pl":  "Narzędzie teraz automatycznie sprawdza aktualizacje co 15 minut",
-                                                                                       "ja":  "ツールは15分ごとに自動でアップデートを確認するようになりました",
-                                                                                       "zh":  "工具现在每15分钟自动检查一次更新",
-                                                                                       "ko":  "툴이 이제 15분마다 자동으로 업데이트를 확인합니다",
-                                                                                       "nl":  "De tool zoekt nu automatisch elke 15 minuten naar updates"
-                                                                                   }
-                                                                      }
-                                                                  ]
+                                                ],
+                                      "added":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Neues Mod-Menü: BO2 Trickshot (öffnen: ADS + Nahkampf)",
+                                                                     "en":  "New mod menu: BO2 Trickshot (open: ADS + melee)",
+                                                                     "fr":  "Nouveau menu mod : BO2 Trickshot (ouvrir : visée + corps à corps)",
+                                                                     "es":  "Nuevo menú de mods: BO2 Trickshot (abrir: apuntar + cuerpo a cuerpo)",
+                                                                     "pt":  "Novo menu de mods: BO2 Trickshot (abrir: mira + corpo a corpo)",
+                                                                     "it":  "Nuovo menu mod: BO2 Trickshot (apri: mira + corpo a corpo)",
+                                                                     "ru":  "Новое мод-меню: BO2 Trickshot (открыть: прицел + ближний бой)",
+                                                                     "tr":  "Yeni mod menüsü: BO2 Trickshot (açmak: nişan + bıçak)",
+                                                                     "pl":  "Nowe menu modów: BO2 Trickshot (otwórz: celowanie + atak wręcz)",
+                                                                     "ja":  "新しいMODメニュー: BO2 Trickshot（開く：ADS＋近接）",
+                                                                     "zh":  "新模组菜单: BO2 Trickshot（打开：瞄准＋近战）",
+                                                                     "ko":  "새 모드 메뉴: BO2 Trickshot (열기: 조준 + 근접)",
+                                                                     "nl":  "Nieuw mod-menu: BO2 Trickshot (openen: richten + melee)"
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Das Tool sucht jetzt automatisch alle 15 Minuten nach Updates",
+                                                                     "en":  "The tool now checks for updates automatically every 15 minutes",
+                                                                     "fr":  "L\u0027outil recherche désormais les mises à jour automatiquement toutes les 15 minutes",
+                                                                     "es":  "La herramienta ahora busca actualizaciones automáticamente cada 15 minutos",
+                                                                     "pt":  "A ferramenta agora procura atualizações automaticamente a cada 15 minutos",
+                                                                     "it":  "Il tool ora cerca aggiornamenti automaticamente ogni 15 minuti",
+                                                                     "ru":  "Программа теперь автоматически проверяет обновления каждые 15 минут",
+                                                                     "tr":  "Araç artık her 15 dakikada bir otomatik olarak güncellemeleri kontrol ediyor",
+                                                                     "pl":  "Narzędzie teraz automatycznie sprawdza aktualizacje co 15 minut",
+                                                                     "ja":  "ツールは15分ごとに自動でアップデートを確認するようになりました",
+                                                                     "zh":  "工具现在每15分钟自动检查一次更新",
+                                                                     "ko":  "툴이 이제 15분마다 자동으로 업데이트를 확인합니다",
+                                                                     "nl":  "De tool zoekt nu automatisch elke 15 minuten naar updates"
+                                                                 }
                                                     }
-                                      },
-                                      {
-                                          "version":  "1.003",
-                                          "notes":  {
-                                                        "fixed":  [
-
-                                                                  ],
-                                                        "added":  [
-
-                                                                  ]
-                                                    }
-                                      }
-                                  ],
-                        "Count":  2
+                                                ]
+                                  }
                     }
                 ],
     "package":  "update.zip",
