@@ -1,5 +1,5 @@
 {
-    "version":  "1.006",
+    "version":  "1.007",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,27 +10,629 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Update-Fenster: Du siehst jetzt die Änderungen der letzten Versionen (Verlauf), nicht nur der neuesten.",
-                                                 "en":  "Update window: you now see the changes from recent versions (history), not just the newest one.",
-                                                 "es":  "Ventana de actualización: ahora ves los cambios de las últimas versiones (historial), no solo de la más reciente.",
-                                                 "fr":  "Fenêtre de mise à jour : vous voyez désormais les changements des dernières versions (historique), pas seulement de la plus récente.",
-                                                 "pt":  "Janela de atualização: agora você vê as mudanças das últimas versões (histórico), não apenas da mais recente.",
-                                                 "it":  "Finestra di aggiornamento: ora vedi le modifiche delle ultime versioni (cronologia), non solo dell\u0027ultima.",
-                                                 "ru":  "Окно обновления: теперь видны изменения нескольких последних версий (история), а не только самой новой.",
-                                                 "tr":  "Güncelleme penceresi: artık yalnızca en yenisinin değil, son sürümlerin değişikliklerini (geçmiş) görüyorsunuz.",
-                                                 "pl":  "Okno aktualizacji: widzisz teraz zmiany z ostatnich wersji (historia), nie tylko z najnowszej.",
-                                                 "ja":  "アップデート画面：最新だけでなく、最近の複数バージョンの変更（履歴）が表示されるようになりました。",
-                                                 "zh":  "更新窗口：现在可以看到最近多个版本的更新内容（历史），而不仅是最新版本。",
-                                                 "ko":  "업데이트 창: 이제 최신 버전뿐 아니라 최근 여러 버전의 변경 사항(기록)을 볼 수 있습니다.",
-                                                 "nl":  "Updatevenster: je ziet nu de wijzigingen van de laatste versies (geschiedenis), niet alleen de nieuwste."
+                                                 "de":  "BO3: Ein Informationssymbol kennzeichnet den Debug-Bereich als in Bearbeitung.",
+                                                 "en":  "BO3: An information icon marks the debug section as in progress.",
+                                                 "fr":  "BO3 : une icône indique que le débogage est en cours de développement.",
+                                                 "es":  "BO3: Un icono indica que la depuración está en desarrollo.",
+                                                 "pt":  "BO3: Um ícone indica que a depuração está em desenvolvimento.",
+                                                 "it":  "BO3: Un’icona indica che il debug è in lavorazione.",
+                                                 "ru":  "BO3: Значок сообщает, что отладка ещё в разработке.",
+                                                 "tr":  "BO3: Bilgi simgesi hata ayıklamanın geliştirilmekte olduğunu gösterir.",
+                                                 "pl":  "BO3: Ikona informuje, że debugowanie jest w trakcie prac.",
+                                                 "ja":  "BO3：情報アイコンでデバッグ機能が開発中であることを表示します。",
+                                                 "zh":  "BO3：信息图标提示调试功能仍在开发中。",
+                                                 "ko":  "BO3: 정보 아이콘으로 디버그 기능이 개발 중임을 표시합니다.",
+                                                 "nl":  "BO3: Een informatiepictogram geeft aan dat debug nog in ontwikkeling is."
                                              }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3: Die vertikale Mindestbreite und die Abstände im Fußbereich wurden verringert.",
+                                                 "en":  "BO3: Reduced the vertical minimum width and footer spacing.",
+                                                 "fr":  "BO3 : largeur minimale en mode vertical et espacements du pied de page réduits.",
+                                                 "es":  "BO3: Se redujeron el ancho mínimo vertical y los espacios del pie.",
+                                                 "pt":  "BO3: A largura mínima vertical e os espaços do rodapé foram reduzidos.",
+                                                 "it":  "BO3: Ridotte la larghezza minima verticale e le spaziature a piè di pagina.",
+                                                 "ru":  "BO3: Уменьшены минимальная ширина вертикального окна и отступы внизу.",
+                                                 "tr":  "BO3: Dikey görünümün en küçük genişliği ve alt bölüm boşlukları azaltıldı.",
+                                                 "pl":  "BO3: Zmniejszono minimalną szerokość pionową i odstępy na dole.",
+                                                 "ja":  "BO3：縦表示の最小幅と下部の間隔を縮小しました。",
+                                                 "zh":  "BO3：缩小了竖向视图的最小宽度和底部间距。",
+                                                 "ko":  "BO3: 세로 보기의 최소 너비와 하단 간격을 줄였습니다.",
+                                                 "nl":  "BO3: De minimale verticale breedte en de ruimte onderaan zijn verkleind."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3: Die vertikale Ansicht richtet den Vulkan mittig aus. Vertikale und horizontale Fensterpositionen und -größen werden getrennt gespeichert.",
+                                                 "en":  "BO3: The vertical view centers the volcano. Vertical and horizontal window positions and sizes are saved separately.",
+                                                 "fr":  "BO3 : le volcan est centré en vue verticale. Les positions et tailles des fenêtres sont enregistrées séparément pour chaque orientation.",
+                                                 "es":  "BO3: la vista vertical centra el volcán. La posición y el tamaño se guardan por separado para cada orientación.",
+                                                 "pt":  "BO3: a vista vertical centra o vulcão. A posição e o tamanho são guardados separadamente para cada orientação.",
+                                                 "it":  "BO3: la vista verticale centra il vulcano. Posizione e dimensioni vengono salvate separatamente per ogni orientamento.",
+                                                 "ru":  "BO3: вулкан в вертикальном виде расположен по центру. Размеры и позиции окна сохраняются отдельно для каждой ориентации.",
+                                                 "tr":  "BO3: Dikey görünümde yanardağ ortalanır. Pencere konumu ve boyutu her yön için ayrı kaydedilir.",
+                                                 "pl":  "BO3: w widoku pionowym wulkan jest wyśrodkowany. Położenie i rozmiar okna są zapisywane osobno dla obu orientacji.",
+                                                 "ja":  "BO3：縦表示で火山を中央に配置します。縦横それぞれのウィンドウ位置とサイズを保存します。",
+                                                 "zh":  "BO3：竖向视图将火山居中显示。横向和竖向的窗口位置与大小分别保存。",
+                                                 "ko":  "BO3: 세로 보기에서 화산을 중앙에 배치합니다. 가로와 세로의 창 위치와 크기를 따로 저장합니다.",
+                                                 "nl":  "BO3: in de verticale weergave staat de vulkaan centraal. Vensterpositie en -grootte worden per oriëntatie opgeslagen."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3: Oberfläche und Schaltflächen an das transparente BO2-Design angepasst.",
+                                                 "en":  "BO3: Updated the interface and buttons to match the transparent BO2 design.",
+                                                 "fr":  "BO3 : interface et boutons adaptés au design transparent de BO2.",
+                                                 "es":  "BO3: interfaz y botones adaptados al diseño transparente de BO2.",
+                                                 "pt":  "BO3: interface e botões adaptados ao design transparente de BO2.",
+                                                 "it":  "BO3: interfaccia e pulsanti adattati al design trasparente di BO2.",
+                                                 "ru":  "BO3: интерфейс и кнопки приведены к прозрачному дизайну BO2.",
+                                                 "tr":  "BO3: Arayüz ve düğmeler BO2’nin saydam tasarımına uyarlandı.",
+                                                 "pl":  "BO3: interfejs i przyciski dostosowano do przezroczystego wyglądu BO2.",
+                                                 "ja":  "BO3：画面とボタンをBO2の半透明デザインに合わせました。",
+                                                 "zh":  "BO3：界面和按钮已调整为与 BO2 相同的透明设计。",
+                                                 "ko":  "BO3: 화면과 버튼을 BO2의 반투명 디자인에 맞췄습니다.",
+                                                 "nl":  "BO3: interface en knoppen aangepast aan het transparante BO2-ontwerp."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3: Ein leer gespeicherter Debug-Port wird korrigiert. Die Spoof-Auswahl ist neu beschriftet und das Lua-Entwurfsfeld entfernt.",
+                                                 "en":  "BO3: An empty saved debug port is corrected. The spoof selector has a new label and the Lua draft field was removed.",
+                                                 "fr":  "BO3 : un port de débogage enregistré vide est corrigé. La sélection spoof est renommée et le champ de brouillon Lua a été supprimé.",
+                                                 "es":  "BO3: se corrige un puerto de depuración guardado vacío. Se renombró la selección de spoof y se eliminó el campo de borrador Lua.",
+                                                 "pt":  "BO3: uma porta de depuração guardada vazia é corrigida. A seleção de spoof foi renomeada e o campo de rascunho Lua foi removido.",
+                                                 "it":  "BO3: la porta di debug salvata vuota viene corretta. La selezione spoof è stata rinominata e il campo bozza Lua rimosso.",
+                                                 "ru":  "BO3: исправлен пустой сохранённый порт отладки. Переименован выбор спуфинга и удалено поле черновика Lua.",
+                                                 "tr":  "BO3: Boş kaydedilen hata ayıklama bağlantı noktası düzeltildi. Spoof seçimi yeniden adlandırıldı ve Lua taslak alanı kaldırıldı.",
+                                                 "pl":  "BO3: poprawiono pusty zapisany port debugowania. Zmieniono etykietę wyboru spoof i usunięto pole szkicu Lua.",
+                                                 "ja":  "BO3：空のデバッグポート設定を修正しました。偽装選択の表示名を変更し、Lua の下書き欄を削除しました。",
+                                                 "zh":  "BO3：修复了保存为空的调试端口。伪装选项已重新命名，并移除了 Lua 草稿框。",
+                                                 "ko":  "BO3: 비어 저장된 디버그 포트를 수정했습니다. 스푸핑 선택 이름을 바꾸고 Lua 초안 필드를 제거했습니다.",
+                                                 "nl":  "BO3: een leeg opgeslagen debugpoort wordt hersteld. De spoofselectie is hernoemd en het Lua-conceptveld is verwijderd."
+                                             }
+                                },
+                                {
+                                    "text":  {
+                                                 "de":  "BO3: Die IP steht über Konsole und Empfänger-Port. Die Fußzeile wurde neu angeordnet und die Discord-Anzeige orange gefärbt.",
+                                                 "en":  "BO3: The IP field is above the console and receiver port. The footer was rearranged and the Discord text is orange.",
+                                                 "fr":  "BO3 : le champ IP est au-dessus de la console et du port récepteur. Le pied de page est réorganisé et le texte Discord est orange.",
+                                                 "es":  "BO3: el campo IP está sobre la consola y el puerto receptor. Se reorganizó el pie y el texto de Discord es naranja.",
+                                                 "pt":  "BO3: o campo IP fica acima da consola e da porta de receção. O rodapé foi reorganizado e o texto Discord está laranja.",
+                                                 "it":  "BO3: il campo IP è sopra console e porta ricevente. Il piè di pagina è stato riordinato e il testo Discord è arancione.",
+                                                 "ru":  "BO3: поле IP расположено над консолью и портом приёмника. Нижняя панель обновлена, текст Discord стал оранжевым.",
+                                                 "tr":  "BO3: IP alanı konsol ve alıcı bağlantı noktasının üstünde. Alt çubuk düzenlendi, Discord metni turuncu oldu.",
+                                                 "pl":  "BO3: pole IP jest nad konsolą i portem odbiornika. Stopkę zmieniono, a tekst Discord jest pomarańczowy.",
+                                                 "ja":  "BO3：IP欄をコンソールと受信ポートの上に配置しました。下部の配置を変更し、Discordの文字をオレンジ色にしました。",
+                                                 "zh":  "BO3：IP 输入框位于主机和接收端口上方。底栏已重新排布，Discord 文字改为橙色。",
+                                                 "ko":  "BO3: IP 입력란을 콘솔과 수신 포트 위에 배치했습니다. 하단 표시줄을 정리하고 Discord 글자를 주황색으로 바꿨습니다.",
+                                                 "nl":  "BO3: het IP-veld staat boven console en ontvangstpoort. De voettekst is opnieuw ingedeeld en de Discord-tekst is oranje."
+                                             },
+                                    "platform":  ""
+                                },
+                                {
+                                    "text":  {
+                                                 "de":  "BO3: Die Konsolenverbindung zeigt die IP-Adresse. Beide IP-Felder bleiben synchron.",
+                                                 "en":  "BO3: Console connection shows the IP address. Both IP fields stay in sync.",
+                                                 "fr":  "BO3 : la connexion console affiche l’adresse IP. Les deux champs IP restent synchronisés.",
+                                                 "es":  "BO3: la conexión de consola muestra la IP. Ambos campos IP se mantienen sincronizados.",
+                                                 "pt":  "BO3: a ligação da consola mostra o IP. Os dois campos IP ficam sincronizados.",
+                                                 "it":  "BO3: la connessione console mostra l’IP. I due campi IP restano sincronizzati.",
+                                                 "ru":  "BO3: в подключении консоли отображается IP-адрес. Оба поля IP синхронизируются.",
+                                                 "tr":  "BO3: Konsol bağlantısı IP adresini gösterir. İki IP alanı eşzamanlı kalır.",
+                                                 "pl":  "BO3: połączenie konsoli pokazuje adres IP. Oba pola IP są synchronizowane.",
+                                                 "ja":  "BO3：本体接続にIPアドレスを表示し、両方のIP欄を同期します。",
+                                                 "zh":  "BO3：主机连接区域显示 IP 地址，两个 IP 输入框保持同步。",
+                                                 "ko":  "BO3: 콘솔 연결에 IP 주소가 표시되고 두 IP 입력란이 동기화됩니다.",
+                                                 "nl":  "BO3: consoleverbinding toont het IP-adres. Beide IP-velden blijven gesynchroniseerd."
+                                             },
+                                    "platform":  ""
                                 }
                             ],
                   "added":  [
-
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3: PS4- und PS5-Debug-Dateien werden getrennt ausgewählt. Buttons und vertikale Ansicht wurden überarbeitet.",
+                                                 "en":  "BO3: PS4 and PS5 debug files are selected separately. Buttons and vertical layout were updated.",
+                                                 "es":  "BO3: Los archivos de depuración de PS4 y PS5 se seleccionan por separado. Se actualizaron los botones y el diseño vertical.",
+                                                 "fr":  "BO3 : les fichiers de débogage PS4 et PS5 sont sélectionnés séparément. Les boutons et la disposition verticale ont été améliorés.",
+                                                 "pt":  "BO3: Os arquivos de depuração de PS4 e PS5 são selecionados separadamente. Os botões e o layout vertical foram atualizados.",
+                                                 "it":  "BO3: I file di debug PS4 e PS5 vengono selezionati separatamente. Pulsanti e layout verticale aggiornati.",
+                                                 "ru":  "BO3: Файлы отладки PS4 и PS5 выбираются отдельно. Кнопки и вертикальный макет обновлены.",
+                                                 "tr":  "BO3: PS4 ve PS5 hata ayıklama dosyaları ayrı seçilir. Düğmeler ve dikey düzen güncellendi.",
+                                                 "pl":  "BO3: Pliki debugowania PS4 i PS5 są wybierane osobno. Zmieniono przyciski i układ pionowy.",
+                                                 "ja":  "BO3：PS4 と PS5 のデバッグファイルを個別に選択します。ボタンと縦レイアウトを更新しました。",
+                                                 "zh":  "BO3：分别选择 PS4 和 PS5 调试文件。按钮和纵向布局已更新。",
+                                                 "ko":  "BO3: PS4와 PS5 디버그 파일을 따로 선택합니다. 버튼과 세로 레이아웃을 업데이트했습니다.",
+                                                 "nl":  "BO3: PS4- en PS5-debugbestanden worden apart geselecteerd. Knoppen en verticale indeling zijn bijgewerkt."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3: Neues Layout mit gemeinsamem ELF-, LUA-, Log- und Spoof-Fenster.",
+                                                 "en":  "BO3: New layout groups ELF, LUA, logs and spoof controls.",
+                                                 "es":  "BO3: El nuevo diseño agrupa ELF, LUA, registros y controles spoof.",
+                                                 "fr":  "BO3 : la nouvelle disposition regroupe ELF, LUA, journaux et commandes spoof.",
+                                                 "pt":  "BO3: O novo layout reúne ELF, LUA, logs e controles spoof.",
+                                                 "it":  "BO3: Il nuovo layout raggruppa ELF, LUA, registri e controlli spoof.",
+                                                 "ru":  "BO3: Новый макет объединяет ELF, LUA, журналы и кнопки spoof.",
+                                                 "tr":  "BO3: Yeni düzen ELF, LUA, günlükler ve spoof kontrollerini birleştiriyor.",
+                                                 "pl":  "BO3: Nowy układ łączy ELF, LUA, dzienniki i przyciski spoof.",
+                                                 "ja":  "BO3：ELF、LUA、ログ、Spoof をまとめた新しいレイアウト。",
+                                                 "zh":  "BO3：新布局将 ELF、LUA、日志和 Spoof 控件合并。",
+                                                 "ko":  "BO3: ELF, LUA, 로그 및 스푸핑을 통합한 새 레이아웃입니다.",
+                                                 "nl":  "BO3: Nieuwe indeling met ELF, LUA, logs en spoofknoppen samen."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3: Lua, ELF und Spoof sind jetzt kompakt zusammengefasst. Spoof-Modi lassen sich direkt auswählen.",
+                                                 "en":  "BO3: Lua, ELF and spoof controls are now grouped together. Spoof modes can be applied directly.",
+                                                 "es":  "BO3: Los controles Lua, ELF y spoof están agrupados. Los modos spoof se aplican directamente.",
+                                                 "fr":  "BO3 : les commandes Lua, ELF et spoof sont regroupées. Les modes spoof s’appliquent directement.",
+                                                 "pt":  "BO3: Os controles Lua, ELF e spoof estão agrupados. Os modos spoof podem ser aplicados diretamente.",
+                                                 "it":  "BO3: I controlli Lua, ELF e spoof sono raggruppati. Le modalità spoof si applicano direttamente.",
+                                                 "ru":  "BO3: Элементы Lua, ELF и spoof объединены. Режимы spoof можно применять напрямую.",
+                                                 "tr":  "BO3: Lua, ELF ve spoof denetimleri birleştirildi. Spoof modları doğrudan uygulanabilir.",
+                                                 "pl":  "BO3: Kontrolki Lua, ELF i spoof połączono. Tryby spoof można stosować bezpośrednio.",
+                                                 "ja":  "BO3：Lua、ELF、Spoof をまとめました。Spoof モードを直接適用できます。",
+                                                 "zh":  "BO3：Lua、ELF 和 Spoof 控件已合并，可直接应用 Spoof 模式。",
+                                                 "ko":  "BO3: Lua, ELF 및 스푸핑 컨트롤을 통합했습니다. 스푸핑 모드를 바로 적용할 수 있습니다.",
+                                                 "nl":  "BO3: Lua-, ELF- en spoofbediening zijn samengevoegd. Spoofmodi zijn direct toe te passen."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3: PS4-Verbindung und Aktionen für GSC, Lua und ELF ergänzt.",
+                                                 "en":  "BO3: Added PS4 connection and actions for GSC, Lua and ELF.",
+                                                 "es":  "BO3: Se añadieron la conexión PS4 y acciones para GSC, Lua y ELF.",
+                                                 "fr":  "BO3 : ajout de la connexion PS4 et des actions GSC, Lua et ELF.",
+                                                 "pt":  "BO3: Conexão PS4 e ações para GSC, Lua e ELF adicionadas.",
+                                                 "it":  "BO3: Aggiunte la connessione PS4 e le azioni GSC, Lua ed ELF.",
+                                                 "ru":  "BO3: Добавлены подключение PS4 и действия для GSC, Lua и ELF.",
+                                                 "tr":  "BO3: PS4 bağlantısı ve GSC, Lua, ELF işlemleri eklendi.",
+                                                 "pl":  "BO3: Dodano połączenie PS4 i działania GSC, Lua oraz ELF.",
+                                                 "ja":  "BO3：PS4 接続と GSC、Lua、ELF の操作を追加しました。",
+                                                 "zh":  "BO3：新增 PS4 连接及 GSC、Lua、ELF 操作。",
+                                                 "ko":  "BO3: PS4 연결과 GSC, Lua, ELF 작업을 추가했습니다.",
+                                                 "nl":  "BO3: PS4-verbinding en acties voor GSC, Lua en ELF toegevoegd."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3: Lokale Payload-Dateien können für PS4 und PS5 getrennt verwaltet werden.",
+                                                 "en":  "BO3: Local payload files can be managed separately for PS4 and PS5.",
+                                                 "es":  "BO3: Los archivos payload locales se pueden gestionar por separado para PS4 y PS5.",
+                                                 "fr":  "BO3 : les fichiers payload locaux peuvent être gérés séparément pour PS4 et PS5.",
+                                                 "pt":  "BO3: Os arquivos payload locais podem ser gerenciados separadamente para PS4 e PS5.",
+                                                 "it":  "BO3: I file payload locali possono essere gestiti separatamente per PS4 e PS5.",
+                                                 "ru":  "BO3: Локальные файлы payload можно отдельно хранить для PS4 и PS5.",
+                                                 "tr":  "BO3: Yerel payload dosyaları PS4 ve PS5 için ayrı yönetilebilir.",
+                                                 "pl":  "BO3: Lokalne pliki payload można zarządzać osobno dla PS4 i PS5.",
+                                                 "ja":  "BO3：PS4 と PS5 のローカルペイロードファイルを個別に管理できます。",
+                                                 "zh":  "BO3：可分别管理 PS4 和 PS5 的本地载荷文件。",
+                                                 "ko":  "BO3: PS4와 PS5의 로컬 페이로드 파일을 별도로 관리할 수 있습니다.",
+                                                 "nl":  "BO3: Lokale payloadbestanden kunnen apart worden beheerd voor PS4 en PS5."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3: Lokale Meldungstexte lassen sich unter Logs bearbeiten, speichern und vorab ansehen.",
+                                                 "en":  "BO3: Local message templates can be edited, saved and previewed under Logs.",
+                                                 "fr":  "BO3 : les textes de notification locaux peuvent être modifiés, enregistrés et prévisualisés dans les journaux.",
+                                                 "es":  "BO3: los textos locales se pueden editar, guardar y previsualizar en Registros.",
+                                                 "pt":  "BO3: os textos locais podem ser editados, guardados e pré-visualizados nos registos.",
+                                                 "it":  "BO3: i testi locali si possono modificare, salvare e visualizzare in anteprima nei log.",
+                                                 "ru":  "BO3: локальные тексты уведомлений можно редактировать, сохранять и просматривать в журналах.",
+                                                 "tr":  "BO3: Yerel mesaj metinleri Günlükler bölümünde düzenlenebilir, kaydedilebilir ve önizlenebilir.",
+                                                 "pl":  "BO3: lokalne teksty komunikatów można edytować, zapisywać i podglądać w dziennikach.",
+                                                 "ja":  "BO3：ログからローカルの通知文を編集、保存、プレビューできます。",
+                                                 "zh":  "BO3：可在日志中编辑、保存和预览本地消息模板。",
+                                                 "ko":  "BO3: 로그에서 로컬 메시지 텍스트를 편집하고 저장하고 미리 볼 수 있습니다.",
+                                                 "nl":  "BO3: lokale berichtteksten zijn onder Logs te bewerken, op te slaan en vooraf te bekijken."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Infektionen: Himmel Nacht (SKY4) lässt sich anwenden und entfernen. Der Clantag SKY4 aktiviert den Effekt ebenfalls.",
+                                                 "en":  "Infections: Night sky (SKY4) can be applied and removed. The SKY4 clan tag also activates the effect.",
+                                                 "fr":  "Infections : le ciel de nuit (SKY4) peut être appliqué et retiré. La marque SKY4 active également l’effet.",
+                                                 "es":  "Infecciones: se puede aplicar y quitar el cielo nocturno (SKY4). La etiqueta SKY4 también activa el efecto.",
+                                                 "pt":  "Infecções: é possível aplicar e remover o céu noturno (SKY4). A etiqueta SKY4 também ativa o efeito.",
+                                                 "it":  "Infezioni: il cielo notturno (SKY4) si può applicare e rimuovere. Il tag SKY4 attiva anche l’effetto.",
+                                                 "ru":  "Инфекции: ночное небо (SKY4) можно включить и убрать. Клан-тег SKY4 также активирует эффект.",
+                                                 "tr":  "Enfeksiyonlar: gece gökyüzü (SKY4) uygulanabilir ve kaldırılabilir. SKY4 klan etiketi de efekti etkinleştirir.",
+                                                 "pl":  "Infekcje: można włączyć i usunąć nocne niebo (SKY4). Tag klanu SKY4 również aktywuje efekt.",
+                                                 "ja":  "感染：夜空（SKY4）を適用・解除できます。クランタグ SKY4 でも効果を有効にできます。",
+                                                 "zh":  "感染效果：可应用和移除夜空（SKY4）。战队标签 SKY4 也能启用此效果。",
+                                                 "ko":  "감염 효과: 밤하늘(SKY4)을 적용하고 해제할 수 있습니다. 클랜 태그 SKY4로도 효과를 활성화할 수 있습니다.",
+                                                 "nl":  "Infecties: nachthemel (SKY4) kan worden toegepast en verwijderd. De clantag SKY4 activeert het effect ook."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "pl":  "Nowy wybór gry ze zwartym widokiem BO3 i własną biblioteką menu.",
+                                                 "nl":  "Nieuwe spelkeuze met compacte BO3-weergave en eigen menubibliotheek.",
+                                                 "ko":  "간결한 BO3 화면과 전용 메뉴 라이브러리를 갖춘 게임 선택기.",
+                                                 "en":  "New game selector with a compact BO3 view and its own menu library.",
+                                                 "ru":  "Новый выбор игры с компактным видом BO3 и собственной библиотекой меню.",
+                                                 "pt":  "Novo seletor de jogos com vista compacta de BO3 e biblioteca própria.",
+                                                 "es":  "Nuevo selector de juegos con vista compacta de BO3 y biblioteca propia.",
+                                                 "ja":  "コンパクトな BO3 画面と専用メニューライブラリを備えたゲーム選択。",
+                                                 "de":  "Neue Spielauswahl mit kompakter BO3-Ansicht und eigener Menü-Bibliothek.",
+                                                 "tr":  "Kompakt BO3 görünümü ve kendi menü kitaplığı ile yeni oyun seçimi.",
+                                                 "zh":  "新增游戏选择器、紧凑的 BO3 视图和专用菜单库。",
+                                                 "fr":  "Nouvelle sélection de jeux avec vue compacte de BO3 et bibliothèque dédiée.",
+                                                 "it":  "Nuova selezione giochi con vista compatta di BO3 e libreria dedicata."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3: Die zwölf GSC-Menüs aus dem vorhandenen Paket sind in der Bibliothek nach Spielmodus sortiert.",
+                                                 "en":  "BO3: The twelve GSC menus from the existing package are listed by game mode in the library.",
+                                                 "fr":  "BO3 : les douze menus GSC du paquet existant sont classés par mode dans la bibliothèque.",
+                                                 "es":  "BO3: los doce menús GSC del paquete existente están ordenados por modo en la biblioteca.",
+                                                 "pt":  "BO3: os doze menus GSC do pacote existente estão organizados por modo na biblioteca.",
+                                                 "it":  "BO3: i dodici menu GSC del pacchetto esistente sono ordinati per modalità nella libreria.",
+                                                 "ru":  "BO3: двенадцать GSC-меню из имеющегося пакета распределены в библиотеке по режимам.",
+                                                 "tr":  "BO3: Mevcut paketteki on iki GSC menüsü kitaplıkta oyun moduna göre sıralandı.",
+                                                 "pl":  "BO3: dwanaście menu GSC z istniejącego pakietu uporządkowano w bibliotece według trybu.",
+                                                 "ja":  "BO3：既存パッケージの12個のGSCメニューをゲームモード別にライブラリへ登録しました。",
+                                                 "zh":  "BO3：现有包中的十二个 GSC 菜单已按游戏模式整理到库中。",
+                                                 "ko":  "BO3: 기존 패키지의 GSC 메뉴 12개를 게임 모드별로 라이브러리에 정리했습니다.",
+                                                 "nl":  "BO3: de twaalf GSC-menu’s uit het bestaande pakket zijn per spelmodus in de bibliotheek gesorteerd."
+                                             }
+                                },
+                                {
+                                    "text":  {
+                                                 "de":  "BO3: Die Sprache lässt sich jetzt direkt in der Fußzeile auswählen.",
+                                                 "en":  "BO3: You can now choose the language directly in the footer.",
+                                                 "fr":  "BO3 : la langue peut désormais être choisie directement dans le pied de page.",
+                                                 "es":  "BO3: ahora puedes elegir el idioma directamente en el pie de página.",
+                                                 "pt":  "BO3: agora pode escolher o idioma diretamente no rodapé.",
+                                                 "it":  "BO3: ora puoi scegliere la lingua direttamente nel piè di pagina.",
+                                                 "ru":  "BO3: язык теперь можно выбрать прямо в нижней панели.",
+                                                 "tr":  "BO3: Dil artık alt çubuktan seçilebilir.",
+                                                 "pl":  "BO3: język można teraz wybrać bezpośrednio na pasku u dołu.",
+                                                 "ja":  "BO3：下部のバーから言語を選択できるようになりました。",
+                                                 "zh":  "BO3：现在可以直接在底栏选择语言。",
+                                                 "ko":  "BO3: 이제 하단 표시줄에서 언어를 선택할 수 있습니다.",
+                                                 "nl":  "BO3: je kunt de taal nu direct in de voettekst kiezen."
+                                             },
+                                    "platform":  ""
+                                }
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.007",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3: Ein Informationssymbol kennzeichnet den Debug-Bereich als in Bearbeitung.",
+                                                                     "en":  "BO3: An information icon marks the debug section as in progress.",
+                                                                     "fr":  "BO3 : une icône indique que le débogage est en cours de développement.",
+                                                                     "es":  "BO3: Un icono indica que la depuración está en desarrollo.",
+                                                                     "pt":  "BO3: Um ícone indica que a depuração está em desenvolvimento.",
+                                                                     "it":  "BO3: Un’icona indica che il debug è in lavorazione.",
+                                                                     "ru":  "BO3: Значок сообщает, что отладка ещё в разработке.",
+                                                                     "tr":  "BO3: Bilgi simgesi hata ayıklamanın geliştirilmekte olduğunu gösterir.",
+                                                                     "pl":  "BO3: Ikona informuje, że debugowanie jest w trakcie prac.",
+                                                                     "ja":  "BO3：情報アイコンでデバッグ機能が開発中であることを表示します。",
+                                                                     "zh":  "BO3：信息图标提示调试功能仍在开发中。",
+                                                                     "ko":  "BO3: 정보 아이콘으로 디버그 기능이 개발 중임을 표시합니다.",
+                                                                     "nl":  "BO3: Een informatiepictogram geeft aan dat debug nog in ontwikkeling is."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3: Die vertikale Mindestbreite und die Abstände im Fußbereich wurden verringert.",
+                                                                     "en":  "BO3: Reduced the vertical minimum width and footer spacing.",
+                                                                     "fr":  "BO3 : largeur minimale en mode vertical et espacements du pied de page réduits.",
+                                                                     "es":  "BO3: Se redujeron el ancho mínimo vertical y los espacios del pie.",
+                                                                     "pt":  "BO3: A largura mínima vertical e os espaços do rodapé foram reduzidos.",
+                                                                     "it":  "BO3: Ridotte la larghezza minima verticale e le spaziature a piè di pagina.",
+                                                                     "ru":  "BO3: Уменьшены минимальная ширина вертикального окна и отступы внизу.",
+                                                                     "tr":  "BO3: Dikey görünümün en küçük genişliği ve alt bölüm boşlukları azaltıldı.",
+                                                                     "pl":  "BO3: Zmniejszono minimalną szerokość pionową i odstępy na dole.",
+                                                                     "ja":  "BO3：縦表示の最小幅と下部の間隔を縮小しました。",
+                                                                     "zh":  "BO3：缩小了竖向视图的最小宽度和底部间距。",
+                                                                     "ko":  "BO3: 세로 보기의 최소 너비와 하단 간격을 줄였습니다.",
+                                                                     "nl":  "BO3: De minimale verticale breedte en de ruimte onderaan zijn verkleind."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3: Die vertikale Ansicht richtet den Vulkan mittig aus. Vertikale und horizontale Fensterpositionen und -größen werden getrennt gespeichert.",
+                                                                     "en":  "BO3: The vertical view centers the volcano. Vertical and horizontal window positions and sizes are saved separately.",
+                                                                     "fr":  "BO3 : le volcan est centré en vue verticale. Les positions et tailles des fenêtres sont enregistrées séparément pour chaque orientation.",
+                                                                     "es":  "BO3: la vista vertical centra el volcán. La posición y el tamaño se guardan por separado para cada orientación.",
+                                                                     "pt":  "BO3: a vista vertical centra o vulcão. A posição e o tamanho são guardados separadamente para cada orientação.",
+                                                                     "it":  "BO3: la vista verticale centra il vulcano. Posizione e dimensioni vengono salvate separatamente per ogni orientamento.",
+                                                                     "ru":  "BO3: вулкан в вертикальном виде расположен по центру. Размеры и позиции окна сохраняются отдельно для каждой ориентации.",
+                                                                     "tr":  "BO3: Dikey görünümde yanardağ ortalanır. Pencere konumu ve boyutu her yön için ayrı kaydedilir.",
+                                                                     "pl":  "BO3: w widoku pionowym wulkan jest wyśrodkowany. Położenie i rozmiar okna są zapisywane osobno dla obu orientacji.",
+                                                                     "ja":  "BO3：縦表示で火山を中央に配置します。縦横それぞれのウィンドウ位置とサイズを保存します。",
+                                                                     "zh":  "BO3：竖向视图将火山居中显示。横向和竖向的窗口位置与大小分别保存。",
+                                                                     "ko":  "BO3: 세로 보기에서 화산을 중앙에 배치합니다. 가로와 세로의 창 위치와 크기를 따로 저장합니다.",
+                                                                     "nl":  "BO3: in de verticale weergave staat de vulkaan centraal. Vensterpositie en -grootte worden per oriëntatie opgeslagen."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3: Oberfläche und Schaltflächen an das transparente BO2-Design angepasst.",
+                                                                     "en":  "BO3: Updated the interface and buttons to match the transparent BO2 design.",
+                                                                     "fr":  "BO3 : interface et boutons adaptés au design transparent de BO2.",
+                                                                     "es":  "BO3: interfaz y botones adaptados al diseño transparente de BO2.",
+                                                                     "pt":  "BO3: interface e botões adaptados ao design transparente de BO2.",
+                                                                     "it":  "BO3: interfaccia e pulsanti adattati al design trasparente di BO2.",
+                                                                     "ru":  "BO3: интерфейс и кнопки приведены к прозрачному дизайну BO2.",
+                                                                     "tr":  "BO3: Arayüz ve düğmeler BO2’nin saydam tasarımına uyarlandı.",
+                                                                     "pl":  "BO3: interfejs i przyciski dostosowano do przezroczystego wyglądu BO2.",
+                                                                     "ja":  "BO3：画面とボタンをBO2の半透明デザインに合わせました。",
+                                                                     "zh":  "BO3：界面和按钮已调整为与 BO2 相同的透明设计。",
+                                                                     "ko":  "BO3: 화면과 버튼을 BO2의 반투명 디자인에 맞췄습니다.",
+                                                                     "nl":  "BO3: interface en knoppen aangepast aan het transparante BO2-ontwerp."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3: Ein leer gespeicherter Debug-Port wird korrigiert. Die Spoof-Auswahl ist neu beschriftet und das Lua-Entwurfsfeld entfernt.",
+                                                                     "en":  "BO3: An empty saved debug port is corrected. The spoof selector has a new label and the Lua draft field was removed.",
+                                                                     "fr":  "BO3 : un port de débogage enregistré vide est corrigé. La sélection spoof est renommée et le champ de brouillon Lua a été supprimé.",
+                                                                     "es":  "BO3: se corrige un puerto de depuración guardado vacío. Se renombró la selección de spoof y se eliminó el campo de borrador Lua.",
+                                                                     "pt":  "BO3: uma porta de depuração guardada vazia é corrigida. A seleção de spoof foi renomeada e o campo de rascunho Lua foi removido.",
+                                                                     "it":  "BO3: la porta di debug salvata vuota viene corretta. La selezione spoof è stata rinominata e il campo bozza Lua rimosso.",
+                                                                     "ru":  "BO3: исправлен пустой сохранённый порт отладки. Переименован выбор спуфинга и удалено поле черновика Lua.",
+                                                                     "tr":  "BO3: Boş kaydedilen hata ayıklama bağlantı noktası düzeltildi. Spoof seçimi yeniden adlandırıldı ve Lua taslak alanı kaldırıldı.",
+                                                                     "pl":  "BO3: poprawiono pusty zapisany port debugowania. Zmieniono etykietę wyboru spoof i usunięto pole szkicu Lua.",
+                                                                     "ja":  "BO3：空のデバッグポート設定を修正しました。偽装選択の表示名を変更し、Lua の下書き欄を削除しました。",
+                                                                     "zh":  "BO3：修复了保存为空的调试端口。伪装选项已重新命名，并移除了 Lua 草稿框。",
+                                                                     "ko":  "BO3: 비어 저장된 디버그 포트를 수정했습니다. 스푸핑 선택 이름을 바꾸고 Lua 초안 필드를 제거했습니다.",
+                                                                     "nl":  "BO3: een leeg opgeslagen debugpoort wordt hersteld. De spoofselectie is hernoemd en het Lua-conceptveld is verwijderd."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "text":  {
+                                                                     "de":  "BO3: Die IP steht über Konsole und Empfänger-Port. Die Fußzeile wurde neu angeordnet und die Discord-Anzeige orange gefärbt.",
+                                                                     "en":  "BO3: The IP field is above the console and receiver port. The footer was rearranged and the Discord text is orange.",
+                                                                     "fr":  "BO3 : le champ IP est au-dessus de la console et du port récepteur. Le pied de page est réorganisé et le texte Discord est orange.",
+                                                                     "es":  "BO3: el campo IP está sobre la consola y el puerto receptor. Se reorganizó el pie y el texto de Discord es naranja.",
+                                                                     "pt":  "BO3: o campo IP fica acima da consola e da porta de receção. O rodapé foi reorganizado e o texto Discord está laranja.",
+                                                                     "it":  "BO3: il campo IP è sopra console e porta ricevente. Il piè di pagina è stato riordinato e il testo Discord è arancione.",
+                                                                     "ru":  "BO3: поле IP расположено над консолью и портом приёмника. Нижняя панель обновлена, текст Discord стал оранжевым.",
+                                                                     "tr":  "BO3: IP alanı konsol ve alıcı bağlantı noktasının üstünde. Alt çubuk düzenlendi, Discord metni turuncu oldu.",
+                                                                     "pl":  "BO3: pole IP jest nad konsolą i portem odbiornika. Stopkę zmieniono, a tekst Discord jest pomarańczowy.",
+                                                                     "ja":  "BO3：IP欄をコンソールと受信ポートの上に配置しました。下部の配置を変更し、Discordの文字をオレンジ色にしました。",
+                                                                     "zh":  "BO3：IP 输入框位于主机和接收端口上方。底栏已重新排布，Discord 文字改为橙色。",
+                                                                     "ko":  "BO3: IP 입력란을 콘솔과 수신 포트 위에 배치했습니다. 하단 표시줄을 정리하고 Discord 글자를 주황색으로 바꿨습니다.",
+                                                                     "nl":  "BO3: het IP-veld staat boven console en ontvangstpoort. De voettekst is opnieuw ingedeeld en de Discord-tekst is oranje."
+                                                                 },
+                                                        "platform":  ""
+                                                    },
+                                                    {
+                                                        "text":  {
+                                                                     "de":  "BO3: Die Konsolenverbindung zeigt die IP-Adresse. Beide IP-Felder bleiben synchron.",
+                                                                     "en":  "BO3: Console connection shows the IP address. Both IP fields stay in sync.",
+                                                                     "fr":  "BO3 : la connexion console affiche l’adresse IP. Les deux champs IP restent synchronisés.",
+                                                                     "es":  "BO3: la conexión de consola muestra la IP. Ambos campos IP se mantienen sincronizados.",
+                                                                     "pt":  "BO3: a ligação da consola mostra o IP. Os dois campos IP ficam sincronizados.",
+                                                                     "it":  "BO3: la connessione console mostra l’IP. I due campi IP restano sincronizzati.",
+                                                                     "ru":  "BO3: в подключении консоли отображается IP-адрес. Оба поля IP синхронизируются.",
+                                                                     "tr":  "BO3: Konsol bağlantısı IP adresini gösterir. İki IP alanı eşzamanlı kalır.",
+                                                                     "pl":  "BO3: połączenie konsoli pokazuje adres IP. Oba pola IP są synchronizowane.",
+                                                                     "ja":  "BO3：本体接続にIPアドレスを表示し、両方のIP欄を同期します。",
+                                                                     "zh":  "BO3：主机连接区域显示 IP 地址，两个 IP 输入框保持同步。",
+                                                                     "ko":  "BO3: 콘솔 연결에 IP 주소가 표시되고 두 IP 입력란이 동기화됩니다.",
+                                                                     "nl":  "BO3: consoleverbinding toont het IP-adres. Beide IP-velden blijven gesynchroniseerd."
+                                                                 },
+                                                        "platform":  ""
+                                                    }
+                                                ],
+                                      "added":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3: PS4- und PS5-Debug-Dateien werden getrennt ausgewählt. Buttons und vertikale Ansicht wurden überarbeitet.",
+                                                                     "en":  "BO3: PS4 and PS5 debug files are selected separately. Buttons and vertical layout were updated.",
+                                                                     "es":  "BO3: Los archivos de depuración de PS4 y PS5 se seleccionan por separado. Se actualizaron los botones y el diseño vertical.",
+                                                                     "fr":  "BO3 : les fichiers de débogage PS4 et PS5 sont sélectionnés séparément. Les boutons et la disposition verticale ont été améliorés.",
+                                                                     "pt":  "BO3: Os arquivos de depuração de PS4 e PS5 são selecionados separadamente. Os botões e o layout vertical foram atualizados.",
+                                                                     "it":  "BO3: I file di debug PS4 e PS5 vengono selezionati separatamente. Pulsanti e layout verticale aggiornati.",
+                                                                     "ru":  "BO3: Файлы отладки PS4 и PS5 выбираются отдельно. Кнопки и вертикальный макет обновлены.",
+                                                                     "tr":  "BO3: PS4 ve PS5 hata ayıklama dosyaları ayrı seçilir. Düğmeler ve dikey düzen güncellendi.",
+                                                                     "pl":  "BO3: Pliki debugowania PS4 i PS5 są wybierane osobno. Zmieniono przyciski i układ pionowy.",
+                                                                     "ja":  "BO3：PS4 と PS5 のデバッグファイルを個別に選択します。ボタンと縦レイアウトを更新しました。",
+                                                                     "zh":  "BO3：分别选择 PS4 和 PS5 调试文件。按钮和纵向布局已更新。",
+                                                                     "ko":  "BO3: PS4와 PS5 디버그 파일을 따로 선택합니다. 버튼과 세로 레이아웃을 업데이트했습니다.",
+                                                                     "nl":  "BO3: PS4- en PS5-debugbestanden worden apart geselecteerd. Knoppen en verticale indeling zijn bijgewerkt."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3: Neues Layout mit gemeinsamem ELF-, LUA-, Log- und Spoof-Fenster.",
+                                                                     "en":  "BO3: New layout groups ELF, LUA, logs and spoof controls.",
+                                                                     "es":  "BO3: El nuevo diseño agrupa ELF, LUA, registros y controles spoof.",
+                                                                     "fr":  "BO3 : la nouvelle disposition regroupe ELF, LUA, journaux et commandes spoof.",
+                                                                     "pt":  "BO3: O novo layout reúne ELF, LUA, logs e controles spoof.",
+                                                                     "it":  "BO3: Il nuovo layout raggruppa ELF, LUA, registri e controlli spoof.",
+                                                                     "ru":  "BO3: Новый макет объединяет ELF, LUA, журналы и кнопки spoof.",
+                                                                     "tr":  "BO3: Yeni düzen ELF, LUA, günlükler ve spoof kontrollerini birleştiriyor.",
+                                                                     "pl":  "BO3: Nowy układ łączy ELF, LUA, dzienniki i przyciski spoof.",
+                                                                     "ja":  "BO3：ELF、LUA、ログ、Spoof をまとめた新しいレイアウト。",
+                                                                     "zh":  "BO3：新布局将 ELF、LUA、日志和 Spoof 控件合并。",
+                                                                     "ko":  "BO3: ELF, LUA, 로그 및 스푸핑을 통합한 새 레이아웃입니다.",
+                                                                     "nl":  "BO3: Nieuwe indeling met ELF, LUA, logs en spoofknoppen samen."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3: Lua, ELF und Spoof sind jetzt kompakt zusammengefasst. Spoof-Modi lassen sich direkt auswählen.",
+                                                                     "en":  "BO3: Lua, ELF and spoof controls are now grouped together. Spoof modes can be applied directly.",
+                                                                     "es":  "BO3: Los controles Lua, ELF y spoof están agrupados. Los modos spoof se aplican directamente.",
+                                                                     "fr":  "BO3 : les commandes Lua, ELF et spoof sont regroupées. Les modes spoof s’appliquent directement.",
+                                                                     "pt":  "BO3: Os controles Lua, ELF e spoof estão agrupados. Os modos spoof podem ser aplicados diretamente.",
+                                                                     "it":  "BO3: I controlli Lua, ELF e spoof sono raggruppati. Le modalità spoof si applicano direttamente.",
+                                                                     "ru":  "BO3: Элементы Lua, ELF и spoof объединены. Режимы spoof можно применять напрямую.",
+                                                                     "tr":  "BO3: Lua, ELF ve spoof denetimleri birleştirildi. Spoof modları doğrudan uygulanabilir.",
+                                                                     "pl":  "BO3: Kontrolki Lua, ELF i spoof połączono. Tryby spoof można stosować bezpośrednio.",
+                                                                     "ja":  "BO3：Lua、ELF、Spoof をまとめました。Spoof モードを直接適用できます。",
+                                                                     "zh":  "BO3：Lua、ELF 和 Spoof 控件已合并，可直接应用 Spoof 模式。",
+                                                                     "ko":  "BO3: Lua, ELF 및 스푸핑 컨트롤을 통합했습니다. 스푸핑 모드를 바로 적용할 수 있습니다.",
+                                                                     "nl":  "BO3: Lua-, ELF- en spoofbediening zijn samengevoegd. Spoofmodi zijn direct toe te passen."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3: PS4-Verbindung und Aktionen für GSC, Lua und ELF ergänzt.",
+                                                                     "en":  "BO3: Added PS4 connection and actions for GSC, Lua and ELF.",
+                                                                     "es":  "BO3: Se añadieron la conexión PS4 y acciones para GSC, Lua y ELF.",
+                                                                     "fr":  "BO3 : ajout de la connexion PS4 et des actions GSC, Lua et ELF.",
+                                                                     "pt":  "BO3: Conexão PS4 e ações para GSC, Lua e ELF adicionadas.",
+                                                                     "it":  "BO3: Aggiunte la connessione PS4 e le azioni GSC, Lua ed ELF.",
+                                                                     "ru":  "BO3: Добавлены подключение PS4 и действия для GSC, Lua и ELF.",
+                                                                     "tr":  "BO3: PS4 bağlantısı ve GSC, Lua, ELF işlemleri eklendi.",
+                                                                     "pl":  "BO3: Dodano połączenie PS4 i działania GSC, Lua oraz ELF.",
+                                                                     "ja":  "BO3：PS4 接続と GSC、Lua、ELF の操作を追加しました。",
+                                                                     "zh":  "BO3：新增 PS4 连接及 GSC、Lua、ELF 操作。",
+                                                                     "ko":  "BO3: PS4 연결과 GSC, Lua, ELF 작업을 추가했습니다.",
+                                                                     "nl":  "BO3: PS4-verbinding en acties voor GSC, Lua en ELF toegevoegd."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3: Lokale Payload-Dateien können für PS4 und PS5 getrennt verwaltet werden.",
+                                                                     "en":  "BO3: Local payload files can be managed separately for PS4 and PS5.",
+                                                                     "es":  "BO3: Los archivos payload locales se pueden gestionar por separado para PS4 y PS5.",
+                                                                     "fr":  "BO3 : les fichiers payload locaux peuvent être gérés séparément pour PS4 et PS5.",
+                                                                     "pt":  "BO3: Os arquivos payload locais podem ser gerenciados separadamente para PS4 e PS5.",
+                                                                     "it":  "BO3: I file payload locali possono essere gestiti separatamente per PS4 e PS5.",
+                                                                     "ru":  "BO3: Локальные файлы payload можно отдельно хранить для PS4 и PS5.",
+                                                                     "tr":  "BO3: Yerel payload dosyaları PS4 ve PS5 için ayrı yönetilebilir.",
+                                                                     "pl":  "BO3: Lokalne pliki payload można zarządzać osobno dla PS4 i PS5.",
+                                                                     "ja":  "BO3：PS4 と PS5 のローカルペイロードファイルを個別に管理できます。",
+                                                                     "zh":  "BO3：可分别管理 PS4 和 PS5 的本地载荷文件。",
+                                                                     "ko":  "BO3: PS4와 PS5의 로컬 페이로드 파일을 별도로 관리할 수 있습니다.",
+                                                                     "nl":  "BO3: Lokale payloadbestanden kunnen apart worden beheerd voor PS4 en PS5."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3: Lokale Meldungstexte lassen sich unter Logs bearbeiten, speichern und vorab ansehen.",
+                                                                     "en":  "BO3: Local message templates can be edited, saved and previewed under Logs.",
+                                                                     "fr":  "BO3 : les textes de notification locaux peuvent être modifiés, enregistrés et prévisualisés dans les journaux.",
+                                                                     "es":  "BO3: los textos locales se pueden editar, guardar y previsualizar en Registros.",
+                                                                     "pt":  "BO3: os textos locais podem ser editados, guardados e pré-visualizados nos registos.",
+                                                                     "it":  "BO3: i testi locali si possono modificare, salvare e visualizzare in anteprima nei log.",
+                                                                     "ru":  "BO3: локальные тексты уведомлений можно редактировать, сохранять и просматривать в журналах.",
+                                                                     "tr":  "BO3: Yerel mesaj metinleri Günlükler bölümünde düzenlenebilir, kaydedilebilir ve önizlenebilir.",
+                                                                     "pl":  "BO3: lokalne teksty komunikatów można edytować, zapisywać i podglądać w dziennikach.",
+                                                                     "ja":  "BO3：ログからローカルの通知文を編集、保存、プレビューできます。",
+                                                                     "zh":  "BO3：可在日志中编辑、保存和预览本地消息模板。",
+                                                                     "ko":  "BO3: 로그에서 로컬 메시지 텍스트를 편집하고 저장하고 미리 볼 수 있습니다.",
+                                                                     "nl":  "BO3: lokale berichtteksten zijn onder Logs te bewerken, op te slaan en vooraf te bekijken."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Infektionen: Himmel Nacht (SKY4) lässt sich anwenden und entfernen. Der Clantag SKY4 aktiviert den Effekt ebenfalls.",
+                                                                     "en":  "Infections: Night sky (SKY4) can be applied and removed. The SKY4 clan tag also activates the effect.",
+                                                                     "fr":  "Infections : le ciel de nuit (SKY4) peut être appliqué et retiré. La marque SKY4 active également l’effet.",
+                                                                     "es":  "Infecciones: se puede aplicar y quitar el cielo nocturno (SKY4). La etiqueta SKY4 también activa el efecto.",
+                                                                     "pt":  "Infecções: é possível aplicar e remover o céu noturno (SKY4). A etiqueta SKY4 também ativa o efeito.",
+                                                                     "it":  "Infezioni: il cielo notturno (SKY4) si può applicare e rimuovere. Il tag SKY4 attiva anche l’effetto.",
+                                                                     "ru":  "Инфекции: ночное небо (SKY4) можно включить и убрать. Клан-тег SKY4 также активирует эффект.",
+                                                                     "tr":  "Enfeksiyonlar: gece gökyüzü (SKY4) uygulanabilir ve kaldırılabilir. SKY4 klan etiketi de efekti etkinleştirir.",
+                                                                     "pl":  "Infekcje: można włączyć i usunąć nocne niebo (SKY4). Tag klanu SKY4 również aktywuje efekt.",
+                                                                     "ja":  "感染：夜空（SKY4）を適用・解除できます。クランタグ SKY4 でも効果を有効にできます。",
+                                                                     "zh":  "感染效果：可应用和移除夜空（SKY4）。战队标签 SKY4 也能启用此效果。",
+                                                                     "ko":  "감염 효과: 밤하늘(SKY4)을 적용하고 해제할 수 있습니다. 클랜 태그 SKY4로도 효과를 활성화할 수 있습니다.",
+                                                                     "nl":  "Infecties: nachthemel (SKY4) kan worden toegepast en verwijderd. De clantag SKY4 activeert het effect ook."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "pl":  "Nowy wybór gry ze zwartym widokiem BO3 i własną biblioteką menu.",
+                                                                     "nl":  "Nieuwe spelkeuze met compacte BO3-weergave en eigen menubibliotheek.",
+                                                                     "ko":  "간결한 BO3 화면과 전용 메뉴 라이브러리를 갖춘 게임 선택기.",
+                                                                     "en":  "New game selector with a compact BO3 view and its own menu library.",
+                                                                     "ru":  "Новый выбор игры с компактным видом BO3 и собственной библиотекой меню.",
+                                                                     "pt":  "Novo seletor de jogos com vista compacta de BO3 e biblioteca própria.",
+                                                                     "es":  "Nuevo selector de juegos con vista compacta de BO3 y biblioteca propia.",
+                                                                     "ja":  "コンパクトな BO3 画面と専用メニューライブラリを備えたゲーム選択。",
+                                                                     "de":  "Neue Spielauswahl mit kompakter BO3-Ansicht und eigener Menü-Bibliothek.",
+                                                                     "tr":  "Kompakt BO3 görünümü ve kendi menü kitaplığı ile yeni oyun seçimi.",
+                                                                     "zh":  "新增游戏选择器、紧凑的 BO3 视图和专用菜单库。",
+                                                                     "fr":  "Nouvelle sélection de jeux avec vue compacte de BO3 et bibliothèque dédiée.",
+                                                                     "it":  "Nuova selezione giochi con vista compatta di BO3 e libreria dedicata."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3: Die zwölf GSC-Menüs aus dem vorhandenen Paket sind in der Bibliothek nach Spielmodus sortiert.",
+                                                                     "en":  "BO3: The twelve GSC menus from the existing package are listed by game mode in the library.",
+                                                                     "fr":  "BO3 : les douze menus GSC du paquet existant sont classés par mode dans la bibliothèque.",
+                                                                     "es":  "BO3: los doce menús GSC del paquete existente están ordenados por modo en la biblioteca.",
+                                                                     "pt":  "BO3: os doze menus GSC do pacote existente estão organizados por modo na biblioteca.",
+                                                                     "it":  "BO3: i dodici menu GSC del pacchetto esistente sono ordinati per modalità nella libreria.",
+                                                                     "ru":  "BO3: двенадцать GSC-меню из имеющегося пакета распределены в библиотеке по режимам.",
+                                                                     "tr":  "BO3: Mevcut paketteki on iki GSC menüsü kitaplıkta oyun moduna göre sıralandı.",
+                                                                     "pl":  "BO3: dwanaście menu GSC z istniejącego pakietu uporządkowano w bibliotece według trybu.",
+                                                                     "ja":  "BO3：既存パッケージの12個のGSCメニューをゲームモード別にライブラリへ登録しました。",
+                                                                     "zh":  "BO3：现有包中的十二个 GSC 菜单已按游戏模式整理到库中。",
+                                                                     "ko":  "BO3: 기존 패키지의 GSC 메뉴 12개를 게임 모드별로 라이브러리에 정리했습니다.",
+                                                                     "nl":  "BO3: de twaalf GSC-menu’s uit het bestaande pakket zijn per spelmodus in de bibliotheek gesorteerd."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "text":  {
+                                                                     "de":  "BO3: Die Sprache lässt sich jetzt direkt in der Fußzeile auswählen.",
+                                                                     "en":  "BO3: You can now choose the language directly in the footer.",
+                                                                     "fr":  "BO3 : la langue peut désormais être choisie directement dans le pied de page.",
+                                                                     "es":  "BO3: ahora puedes elegir el idioma directamente en el pie de página.",
+                                                                     "pt":  "BO3: agora pode escolher o idioma diretamente no rodapé.",
+                                                                     "it":  "BO3: ora puoi scegliere la lingua direttamente nel piè di pagina.",
+                                                                     "ru":  "BO3: язык теперь можно выбрать прямо в нижней панели.",
+                                                                     "tr":  "BO3: Dil artık alt çubuktan seçilebilir.",
+                                                                     "pl":  "BO3: język można teraz wybrać bezpośrednio na pasku u dołu.",
+                                                                     "ja":  "BO3：下部のバーから言語を選択できるようになりました。",
+                                                                     "zh":  "BO3：现在可以直接在底栏选择语言。",
+                                                                     "ko":  "BO3: 이제 하단 표시줄에서 언어를 선택할 수 있습니다.",
+                                                                     "nl":  "BO3: je kunt de taal nu direct in de voettekst kiezen."
+                                                                 },
+                                                        "platform":  ""
+                                                    }
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.006",
                         "notes":  {
@@ -153,5 +755,5 @@
                     }
                 ],
     "package":  "update.zip",
-    "size":  13389118
+    "size":  16147862
 }
