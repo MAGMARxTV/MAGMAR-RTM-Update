@@ -1,5 +1,5 @@
 {
-    "version":  "1.015",
+    "version":  "1.016",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,73 +10,19 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Bei BO3 kannst du wieder zwischen PS4 und PS5 wählen. Die PS5 bekommt ihren Debug, danach läuft Verbinden, Anbinden und Laden über denselben Weg.",
-                                                 "en":  "In BO3 you can choose PS4 or PS5 again. The PS5 receives its debug, then connect, attach and load use the same path.",
-                                                 "es":  "En BO3 puedes volver a elegir entre PS4 y PS5. La PS5 recibe su depuración y después conectar, vincular y cargar usan el mismo camino.",
-                                                 "fr":  "Dans BO3, tu peux à nouveau choisir PS4 ou PS5. La PS5 reçoit son débogage, puis la connexion, l’attache et le chargement suivent le même chemin.",
-                                                 "pt":  "No BO3 você pode escolher de novo entre PS4 e PS5. A PS5 recebe o debug dela e depois ligar, anexar e carregar usam o mesmo caminho.",
-                                                 "it":  "In BO3 puoi di nuovo scegliere tra PS4 e PS5. La PS5 riceve il suo debug, poi connessione, aggancio e caricamento usano lo stesso percorso.",
-                                                 "ru":  "В BO3 снова можно выбрать PS4 или PS5. PS5 получает свою отладку, затем подключение, привязка и загрузка идут тем же путём.",
-                                                 "tr":  "BO3’te yine PS4 veya PS5 seçebilirsin. PS5 kendi hata ayıklamasını alır, sonra bağlanma, ekleme ve yükleme aynı yolu kullanır.",
-                                                 "pl":  "W BO3 znów możesz wybrać PS4 albo PS5. PS5 dostaje swój debug, a potem łączenie, podpinanie i wczytywanie idą tą samą drogą.",
-                                                 "ja":  "BO3 で再び PS4 と PS5 を選べます。PS5 は専用のデバッグを受け取り、その後の接続、アタッチ、読み込みは同じ道です。",
-                                                 "zh":  "BO3 可以再次在 PS4 和 PS5 之间选择。PS5 会收到它的调试，之后的连接、绑定和加载走同一条路。",
-                                                 "ko":  "BO3에서 다시 PS4와 PS5를 고를 수 있습니다. PS5는 자기 디버그를 받고, 그다음 연결, 붙이기, 불러오기는 같은 길을 씁니다.",
-                                                 "nl":  "Bij BO3 kun je weer tussen PS4 en PS5 kiezen. De PS5 krijgt zijn debug, daarna lopen verbinden, koppelen en laden via dezelfde weg."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Bei unklaren Anmeldefehlern steht jetzt: ChatGPT fragen, den Schlüssel nicht eingeben. Wenn nichts funktioniert: Schlüssel aufschreiben, AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM und AppData\\Local\\MAGMAR-GameHub komplett löschen und das Programm neu von Discord holen.",
-                                                 "en":  "Unclear sign-in errors now say: ask ChatGPT, and do not enter the key. If nothing works: write down the key, delete AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM and AppData\\Local\\MAGMAR-GameHub completely, and get the program again from Discord.",
-                                                 "es":  "Los errores de inicio poco claros dicen ahora: pregunta a ChatGPT y no introduzcas la clave. Si nada funciona: anota la clave, borra por completo AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM y AppData\\Local\\MAGMAR-GameHub, y descarga el programa de nuevo desde Discord.",
-                                                 "fr":  "Les erreurs de connexion peu claires disent maintenant : demander à ChatGPT, sans donner la clé. Si rien ne marche : noter la clé, supprimer complètement AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM et AppData\\Local\\MAGMAR-GameHub, puis reprendre le programme sur Discord.",
-                                                 "pt":  "Erros de início pouco claros dizem agora: pergunte ao ChatGPT e não dê a chave. Se nada funcionar: anote a chave, apague por completo AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM e AppData\\Local\\MAGMAR-GameHub, e baixe o programa de novo no Discord.",
-                                                 "it":  "Gli errori di accesso poco chiari dicono ora: chiedi a ChatGPT e non dare la chiave. Se non funziona nulla: segna la chiave, elimina del tutto AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM e AppData\\Local\\MAGMAR-GameHub, e scarica di nuovo il programma da Discord.",
-                                                 "ru":  "Неясные ошибки входа теперь говорят: спросите ChatGPT и не давайте ключ. Если ничего не помогает: запишите ключ, полностью удалите AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM и AppData\\Local\\MAGMAR-GameHub и снова скачайте программу из Discord.",
-                                                 "tr":  "Belirsiz oturum hataları artık şunu söyler: ChatGPT’ye sor, anahtarı verme. Hiçbir şey işe yaramazsa: anahtarı yaz, AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM ve AppData\\Local\\MAGMAR-GameHub klasörlerini tamamen sil ve programı Discord’dan yeniden al.",
-                                                 "pl":  "Niejasne błędy logowania mówią teraz: zapytaj ChatGPT i nie podawaj klucza. Jeśli nic nie działa: zapisz klucz, usuń całkowicie AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM i AppData\\Local\\MAGMAR-GameHub, a program pobierz ponownie z Discorda.",
-                                                 "ja":  "分かりにくいログインエラーには、ChatGPT に聞き、キーは渡さない、と出ます。何も効かない場合はキーを書き留め、AppData\\Roaming\\MAGMAR-RTM、AppData\\Local\\MAGMAR-RTM、AppData\\Local\\MAGMAR-GameHub を完全に削除し、Discord からプログラムを取り直してください。",
-                                                 "zh":  "不清楚的登录错误现在会写：问 ChatGPT，不要把密钥给它。如果都不行：先抄下密钥，完整删除 AppData\\Roaming\\MAGMAR-RTM、AppData\\Local\\MAGMAR-RTM 和 AppData\\Local\\MAGMAR-GameHub，再从 Discord 重新获取程序。",
-                                                 "ko":  "분명하지 않은 로그인 오류에는 ChatGPT에게 묻고 키는 주지 말라고 나옵니다. 아무것도 안 되면 키를 적어 두고 AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM, AppData\\Local\\MAGMAR-GameHub 를 완전히 지운 다음 Discord에서 프로그램을 다시 받으세요.",
-                                                 "nl":  "Onduidelijke aanmeldfouten zeggen nu: vraag ChatGPT en geef de sleutel niet. Als niets werkt: schrijf de sleutel op, verwijder AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM en AppData\\Local\\MAGMAR-GameHub helemaal, en haal het programma opnieuw van Discord."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Die Zombie-Einstellungen liegen jetzt bei den übrigen Einstellungen in AppData\\Roaming\\MAGMAR-RTM. Der alte Extra-Ordner wird beim Start übernommen und danach gelöscht.",
-                                                 "en":  "Zombies settings now sit with the other settings in AppData\\Roaming\\MAGMAR-RTM. The old extra folder is taken over at startup and then deleted.",
-                                                 "es":  "Los ajustes de Zombies están ahora con el resto en AppData\\Roaming\\MAGMAR-RTM. La carpeta extra antigua se toma al iniciar y después se borra.",
-                                                 "fr":  "Les réglages Zombies sont maintenant avec les autres dans AppData\\Roaming\\MAGMAR-RTM. L’ancien dossier en plus est repris au démarrage, puis supprimé.",
-                                                 "pt":  "As definições de Zombies ficam agora com as outras em AppData\\Roaming\\MAGMAR-RTM. A pasta extra antiga é assumida ao iniciar e depois apagada.",
-                                                 "it":  "Le impostazioni Zombie stanno ora con le altre in AppData\\Roaming\\MAGMAR-RTM. La vecchia cartella extra viene presa all’avvio e poi eliminata.",
-                                                 "ru":  "Настройки зомби теперь лежат вместе с остальными в AppData\\Roaming\\MAGMAR-RTM. Старая лишняя папка переносится при запуске и затем удаляется.",
-                                                 "tr":  "Zombie ayarları artık diğer ayarlarla birlikte AppData\\Roaming\\MAGMAR-RTM içinde. Eski ek klasör başlangıçta alınır ve sonra silinir.",
-                                                 "pl":  "Ustawienia zombie są teraz razem z pozostałymi w AppData\\Roaming\\MAGMAR-RTM. Stary dodatkowy folder jest przejmowany przy starcie i potem usuwany.",
-                                                 "ja":  "ゾンビの設定は、ほかの設定と同じ AppData\\Roaming\\MAGMAR-RTM に入ります。古い追加フォルダーは起動時に引き継がれ、その後削除されます。",
-                                                 "zh":  "僵尸设置现在和其他设置一起放在 AppData\\Roaming\\MAGMAR-RTM。旧的额外文件夹会在启动时接手，然后删除。",
-                                                 "ko":  "좀비 설정은 이제 다른 설정과 함께 AppData\\Roaming\\MAGMAR-RTM에 있습니다. 예전 추가 폴더는 시작할 때 가져온 뒤 삭제됩니다.",
-                                                 "nl":  "De zombie-instellingen staan nu bij de andere instellingen in AppData\\Roaming\\MAGMAR-RTM. De oude extra map wordt bij het starten overgenomen en daarna verwijderd."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Das Anmeldefenster öffnet sich in der Mitte des Bildschirms. Die Fehlerliste ist ganz zu sehen und muss nicht mehr gescrollt werden.",
-                                                 "en":  "The sign-in window opens in the middle of the screen. The error list is fully visible and no longer needs scrolling.",
-                                                 "es":  "La ventana de inicio se abre en el centro de la pantalla. La lista de errores se ve entera y ya no hay que desplazarla.",
-                                                 "fr":  "La fenêtre de connexion s’ouvre au milieu de l’écran. La liste d’erreurs est entièrement visible et n’a plus besoin d’être défilée.",
-                                                 "pt":  "A janela de início abre no meio do ecrã. A lista de erros aparece inteira e já não precisa de ser deslocada.",
-                                                 "it":  "La finestra di accesso si apre al centro dello schermo. L’elenco degli errori si vede tutto e non va più fatto scorrere.",
-                                                 "ru":  "Окно входа открывается по центру экрана. Список ошибок виден целиком, прокручивать его больше не нужно.",
-                                                 "tr":  "Oturum penceresi ekranın ortasında açılır. Hata listesi tamamen görünür ve artık kaydırılmaz.",
-                                                 "pl":  "Okno logowania otwiera się na środku ekranu. Lista błędów jest widoczna w całości i nie trzeba jej już przewijać.",
-                                                 "ja":  "ログイン画面は画面の中央に開きます。エラー一覧は全部見え、スクロールは不要です。",
-                                                 "zh":  "登录窗口会在屏幕正中间打开。错误列表全部可见，不用再滚动。",
-                                                 "ko":  "로그인 창이 화면 한가운데에 열립니다. 오류 목록이 전부 보이고 더 이상 스크롤하지 않아도 됩니다.",
-                                                 "nl":  "Het aanmeldvenster opent in het midden van het scherm. De foutenlijst is helemaal te zien en hoeft niet meer te worden gescrold."
+                                                 "de":  "Auf der Update-Seite scrollt die Liste jetzt auch mit dem Mausrad.",
+                                                 "en":  "On the update page the list now also scrolls with the mouse wheel.",
+                                                 "es":  "En la página de actualizaciones la lista ahora también se desplaza con la rueda del ratón.",
+                                                 "fr":  "Sur la page des mises à jour, la liste défile maintenant aussi avec la molette.",
+                                                 "pt":  "Na página de atualizações a lista agora também rola com a roda do rato.",
+                                                 "it":  "Nella pagina degli aggiornamenti l’elenco ora scorre anche con la rotella del mouse.",
+                                                 "ru":  "На странице обновлений список теперь прокручивается и колёсиком мыши.",
+                                                 "tr":  "Güncelleme sayfasında liste artık fare tekerleğiyle de kayar.",
+                                                 "pl":  "Na stronie aktualizacji lista przewija się teraz także kółkiem myszy.",
+                                                 "ja":  "アップデート画面の一覧は、マウスホイールでもスクロールできるようになりました。",
+                                                 "zh":  "更新页面上的列表现在也可以用鼠标滚轮滚动。",
+                                                 "ko":  "업데이트 화면의 목록이 이제 마우스 휠로도 스크롤됩니다.",
+                                                 "nl":  "Op de updatepagina scrollt de lijst nu ook met het muiswiel."
                                              }
                                 }
                             ],
@@ -85,6 +31,34 @@
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.016",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Auf der Update-Seite scrollt die Liste jetzt auch mit dem Mausrad.",
+                                                                     "en":  "On the update page the list now also scrolls with the mouse wheel.",
+                                                                     "es":  "En la página de actualizaciones la lista ahora también se desplaza con la rueda del ratón.",
+                                                                     "fr":  "Sur la page des mises à jour, la liste défile maintenant aussi avec la molette.",
+                                                                     "pt":  "Na página de atualizações a lista agora também rola com a roda do rato.",
+                                                                     "it":  "Nella pagina degli aggiornamenti l’elenco ora scorre anche con la rotella del mouse.",
+                                                                     "ru":  "На странице обновлений список теперь прокручивается и колёсиком мыши.",
+                                                                     "tr":  "Güncelleme sayfasında liste artık fare tekerleğiyle de kayar.",
+                                                                     "pl":  "Na stronie aktualizacji lista przewija się teraz także kółkiem myszy.",
+                                                                     "ja":  "アップデート画面の一覧は、マウスホイールでもスクロールできるようになりました。",
+                                                                     "zh":  "更新页面上的列表现在也可以用鼠标滚轮滚动。",
+                                                                     "ko":  "업데이트 화면의 목록이 이제 마우스 휠로도 스크롤됩니다.",
+                                                                     "nl":  "Op de updatepagina scrollt de lijst nu ook met het muiswiel."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.015",
                         "notes":  {
@@ -286,54 +260,8 @@
 
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.010",
-                        "notes":  {
-                                      "fixed":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Beim Verbinden zeigt das Log den Debug, der auf der Konsole antwortet.",
-                                                                     "en":  "When you connect, the log shows the debug that answers on the console.",
-                                                                     "es":  "Al conectar, el registro muestra la depuración que responde en la consola.",
-                                                                     "fr":  "Lors de la connexion, le journal affiche le débogage qui répond sur la console.",
-                                                                     "pt":  "Ao ligar, o registo mostra a depuração que responde na consola.",
-                                                                     "it":  "Quando ti connetti, il registro mostra il debug che risponde sulla console.",
-                                                                     "ru":  "При подключении журнал показывает отладку, которая отвечает на консоли.",
-                                                                     "tr":  "Bağlanınca günlük, konsolda yanıt veren hata ayıklamayı gösterir.",
-                                                                     "pl":  "Przy łączeniu dziennik pokazuje debug, który odpowiada na konsoli.",
-                                                                     "ja":  "接続すると、ログは本体で応答しているデバッグを表示します。",
-                                                                     "zh":  "连接时，日志会显示主机上正在应答的调试。",
-                                                                     "ko":  "연결하면 로그에 콘솔에서 응답하는 디버그가 표시됩니다.",
-                                                                     "nl":  "Bij verbinden toont het log de debug die op de console antwoordt."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Wenn schon ein Debug läuft, nennt Debug senden seinen Namen und bricht ab.",
-                                                                     "en":  "If a debug is already running, sending the debug names it and stops.",
-                                                                     "es":  "Si ya hay una depuración en marcha, el envío dice su nombre y se cancela.",
-                                                                     "fr":  "Si un débogage tourne déjà, l’envoi indique son nom et s’arrête.",
-                                                                     "pt":  "Se já estiver a correr uma depuração, o envio diz o nome e para.",
-                                                                     "it":  "Se un debug è già in esecuzione, l’invio ne dice il nome e si interrompe.",
-                                                                     "ru":  "Если отладка уже запущена, отправка называет её и прерывается.",
-                                                                     "tr":  "Zaten bir hata ayıklama çalışıyorsa gönderme onun adını söyler ve durur.",
-                                                                     "pl":  "Jeśli debug już działa, wysyłanie podaje jego nazwę i zostaje przerwane.",
-                                                                     "ja":  "デバッグがすでに動いているときは、送信がその名前を示して中止します。",
-                                                                     "zh":  "如果已有调试在运行，发送会写出它的名称并中止。",
-                                                                     "ko":  "디버그가 이미 실행 중이면 보내기가 그 이름을 알리고 중단됩니다.",
-                                                                     "nl":  "Als er al een debug draait, noemt het verzenden de naam en stopt het."
-                                                                 }
-                                                    }
-                                                ],
-                                      "added":  [
-
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  16174875
+    "size":  16174874
 }
