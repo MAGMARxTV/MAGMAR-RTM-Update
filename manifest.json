@@ -1,5 +1,5 @@
 {
-    "version":  "1.012",
+    "version":  "1.013",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -7,42 +7,7 @@
                 ],
     "notes":  {
                   "fixed":  [
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "BO3 ist nur noch für die PS4. Die Konsole zeigt PS4 und lässt sich nicht mehr umstellen. Die IP-Beschriftung heißt PS4 IP-Adresse.",
-                                                 "en":  "BO3 is now only for the PS4. The console shows PS4 and can no longer be switched. The IP label is PS4 IP address.",
-                                                 "es":  "BO3 es ahora solo para PS4. La consola muestra PS4 y ya no se puede cambiar. La etiqueta de IP es Dirección IP de PS4.",
-                                                 "fr":  "BO3 est désormais uniquement pour la PS4. La console affiche PS4 et ne peut plus être changée. Le libellé IP est Adresse IP PS4.",
-                                                 "pt":  "O BO3 agora é só para a PS4. A consola mostra PS4 e já não pode ser alterada. O rótulo de IP é Endereço IP da PS4.",
-                                                 "it":  "BO3 è ora solo per PS4. La console mostra PS4 e non si può più cambiare. L\u0027etichetta IP è Indirizzo IP PS4.",
-                                                 "ru":  "BO3 теперь только для PS4. Консоль показывает PS4 и больше не переключается. Подпись IP: IP-адрес PS4.",
-                                                 "tr":  "BO3 artık yalnızca PS4 içindir. Konsol PS4 gösterir ve artık değiştirilemez. IP etiketi PS4 IP adresi.",
-                                                 "pl":  "BO3 jest teraz tylko dla PS4. Konsola pokazuje PS4 i nie da się jej już zmienić. Etykieta IP to Adres IP PS4.",
-                                                 "ja":  "BO3はPS4専用になりました。コンソールはPS4のままで、切り替えできません。IPの表示は「PS4のIPアドレス」です。",
-                                                 "zh":  "BO3 现在仅支持 PS4。主机显示 PS4，无法再切换。IP 标签为 PS4 IP 地址。",
-                                                 "ko":  "BO3는 이제 PS4 전용입니다. 콘솔은 PS4로 표시되며 더 이상 바꿀 수 없습니다. IP 표시는 PS4 IP 주소입니다.",
-                                                 "nl":  "BO3 is nu alleen voor de PS4. De console toont PS4 en kan niet meer worden omgezet. Het IP-label is PS4 IP-adres."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "BO3: Anbinden, ELF und Spoof laufen wieder wie im bisherigen Ablauf. LUA schickt nicht mehr denselben Text wie Spoof Lobby. Ein Klick während eines laufenden Schritts wird nicht mehr verworfen.",
-                                                 "en":  "BO3: Attach, ELF and spoof work like the previous flow again. LUA no longer sends the same text as Spoof Lobby. A click during a running step is no longer dropped.",
-                                                 "es":  "BO3: Vincular, ELF y spoof vuelven a funcionar como en el flujo anterior. LUA ya no envía el mismo texto que Spoof Lobby. Un clic durante un paso en curso ya no se descarta.",
-                                                 "fr":  "BO3 : Lier, ELF et spoof suivent de nouveau l’ancien déroulement. LUA n’envoie plus le même texte que Spoof Lobby. Un clic pendant une étape en cours n’est plus ignoré.",
-                                                 "pt":  "BO3: Ligar, ELF e spoof voltam a seguir o fluxo anterior. LUA já não envia o mesmo texto que Spoof Lobby. Um clique durante um passo em curso já não é descartado.",
-                                                 "it":  "BO3: Collega, ELF e spoof seguono di nuovo il flusso precedente. LUA non invia più lo stesso testo di Spoof Lobby. Un clic durante un passaggio in corso non viene più ignorato.",
-                                                 "ru":  "BO3: привязка, ELF и spoof снова идут как в прежнем порядке. LUA больше не отправляет тот же текст, что Spoof Lobby. Нажатие во время текущего шага больше не отбрасывается.",
-                                                 "tr":  "BO3: Bağlama, ELF ve spoof yeniden önceki akış gibi çalışır. LUA artık Spoof Lobby ile aynı metni göndermez. Çalışan bir adım sırasındaki tıklama artık yok sayılmaz.",
-                                                 "pl":  "BO3: Podłączanie, ELF i spoof znów działają jak w poprzednim przebiegu. LUA nie wysyła już tego samego tekstu co Spoof Lobby. Kliknięcie podczas trwającego kroku nie jest już pomijane.",
-                                                 "ja":  "BO3：接続、ELF、Spoof が以前の流れに戻りました。LUA は Spoof Lobby と同じ内容を送りません。実行中の操作のクリックは無視されません。",
-                                                 "zh":  "BO3：绑定、ELF 和 Spoof 恢复为原来的流程。LUA 不再发送与 Spoof Lobby 相同的内容。步骤进行中的点击不会再被丢弃。",
-                                                 "ko":  "BO3: 연결, ELF, Spoof가 다시 이전 흐름으로 동작합니다. LUA는 더 이상 Spoof Lobby와 같은 내용을 보내지 않습니다. 진행 중인 단계의 클릭은 더 이상 무시되지 않습니다.",
-                                                 "nl":  "BO3: Koppelen, ELF en spoof lopen weer zoals de vorige werkwijze. LUA stuurt niet meer dezelfde tekst als Spoof Lobby. Een klik tijdens een lopende stap wordt niet meer genegeerd."
-                                             }
-                                }
+
                             ],
                   "added":  [
 
@@ -550,5 +515,5 @@
                     }
                 ],
     "package":  "update.zip",
-    "size":  16159861
+    "size":  16159916
 }
