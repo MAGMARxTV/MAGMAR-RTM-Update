@@ -1,5 +1,5 @@
 {
-    "version":  "1.010",
+    "version":  "1.011",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,37 +10,19 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Beim Verbinden zeigt das Log den Debug, der auf der Konsole antwortet.",
-                                                 "en":  "When you connect, the log shows the debug that answers on the console.",
-                                                 "es":  "Al conectar, el registro muestra la depuración que responde en la consola.",
-                                                 "fr":  "Lors de la connexion, le journal affiche le débogage qui répond sur la console.",
-                                                 "pt":  "Ao ligar, o registo mostra a depuração que responde na consola.",
-                                                 "it":  "Quando ti connetti, il registro mostra il debug che risponde sulla console.",
-                                                 "ru":  "При подключении журнал показывает отладку, которая отвечает на консоли.",
-                                                 "tr":  "Bağlanınca günlük, konsolda yanıt veren hata ayıklamayı gösterir.",
-                                                 "pl":  "Przy łączeniu dziennik pokazuje debug, który odpowiada na konsoli.",
-                                                 "ja":  "接続すると、ログは本体で応答しているデバッグを表示します。",
-                                                 "zh":  "连接时，日志会显示主机上正在应答的调试。",
-                                                 "ko":  "연결하면 로그에 콘솔에서 응답하는 디버그가 표시됩니다.",
-                                                 "nl":  "Bij verbinden toont het log de debug die op de console antwoordt."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Wenn schon ein Debug läuft, nennt Debug senden seinen Namen und bricht ab.",
-                                                 "en":  "If a debug is already running, sending the debug names it and stops.",
-                                                 "es":  "Si ya hay una depuración en marcha, el envío dice su nombre y se cancela.",
-                                                 "fr":  "Si un débogage tourne déjà, l’envoi indique son nom et s’arrête.",
-                                                 "pt":  "Se já estiver a correr uma depuração, o envio diz o nome e para.",
-                                                 "it":  "Se un debug è già in esecuzione, l’invio ne dice il nome e si interrompe.",
-                                                 "ru":  "Если отладка уже запущена, отправка называет её и прерывается.",
-                                                 "tr":  "Zaten bir hata ayıklama çalışıyorsa gönderme onun adını söyler ve durur.",
-                                                 "pl":  "Jeśli debug już działa, wysyłanie podaje jego nazwę i zostaje przerwane.",
-                                                 "ja":  "デバッグがすでに動いているときは、送信がその名前を示して中止します。",
-                                                 "zh":  "如果已有调试在运行，发送会写出它的名称并中止。",
-                                                 "ko":  "디버그가 이미 실행 중이면 보내기가 그 이름을 알리고 중단됩니다.",
-                                                 "nl":  "Als er al een debug draait, noemt het verzenden de naam en stopt het."
+                                                 "de":  "Wenn der Debug antwortet und dann keine Daten mehr schickt, weist das Log darauf hin, GoldHEN neu zu laden.",
+                                                 "en":  "If the debug answers and then sends no more data, the log tells you to reload GoldHEN.",
+                                                 "es":  "Si la depuración responde y después no envía más datos, el registro indica volver a cargar GoldHEN.",
+                                                 "fr":  "Si le débogage répond puis n’envoie plus de données, le journal demande de recharger GoldHEN.",
+                                                 "pt":  "Se a depuração responder e depois não enviar mais dados, o registo pede para recarregar o GoldHEN.",
+                                                 "it":  "Se il debug risponde e poi non invia più dati, il registro indica di ricaricare GoldHEN.",
+                                                 "ru":  "Если отладка ответила и затем не присылает данные, журнал просит перезагрузить GoldHEN.",
+                                                 "tr":  "Hata ayıklama yanıt verip sonra veri göndermezse günlük GoldHEN’i yeniden yüklemenizi söyler.",
+                                                 "pl":  "Jeśli debug odpowie, a potem nie prześle danych, dziennik każe ponownie załadować GoldHEN.",
+                                                 "ja":  "デバッグが応答したあとデータを送らないとき、ログは GoldHEN の再読み込みを案内します。",
+                                                 "zh":  "如果调试应答后不再发送数据，日志会提示重新加载 GoldHEN。",
+                                                 "ko":  "디버그가 응답한 뒤 데이터를 보내지 않으면 로그가 GoldHEN을 다시 불러오라고 안내합니다.",
+                                                 "nl":  "Als de debug antwoordt en daarna geen gegevens meer stuurt, vraagt het log om GoldHEN opnieuw te laden."
                                              }
                                 }
                             ],
@@ -49,6 +31,34 @@
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.011",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Wenn der Debug antwortet und dann keine Daten mehr schickt, weist das Log darauf hin, GoldHEN neu zu laden.",
+                                                                     "en":  "If the debug answers and then sends no more data, the log tells you to reload GoldHEN.",
+                                                                     "es":  "Si la depuración responde y después no envía más datos, el registro indica volver a cargar GoldHEN.",
+                                                                     "fr":  "Si le débogage répond puis n’envoie plus de données, le journal demande de recharger GoldHEN.",
+                                                                     "pt":  "Se a depuração responder e depois não enviar mais dados, o registo pede para recarregar o GoldHEN.",
+                                                                     "it":  "Se il debug risponde e poi non invia più dati, il registro indica di ricaricare GoldHEN.",
+                                                                     "ru":  "Если отладка ответила и затем не присылает данные, журнал просит перезагрузить GoldHEN.",
+                                                                     "tr":  "Hata ayıklama yanıt verip sonra veri göndermezse günlük GoldHEN’i yeniden yüklemenizi söyler.",
+                                                                     "pl":  "Jeśli debug odpowie, a potem nie prześle danych, dziennik każe ponownie załadować GoldHEN.",
+                                                                     "ja":  "デバッグが応答したあとデータを送らないとき、ログは GoldHEN の再読み込みを案内します。",
+                                                                     "zh":  "如果调试应答后不再发送数据，日志会提示重新加载 GoldHEN。",
+                                                                     "ko":  "디버그가 응답한 뒤 데이터를 보내지 않으면 로그가 GoldHEN을 다시 불러오라고 안내합니다.",
+                                                                     "nl":  "Als de debug antwoordt en daarna geen gegevens meer stuurt, vraagt het log om GoldHEN opnieuw te laden."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.010",
                         "notes":  {
@@ -501,54 +511,8 @@
 
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.005",
-                        "notes":  {
-                                      "fixed":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Konto: Knopf „Zurücksetzen“ (früher „De-Rank“) setzt jetzt sauber und dauerhaft zurück – wie der Clantag-Befehl „Neuanfang“ (Prestige 1–19).",
-                                                                     "en":  "Account: the \"Reset\" button (formerly \"De-Rank\") now does a clean, permanent reset like the clantag \"Fresh Start\" command (prestige 1–19).",
-                                                                     "es":  "Cuenta: el botón «Restablecer» (antes «De-Rank») ahora hace un restablecimiento limpio y permanente, como el comando de clantag «Nuevo comienzo» (prestigio 1–19).",
-                                                                     "fr":  "Compte : le bouton « Réinitialiser » (anciennement « De-Rank ») effectue désormais une remise à zéro propre et durable, comme la commande de clantag « Nouveau départ » (prestige 1–19).",
-                                                                     "pt":  "Conta: o botão \"Redefinir\" (antes \"De-Rank\") agora faz uma redefinição limpa e permanente, como o comando de clantag \"Novo começo\" (prestígio 1–19).",
-                                                                     "it":  "Account: il pulsante «Ripristina» (prima «De-Rank») ora esegue un ripristino pulito e permanente, come il comando clantag «Nuovo inizio» (prestigio 1–19).",
-                                                                     "ru":  "Аккаунт: кнопка «Сбросить» (ранее «De-Rank») теперь выполняет чистый и постоянный сброс, как команда clantag «Новый старт» (престиж 1–19).",
-                                                                     "tr":  "Hesap: \"Sıfırla\" düğmesi (eskiden \"De-Rank\") artık clantag \"Yeni başlangıç\" komutu gibi temiz ve kalıcı bir sıfırlama yapıyor (prestij 1–19).",
-                                                                     "pl":  "Konto: przycisk „Resetuj“ (dawniej „De-Rank“) wykonuje teraz czysty, trwały reset, jak polecenie clantag „Nowy początek“ (prestiż 1–19).",
-                                                                     "ja":  "アカウント：「リセット」ボタン（旧「De-Rank」）が、クランタグの「新規スタート」コマンドと同じく、クリーンで恒久的なリセットを行うようになりました（プレステージ 1〜19）。",
-                                                                     "zh":  "账户：“重置”按钮（原“De-Rank”）现在可进行干净、永久的重置，与战队标签的“全新开始”命令相同（声望 1–19）。",
-                                                                     "ko":  "계정: \"재설정\" 버튼(이전 \"De-Rank\")이 이제 클랜태그 \"새 시작\" 명령처럼 깔끔하고 영구적인 초기화를 수행합니다 (프레스티지 1~19).",
-                                                                     "nl":  "Account: de knop \"Resetten\" (voorheen \"De-Rank\") voert nu een schone, permanente reset uit, net als het clantag-commando \"Nieuwe start\" (prestige 1–19)."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Klassen: Aufsätze heißen jetzt wie im Spiel (z. B. „Vollmantelgeschoss“, „Reflexvisier“, „ACOG-Visier“), und fehlende Aufsätze (Reflexvisier, EOTech, ACOG, Zoom u. a.) wurden ergänzt.",
-                                                                     "en":  "Classes: attachments are now named like in-game (e.g. \"FMJ\", \"Reflex Sight\", \"ACOG Scope\"), and missing attachments (Reflex, EOTech, ACOG, Zoom and more) were added.",
-                                                                     "es":  "Clases: los accesorios ahora se llaman como en el juego (p. ej. «Blindaje», «Mira reflex», «Mira ACOG») y se añadieron los que faltaban (Mira reflex, EOTech, ACOG, Zoom, etc.).",
-                                                                     "fr":  "Classes : les accessoires portent désormais le nom du jeu (ex. « FMJ », « Reflex », « ACOG »), et les accessoires manquants (Reflex, EOTech, ACOG, Zoom, etc.) ont été ajoutés.",
-                                                                     "pt":  "Classes: os acessórios agora têm o nome do jogo (ex.: \"Munição blindada\", \"Mira reflex\", \"Mira ACOG\") e os que faltavam (Reflex, EOTech, ACOG, Zoom, etc.) foram adicionados.",
-                                                                     "it":  "Classi: gli accessori ora hanno il nome del gioco (es. «Blindatura», «Mirino reflex», «Mirino ACOG») e quelli mancanti (Reflex, EOTech, ACOG, Zoom, ecc.) sono stati aggiunti.",
-                                                                     "ru":  "Классы: модули теперь называются как в игре (напр. «Цельнометаллическая оболочка», «Коллиматорный прицел», «Прицел ACOG»), добавлены отсутствовавшие (Reflex, EOTech, ACOG, Zoom и др.).",
-                                                                     "tr":  "Sınıflar: eklentiler artık oyundaki gibi adlandırılıyor (ör. \"Çelik çekirdek\", \"Refleks nişangah\", \"ACOG dürbün\") ve eksik olanlar (Reflex, EOTech, ACOG, Zoom vb.) eklendi.",
-                                                                     "pl":  "Klasy: dodatki mają teraz nazwy jak w grze (np. „Pełny płaszcz”, „Celownik refleksyjny”, „Luneta ACOG”), a brakujące (Reflex, EOTech, ACOG, Zoom i inne) zostały dodane.",
-                                                                     "ja":  "クラス：アタッチメントがゲーム内と同じ名称になりました（例：「フルメタルジャケット」「リフレックスサイト」「ACOGスコープ」）。不足していたもの（Reflex、EOTech、ACOG、Zoom など）も追加。",
-                                                                     "zh":  "职业：配件现在使用游戏内的名称（如“全金属被甲弹”“反射式瞄准镜”“ACOG 瞄准镜”），并补齐了缺失的配件（Reflex、EOTech、ACOG、Zoom 等）。",
-                                                                     "ko":  "클래스: 부착물 이름이 이제 게임과 동일해졌고(예: \"FMJ 탄\", \"리플렉스 사이트\", \"ACOG 조준경\"), 누락됐던 부착물(Reflex, EOTech, ACOG, Zoom 등)이 추가되었습니다.",
-                                                                     "nl":  "Klassen: bijlagen heten nu zoals in de game (bijv. \"FMJ\", \"Reflexvizier\", \"ACOG-vizier\") en ontbrekende bijlagen (Reflex, EOTech, ACOG, Zoom e.a.) zijn toegevoegd."
-                                                                 }
-                                                    }
-                                                ],
-                                      "added":  [
-
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  16159448
+    "size":  16160016
 }
