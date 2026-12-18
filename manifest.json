@@ -1,5 +1,5 @@
 {
-    "version":  "1.009",
+    "version":  "1.010",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,55 +10,37 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Beim Debug senden, Verbinden und Anhängen erklärt das Log jetzt klar, was gerade passiert und ob es geklappt hat.",
-                                                 "en":  "When you send the debug, connect, or attach, the log now clearly says what is happening and whether it worked.",
-                                                 "es":  "Al enviar la depuración, conectar o anexar, el registro dice ahora con claridad qué ocurre y si ha funcionado.",
-                                                 "fr":  "Lors de l’envoi du débogage, de la connexion ou de l’attache, le journal explique clairement ce qui se passe et si cela a réussi.",
-                                                 "pt":  "Ao enviar a depuração, ligar ou anexar, o registo explica agora com clareza o que está a acontecer e se funcionou.",
-                                                 "it":  "Quando invii il debug, ti connetti o ti agganci, il registro spiega ora chiaramente che cosa succede e se ha funzionato.",
-                                                 "ru":  "При отправке отладки, подключении и присоединении журнал теперь ясно показывает, что происходит и удалось ли это.",
-                                                 "tr":  "Hata ayıklama gönderirken, bağlanırken veya eklerken günlük artık ne olduğunu ve başarılı olup olmadığını açıkça söyler.",
-                                                 "pl":  "Przy wysyłaniu debugowania, łączeniu i dołączaniu dziennik mówi teraz jasno, co się dzieje i czy się udało.",
-                                                 "ja":  "デバッグの送信、接続、アタッチのとき、ログは今何が起きていて成功したかを分かりやすく示します。",
-                                                 "zh":  "发送调试、连接和附加时，日志现在会清楚说明正在发生什么，以及是否成功。",
-                                                 "ko":  "디버그를 보내거나 연결하거나 붙일 때 로그가 지금 무슨 일이 일어나는지, 성공했는지를 분명히 보여 줍니다.",
-                                                 "nl":  "Bij het verzenden van de debug, verbinden en koppelen legt het log nu duidelijk uit wat er gebeurt en of het gelukt is."
+                                                 "de":  "Beim Verbinden zeigt das Log den Debug, der auf der Konsole antwortet.",
+                                                 "en":  "When you connect, the log shows the debug that answers on the console.",
+                                                 "es":  "Al conectar, el registro muestra la depuración que responde en la consola.",
+                                                 "fr":  "Lors de la connexion, le journal affiche le débogage qui répond sur la console.",
+                                                 "pt":  "Ao ligar, o registo mostra a depuração que responde na consola.",
+                                                 "it":  "Quando ti connetti, il registro mostra il debug che risponde sulla console.",
+                                                 "ru":  "При подключении журнал показывает отладку, которая отвечает на консоли.",
+                                                 "tr":  "Bağlanınca günlük, konsolda yanıt veren hata ayıklamayı gösterir.",
+                                                 "pl":  "Przy łączeniu dziennik pokazuje debug, który odpowiada na konsoli.",
+                                                 "ja":  "接続すると、ログは本体で応答しているデバッグを表示します。",
+                                                 "zh":  "连接时，日志会显示主机上正在应答的调试。",
+                                                 "ko":  "연결하면 로그에 콘솔에서 응답하는 디버그가 표시됩니다.",
+                                                 "nl":  "Bij verbinden toont het log de debug die op de console antwoordt."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Die Debug-Verbindung bleibt jetzt bestehen, bis du Trennen drückst. Menüs können danach geladen werden.",
-                                                 "en":  "The debug connection now stays open until you press Disconnect. Menus can be loaded after that.",
-                                                 "es":  "La conexión de depuración ahora permanece abierta hasta que pulsas Desconectar. Después se pueden cargar los menús.",
-                                                 "fr":  "La connexion de débogage reste ouverte jusqu’à ce que vous appuyiez sur Déconnecter. Les menus peuvent ensuite être chargés.",
-                                                 "pt":  "A ligação de depuração permanece aberta até premir Desligar. Os menus podem ser carregados depois disso.",
-                                                 "it":  "La connessione di debug resta aperta finché non premi Disconnetti. I menu si possono caricare dopo.",
-                                                 "ru":  "Соединение с отладкой теперь остаётся открытым, пока вы не нажмёте Отключить. После этого можно загружать меню.",
-                                                 "tr":  "Hata ayıklama bağlantısı, Bağlantıyı kes düğmesine basana kadar açık kalır. Menüler bundan sonra yüklenebilir.",
-                                                 "pl":  "Połączenie debugowania pozostaje otwarte, aż naciśniesz Rozłącz. Menu można wczytać dopiero potem.",
-                                                 "ja":  "デバッグ接続は切断を押すまで開いたままです。その後にメニューを読み込めます。",
-                                                 "zh":  "调试连接会保持打开，直到你按下断开。之后就可以加载菜单。",
-                                                 "ko":  "디버그 연결은 연결 해제를 누를 때까지 유지됩니다. 그다음 메뉴를 불러올 수 있습니다.",
-                                                 "nl":  "De debugverbinding blijft open tot je op Verbreken drukt. Menu\u0027s kunnen daarna worden geladen."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Wenn schon ein Debug läuft, bricht Debug senden ab. Lade dann GoldHEN neu und sende den Debug erneut.",
-                                                 "en":  "If a debug is already running, sending the debug stops. Reload GoldHEN, then send the debug again.",
-                                                 "es":  "Si ya hay una depuración en marcha, el envío se cancela. Vuelve a cargar GoldHEN y envía la depuración otra vez.",
-                                                 "fr":  "Si un débogage tourne déjà, l’envoi s’arrête. Rechargez GoldHEN, puis renvoyez le débogage.",
-                                                 "pt":  "Se já estiver a correr uma depuração, o envio para. Recarrega o GoldHEN e envia a depuração outra vez.",
-                                                 "it":  "Se un debug è già in esecuzione, l’invio si interrompe. Ricarica GoldHEN e invia di nuovo il debug.",
-                                                 "ru":  "Если отладка уже запущена, отправка прерывается. Перезагрузите GoldHEN и отправьте отладку ещё раз.",
-                                                 "tr":  "Zaten bir hata ayıklama çalışıyorsa gönderme durur. GoldHEN’i yeniden yükleyip hata ayıklamayı tekrar gönderin.",
-                                                 "pl":  "Jeśli debug już działa, wysyłanie zostaje przerwane. Załaduj GoldHEN ponownie i wyślij debug jeszcze raz.",
-                                                 "ja":  "デバッグがすでに動いているときは送信を中止します。GoldHENを再読み込みしてから、もう一度送信してください。",
-                                                 "zh":  "如果已有调试在运行，发送会中止。请重新加载 GoldHEN，然后再发送一次调试。",
-                                                 "ko":  "디버그가 이미 실행 중이면 보내기가 중단됩니다. GoldHEN을 다시 불러온 다음 디버그를 다시 보내세요.",
-                                                 "nl":  "Als er al een debug draait, stopt het verzenden. Laad GoldHEN opnieuw en verzend de debug nog eens."
+                                                 "de":  "Wenn schon ein Debug läuft, nennt Debug senden seinen Namen und bricht ab.",
+                                                 "en":  "If a debug is already running, sending the debug names it and stops.",
+                                                 "es":  "Si ya hay una depuración en marcha, el envío dice su nombre y se cancela.",
+                                                 "fr":  "Si un débogage tourne déjà, l’envoi indique son nom et s’arrête.",
+                                                 "pt":  "Se já estiver a correr uma depuração, o envio diz o nome e para.",
+                                                 "it":  "Se un debug è già in esecuzione, l’invio ne dice il nome e si interrompe.",
+                                                 "ru":  "Если отладка уже запущена, отправка называет её и прерывается.",
+                                                 "tr":  "Zaten bir hata ayıklama çalışıyorsa gönderme onun adını söyler ve durur.",
+                                                 "pl":  "Jeśli debug już działa, wysyłanie podaje jego nazwę i zostaje przerwane.",
+                                                 "ja":  "デバッグがすでに動いているときは、送信がその名前を示して中止します。",
+                                                 "zh":  "如果已有调试在运行，发送会写出它的名称并中止。",
+                                                 "ko":  "디버그가 이미 실행 중이면 보내기가 그 이름을 알리고 중단됩니다.",
+                                                 "nl":  "Als er al een debug draait, noemt het verzenden de naam en stopt het."
                                              }
                                 }
                             ],
@@ -67,6 +49,52 @@
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.010",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Beim Verbinden zeigt das Log den Debug, der auf der Konsole antwortet.",
+                                                                     "en":  "When you connect, the log shows the debug that answers on the console.",
+                                                                     "es":  "Al conectar, el registro muestra la depuración que responde en la consola.",
+                                                                     "fr":  "Lors de la connexion, le journal affiche le débogage qui répond sur la console.",
+                                                                     "pt":  "Ao ligar, o registo mostra a depuração que responde na consola.",
+                                                                     "it":  "Quando ti connetti, il registro mostra il debug che risponde sulla console.",
+                                                                     "ru":  "При подключении журнал показывает отладку, которая отвечает на консоли.",
+                                                                     "tr":  "Bağlanınca günlük, konsolda yanıt veren hata ayıklamayı gösterir.",
+                                                                     "pl":  "Przy łączeniu dziennik pokazuje debug, który odpowiada na konsoli.",
+                                                                     "ja":  "接続すると、ログは本体で応答しているデバッグを表示します。",
+                                                                     "zh":  "连接时，日志会显示主机上正在应答的调试。",
+                                                                     "ko":  "연결하면 로그에 콘솔에서 응답하는 디버그가 표시됩니다.",
+                                                                     "nl":  "Bij verbinden toont het log de debug die op de console antwoordt."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Wenn schon ein Debug läuft, nennt Debug senden seinen Namen und bricht ab.",
+                                                                     "en":  "If a debug is already running, sending the debug names it and stops.",
+                                                                     "es":  "Si ya hay una depuración en marcha, el envío dice su nombre y se cancela.",
+                                                                     "fr":  "Si un débogage tourne déjà, l’envoi indique son nom et s’arrête.",
+                                                                     "pt":  "Se já estiver a correr uma depuração, o envio diz o nome e para.",
+                                                                     "it":  "Se un debug è già in esecuzione, l’invio ne dice il nome e si interrompe.",
+                                                                     "ru":  "Если отладка уже запущена, отправка называет её и прерывается.",
+                                                                     "tr":  "Zaten bir hata ayıklama çalışıyorsa gönderme onun adını söyler ve durur.",
+                                                                     "pl":  "Jeśli debug już działa, wysyłanie podaje jego nazwę i zostaje przerwane.",
+                                                                     "ja":  "デバッグがすでに動いているときは、送信がその名前を示して中止します。",
+                                                                     "zh":  "如果已有调试在运行，发送会写出它的名称并中止。",
+                                                                     "ko":  "디버그가 이미 실행 중이면 보내기가 그 이름을 알리고 중단됩니다.",
+                                                                     "nl":  "Als er al een debug draait, noemt het verzenden de naam en stopt het."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.009",
                         "notes":  {
@@ -519,54 +547,8 @@
 
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.004",
-                        "notes":  {
-                                      "fixed":  [
-
-                                                ],
-                                      "added":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Neues Mod-Menü: BO2 Trickshot (öffnen: ADS + Nahkampf)",
-                                                                     "en":  "New mod menu: BO2 Trickshot (open: ADS + melee)",
-                                                                     "fr":  "Nouveau menu mod : BO2 Trickshot (ouvrir : visée + corps à corps)",
-                                                                     "es":  "Nuevo menú de mods: BO2 Trickshot (abrir: apuntar + cuerpo a cuerpo)",
-                                                                     "pt":  "Novo menu de mods: BO2 Trickshot (abrir: mira + corpo a corpo)",
-                                                                     "it":  "Nuovo menu mod: BO2 Trickshot (apri: mira + corpo a corpo)",
-                                                                     "ru":  "Новое мод-меню: BO2 Trickshot (открыть: прицел + ближний бой)",
-                                                                     "tr":  "Yeni mod menüsü: BO2 Trickshot (açmak: nişan + bıçak)",
-                                                                     "pl":  "Nowe menu modów: BO2 Trickshot (otwórz: celowanie + atak wręcz)",
-                                                                     "ja":  "新しいMODメニュー: BO2 Trickshot（開く：ADS＋近接）",
-                                                                     "zh":  "新模组菜单: BO2 Trickshot（打开：瞄准＋近战）",
-                                                                     "ko":  "새 모드 메뉴: BO2 Trickshot (열기: 조준 + 근접)",
-                                                                     "nl":  "Nieuw mod-menu: BO2 Trickshot (openen: richten + melee)"
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Das Tool sucht jetzt automatisch alle 15 Minuten nach Updates",
-                                                                     "en":  "The tool now checks for updates automatically every 15 minutes",
-                                                                     "fr":  "L\u0027outil recherche désormais les mises à jour automatiquement toutes les 15 minutes",
-                                                                     "es":  "La herramienta ahora busca actualizaciones automáticamente cada 15 minutos",
-                                                                     "pt":  "A ferramenta agora procura atualizações automaticamente a cada 15 minutos",
-                                                                     "it":  "Il tool ora cerca aggiornamenti automaticamente ogni 15 minuti",
-                                                                     "ru":  "Программа теперь автоматически проверяет обновления каждые 15 минут",
-                                                                     "tr":  "Araç artık her 15 dakikada bir otomatik olarak güncellemeleri kontrol ediyor",
-                                                                     "pl":  "Narzędzie teraz automatycznie sprawdza aktualizacje co 15 minut",
-                                                                     "ja":  "ツールは15分ごとに自動でアップデートを確認するようになりました",
-                                                                     "zh":  "工具现在每15分钟自动检查一次更新",
-                                                                     "ko":  "툴이 이제 15분마다 자동으로 업데이트를 확인합니다",
-                                                                     "nl":  "De tool zoekt nu automatisch elke 15 minuten naar updates"
-                                                                 }
-                                                    }
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  16158021
+    "size":  16159448
 }
