@@ -1,5 +1,5 @@
 {
-    "version":  "1.008",
+    "version":  "1.009",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -7,13 +7,130 @@
                 ],
     "notes":  {
                   "fixed":  [
-
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Beim Debug senden, Verbinden und Anhängen erklärt das Log jetzt klar, was gerade passiert und ob es geklappt hat.",
+                                                 "en":  "When you send the debug, connect, or attach, the log now clearly says what is happening and whether it worked.",
+                                                 "es":  "Al enviar la depuración, conectar o anexar, el registro dice ahora con claridad qué ocurre y si ha funcionado.",
+                                                 "fr":  "Lors de l’envoi du débogage, de la connexion ou de l’attache, le journal explique clairement ce qui se passe et si cela a réussi.",
+                                                 "pt":  "Ao enviar a depuração, ligar ou anexar, o registo explica agora com clareza o que está a acontecer e se funcionou.",
+                                                 "it":  "Quando invii il debug, ti connetti o ti agganci, il registro spiega ora chiaramente che cosa succede e se ha funzionato.",
+                                                 "ru":  "При отправке отладки, подключении и присоединении журнал теперь ясно показывает, что происходит и удалось ли это.",
+                                                 "tr":  "Hata ayıklama gönderirken, bağlanırken veya eklerken günlük artık ne olduğunu ve başarılı olup olmadığını açıkça söyler.",
+                                                 "pl":  "Przy wysyłaniu debugowania, łączeniu i dołączaniu dziennik mówi teraz jasno, co się dzieje i czy się udało.",
+                                                 "ja":  "デバッグの送信、接続、アタッチのとき、ログは今何が起きていて成功したかを分かりやすく示します。",
+                                                 "zh":  "发送调试、连接和附加时，日志现在会清楚说明正在发生什么，以及是否成功。",
+                                                 "ko":  "디버그를 보내거나 연결하거나 붙일 때 로그가 지금 무슨 일이 일어나는지, 성공했는지를 분명히 보여 줍니다.",
+                                                 "nl":  "Bij het verzenden van de debug, verbinden en koppelen legt het log nu duidelijk uit wat er gebeurt en of het gelukt is."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Die Debug-Verbindung bleibt jetzt bestehen, bis du Trennen drückst. Menüs können danach geladen werden.",
+                                                 "en":  "The debug connection now stays open until you press Disconnect. Menus can be loaded after that.",
+                                                 "es":  "La conexión de depuración ahora permanece abierta hasta que pulsas Desconectar. Después se pueden cargar los menús.",
+                                                 "fr":  "La connexion de débogage reste ouverte jusqu’à ce que vous appuyiez sur Déconnecter. Les menus peuvent ensuite être chargés.",
+                                                 "pt":  "A ligação de depuração permanece aberta até premir Desligar. Os menus podem ser carregados depois disso.",
+                                                 "it":  "La connessione di debug resta aperta finché non premi Disconnetti. I menu si possono caricare dopo.",
+                                                 "ru":  "Соединение с отладкой теперь остаётся открытым, пока вы не нажмёте Отключить. После этого можно загружать меню.",
+                                                 "tr":  "Hata ayıklama bağlantısı, Bağlantıyı kes düğmesine basana kadar açık kalır. Menüler bundan sonra yüklenebilir.",
+                                                 "pl":  "Połączenie debugowania pozostaje otwarte, aż naciśniesz Rozłącz. Menu można wczytać dopiero potem.",
+                                                 "ja":  "デバッグ接続は切断を押すまで開いたままです。その後にメニューを読み込めます。",
+                                                 "zh":  "调试连接会保持打开，直到你按下断开。之后就可以加载菜单。",
+                                                 "ko":  "디버그 연결은 연결 해제를 누를 때까지 유지됩니다. 그다음 메뉴를 불러올 수 있습니다.",
+                                                 "nl":  "De debugverbinding blijft open tot je op Verbreken drukt. Menu\u0027s kunnen daarna worden geladen."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Wenn schon ein Debug läuft, bricht Debug senden ab. Lade dann GoldHEN neu und sende den Debug erneut.",
+                                                 "en":  "If a debug is already running, sending the debug stops. Reload GoldHEN, then send the debug again.",
+                                                 "es":  "Si ya hay una depuración en marcha, el envío se cancela. Vuelve a cargar GoldHEN y envía la depuración otra vez.",
+                                                 "fr":  "Si un débogage tourne déjà, l’envoi s’arrête. Rechargez GoldHEN, puis renvoyez le débogage.",
+                                                 "pt":  "Se já estiver a correr uma depuração, o envio para. Recarrega o GoldHEN e envia a depuração outra vez.",
+                                                 "it":  "Se un debug è già in esecuzione, l’invio si interrompe. Ricarica GoldHEN e invia di nuovo il debug.",
+                                                 "ru":  "Если отладка уже запущена, отправка прерывается. Перезагрузите GoldHEN и отправьте отладку ещё раз.",
+                                                 "tr":  "Zaten bir hata ayıklama çalışıyorsa gönderme durur. GoldHEN’i yeniden yükleyip hata ayıklamayı tekrar gönderin.",
+                                                 "pl":  "Jeśli debug już działa, wysyłanie zostaje przerwane. Załaduj GoldHEN ponownie i wyślij debug jeszcze raz.",
+                                                 "ja":  "デバッグがすでに動いているときは送信を中止します。GoldHENを再読み込みしてから、もう一度送信してください。",
+                                                 "zh":  "如果已有调试在运行，发送会中止。请重新加载 GoldHEN，然后再发送一次调试。",
+                                                 "ko":  "디버그가 이미 실행 중이면 보내기가 중단됩니다. GoldHEN을 다시 불러온 다음 디버그를 다시 보내세요.",
+                                                 "nl":  "Als er al een debug draait, stopt het verzenden. Laad GoldHEN opnieuw en verzend de debug nog eens."
+                                             }
+                                }
                             ],
                   "added":  [
 
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.009",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Beim Debug senden, Verbinden und Anhängen erklärt das Log jetzt klar, was gerade passiert und ob es geklappt hat.",
+                                                                     "en":  "When you send the debug, connect, or attach, the log now clearly says what is happening and whether it worked.",
+                                                                     "es":  "Al enviar la depuración, conectar o anexar, el registro dice ahora con claridad qué ocurre y si ha funcionado.",
+                                                                     "fr":  "Lors de l’envoi du débogage, de la connexion ou de l’attache, le journal explique clairement ce qui se passe et si cela a réussi.",
+                                                                     "pt":  "Ao enviar a depuração, ligar ou anexar, o registo explica agora com clareza o que está a acontecer e se funcionou.",
+                                                                     "it":  "Quando invii il debug, ti connetti o ti agganci, il registro spiega ora chiaramente che cosa succede e se ha funzionato.",
+                                                                     "ru":  "При отправке отладки, подключении и присоединении журнал теперь ясно показывает, что происходит и удалось ли это.",
+                                                                     "tr":  "Hata ayıklama gönderirken, bağlanırken veya eklerken günlük artık ne olduğunu ve başarılı olup olmadığını açıkça söyler.",
+                                                                     "pl":  "Przy wysyłaniu debugowania, łączeniu i dołączaniu dziennik mówi teraz jasno, co się dzieje i czy się udało.",
+                                                                     "ja":  "デバッグの送信、接続、アタッチのとき、ログは今何が起きていて成功したかを分かりやすく示します。",
+                                                                     "zh":  "发送调试、连接和附加时，日志现在会清楚说明正在发生什么，以及是否成功。",
+                                                                     "ko":  "디버그를 보내거나 연결하거나 붙일 때 로그가 지금 무슨 일이 일어나는지, 성공했는지를 분명히 보여 줍니다.",
+                                                                     "nl":  "Bij het verzenden van de debug, verbinden en koppelen legt het log nu duidelijk uit wat er gebeurt en of het gelukt is."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Die Debug-Verbindung bleibt jetzt bestehen, bis du Trennen drückst. Menüs können danach geladen werden.",
+                                                                     "en":  "The debug connection now stays open until you press Disconnect. Menus can be loaded after that.",
+                                                                     "es":  "La conexión de depuración ahora permanece abierta hasta que pulsas Desconectar. Después se pueden cargar los menús.",
+                                                                     "fr":  "La connexion de débogage reste ouverte jusqu’à ce que vous appuyiez sur Déconnecter. Les menus peuvent ensuite être chargés.",
+                                                                     "pt":  "A ligação de depuração permanece aberta até premir Desligar. Os menus podem ser carregados depois disso.",
+                                                                     "it":  "La connessione di debug resta aperta finché non premi Disconnetti. I menu si possono caricare dopo.",
+                                                                     "ru":  "Соединение с отладкой теперь остаётся открытым, пока вы не нажмёте Отключить. После этого можно загружать меню.",
+                                                                     "tr":  "Hata ayıklama bağlantısı, Bağlantıyı kes düğmesine basana kadar açık kalır. Menüler bundan sonra yüklenebilir.",
+                                                                     "pl":  "Połączenie debugowania pozostaje otwarte, aż naciśniesz Rozłącz. Menu można wczytać dopiero potem.",
+                                                                     "ja":  "デバッグ接続は切断を押すまで開いたままです。その後にメニューを読み込めます。",
+                                                                     "zh":  "调试连接会保持打开，直到你按下断开。之后就可以加载菜单。",
+                                                                     "ko":  "디버그 연결은 연결 해제를 누를 때까지 유지됩니다. 그다음 메뉴를 불러올 수 있습니다.",
+                                                                     "nl":  "De debugverbinding blijft open tot je op Verbreken drukt. Menu\u0027s kunnen daarna worden geladen."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Wenn schon ein Debug läuft, bricht Debug senden ab. Lade dann GoldHEN neu und sende den Debug erneut.",
+                                                                     "en":  "If a debug is already running, sending the debug stops. Reload GoldHEN, then send the debug again.",
+                                                                     "es":  "Si ya hay una depuración en marcha, el envío se cancela. Vuelve a cargar GoldHEN y envía la depuración otra vez.",
+                                                                     "fr":  "Si un débogage tourne déjà, l’envoi s’arrête. Rechargez GoldHEN, puis renvoyez le débogage.",
+                                                                     "pt":  "Se já estiver a correr uma depuração, o envio para. Recarrega o GoldHEN e envia a depuração outra vez.",
+                                                                     "it":  "Se un debug è già in esecuzione, l’invio si interrompe. Ricarica GoldHEN e invia di nuovo il debug.",
+                                                                     "ru":  "Если отладка уже запущена, отправка прерывается. Перезагрузите GoldHEN и отправьте отладку ещё раз.",
+                                                                     "tr":  "Zaten bir hata ayıklama çalışıyorsa gönderme durur. GoldHEN’i yeniden yükleyip hata ayıklamayı tekrar gönderin.",
+                                                                     "pl":  "Jeśli debug już działa, wysyłanie zostaje przerwane. Załaduj GoldHEN ponownie i wyślij debug jeszcze raz.",
+                                                                     "ja":  "デバッグがすでに動いているときは送信を中止します。GoldHENを再読み込みしてから、もう一度送信してください。",
+                                                                     "zh":  "如果已有调试在运行，发送会中止。请重新加载 GoldHEN，然后再发送一次调试。",
+                                                                     "ko":  "디버그가 이미 실행 중이면 보내기가 중단됩니다. GoldHEN을 다시 불러온 다음 디버그를 다시 보내세요.",
+                                                                     "nl":  "Als er al een debug draait, stopt het verzenden. Laad GoldHEN opnieuw en verzend de debug nog eens."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.007",
                         "notes":  {
@@ -451,5 +568,5 @@
                     }
                 ],
     "package":  "update.zip",
-    "size":  16151343
+    "size":  16158021
 }
