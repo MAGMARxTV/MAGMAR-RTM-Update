@@ -1,5 +1,5 @@
 {
-    "version":  "1.016",
+    "version":  "1.017",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,19 +10,37 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Auf der Update-Seite scrollt die Liste jetzt auch mit dem Mausrad.",
-                                                 "en":  "On the update page the list now also scrolls with the mouse wheel.",
-                                                 "es":  "En la página de actualizaciones la lista ahora también se desplaza con la rueda del ratón.",
-                                                 "fr":  "Sur la page des mises à jour, la liste défile maintenant aussi avec la molette.",
-                                                 "pt":  "Na página de atualizações a lista agora também rola com a roda do rato.",
-                                                 "it":  "Nella pagina degli aggiornamenti l’elenco ora scorre anche con la rotella del mouse.",
-                                                 "ru":  "На странице обновлений список теперь прокручивается и колёсиком мыши.",
-                                                 "tr":  "Güncelleme sayfasında liste artık fare tekerleğiyle de kayar.",
-                                                 "pl":  "Na stronie aktualizacji lista przewija się teraz także kółkiem myszy.",
-                                                 "ja":  "アップデート画面の一覧は、マウスホイールでもスクロールできるようになりました。",
-                                                 "zh":  "更新页面上的列表现在也可以用鼠标滚轮滚动。",
-                                                 "ko":  "업데이트 화면의 목록이 이제 마우스 휠로도 스크롤됩니다.",
-                                                 "nl":  "Op de updatepagina scrollt de lijst nu ook met het muiswiel."
+                                                 "de":  "Der Standard-Debug für die PS4 ist jetzt ps4debug-NG v1.3.5.",
+                                                 "en":  "The standard PS4 debug is now ps4debug-NG v1.3.5.",
+                                                 "es":  "El depurador estándar de PS4 ahora es ps4debug-NG v1.3.5.",
+                                                 "fr":  "Le débogage standard de la PS4 est maintenant ps4debug-NG v1.3.5.",
+                                                 "pt":  "O debug padrão da PS4 agora é ps4debug-NG v1.3.5.",
+                                                 "it":  "Il debug standard della PS4 ora è ps4debug-NG v1.3.5.",
+                                                 "ru":  "Стандартная отладка для PS4 теперь ps4debug-NG v1.3.5.",
+                                                 "tr":  "PS4 için standart hata ayıklama artık ps4debug-NG v1.3.5.",
+                                                 "pl":  "Standardowy debug dla PS4 to teraz ps4debug-NG v1.3.5.",
+                                                 "ja":  "PS4 の標準デバッグは ps4debug-NG v1.3.5 になりました。",
+                                                 "zh":  "PS4 的标准调试现在是 ps4debug-NG v1.3.5。",
+                                                 "ko":  "PS4 기본 디버그는 이제 ps4debug-NG v1.3.5입니다.",
+                                                 "nl":  "De standaarddebug voor de PS4 is nu ps4debug-NG v1.3.5."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Nach ELF zeigt die Konsole MAGMAR RTM: ELF Injected und darunter den Dateinamen. Spoof schreibt den Text in das Feld Custom LUA und schickt ihn. LUA schickt den Text aus diesem Feld, wie im alten Tool.",
+                                                 "en":  "After ELF, the console shows MAGMAR RTM: ELF Injected and the file name below it. Spoof writes the text into the Custom LUA field and sends it. LUA sends the text from this field, as in the old tool.",
+                                                 "es":  "Después de ELF, la consola muestra MAGMAR RTM: ELF Injected y debajo el nombre del archivo. Spoof escribe el texto en el campo Custom LUA y lo envía. LUA envía el texto de este campo, como en la herramienta antigua.",
+                                                 "fr":  "Après ELF, la console affiche MAGMAR RTM: ELF Injected et le nom du fichier en dessous. Spoof écrit le texte dans le champ Custom LUA et l’envoie. LUA envoie le texte de ce champ, comme dans l’ancien outil.",
+                                                 "pt":  "Depois de ELF, a consola mostra MAGMAR RTM: ELF Injected e o nome do ficheiro por baixo. Spoof escreve o texto no campo Custom LUA e envia-o. LUA envia o texto deste campo, como na ferramenta antiga.",
+                                                 "it":  "Dopo ELF, la console mostra MAGMAR RTM: ELF Injected e sotto il nome del file. Spoof scrive il testo nel campo Custom LUA e lo invia. LUA invia il testo di questo campo, come nel vecchio strumento.",
+                                                 "ru":  "После ELF консоль показывает MAGMAR RTM: ELF Injected и ниже имя файла. Spoof записывает текст в поле Custom LUA и отправляет его. LUA отправляет текст из этого поля, как в старом инструменте.",
+                                                 "tr":  "ELF sonrasında konsol MAGMAR RTM: ELF Injected ve altında dosya adını gösterir. Spoof metni Custom LUA alanına yazar ve gönderir. LUA bu alandaki metni eski araçtaki gibi gönderir.",
+                                                 "pl":  "Po ELF konsola pokazuje MAGMAR RTM: ELF Injected i poniżej nazwę pliku. Spoof wpisuje tekst w pole Custom LUA i go wysyła. LUA wysyła tekst z tego pola, tak jak w starym narzędziu.",
+                                                 "ja":  "ELF のあと、コンソールに MAGMAR RTM: ELF Injected と、その下にファイル名が表示されます。Spoof はテキストを Custom LUA 欄に書いて送信します。LUA は古いツールと同じく、この欄のテキストを送ります。",
+                                                 "zh":  "ELF 之后，主机显示 MAGMAR RTM: ELF Injected，并在下方显示文件名。Spoof 会把文本写入 Custom LUA 栏并发送。LUA 会像旧工具一样发送该栏中的文本。",
+                                                 "ko":  "ELF 이후 콘솔에 MAGMAR RTM: ELF Injected와 그 아래 파일 이름이 표시됩니다. Spoof는 텍스트를 Custom LUA 칸에 쓰고 보냅니다. LUA는 이전 도구처럼 이 칸의 텍스트를 보냅니다.",
+                                                 "nl":  "Na ELF toont de console MAGMAR RTM: ELF Injected en daaronder de bestandsnaam. Spoof schrijft de tekst in het veld Custom LUA en verstuurt die. LUA verstuurt de tekst uit dit veld, zoals in het oude tool."
                                              }
                                 }
                             ],
@@ -31,6 +49,52 @@
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.017",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Der Standard-Debug für die PS4 ist jetzt ps4debug-NG v1.3.5.",
+                                                                     "en":  "The standard PS4 debug is now ps4debug-NG v1.3.5.",
+                                                                     "es":  "El depurador estándar de PS4 ahora es ps4debug-NG v1.3.5.",
+                                                                     "fr":  "Le débogage standard de la PS4 est maintenant ps4debug-NG v1.3.5.",
+                                                                     "pt":  "O debug padrão da PS4 agora é ps4debug-NG v1.3.5.",
+                                                                     "it":  "Il debug standard della PS4 ora è ps4debug-NG v1.3.5.",
+                                                                     "ru":  "Стандартная отладка для PS4 теперь ps4debug-NG v1.3.5.",
+                                                                     "tr":  "PS4 için standart hata ayıklama artık ps4debug-NG v1.3.5.",
+                                                                     "pl":  "Standardowy debug dla PS4 to teraz ps4debug-NG v1.3.5.",
+                                                                     "ja":  "PS4 の標準デバッグは ps4debug-NG v1.3.5 になりました。",
+                                                                     "zh":  "PS4 的标准调试现在是 ps4debug-NG v1.3.5。",
+                                                                     "ko":  "PS4 기본 디버그는 이제 ps4debug-NG v1.3.5입니다.",
+                                                                     "nl":  "De standaarddebug voor de PS4 is nu ps4debug-NG v1.3.5."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Nach ELF zeigt die Konsole MAGMAR RTM: ELF Injected und darunter den Dateinamen. Spoof schreibt den Text in das Feld Custom LUA und schickt ihn. LUA schickt den Text aus diesem Feld, wie im alten Tool.",
+                                                                     "en":  "After ELF, the console shows MAGMAR RTM: ELF Injected and the file name below it. Spoof writes the text into the Custom LUA field and sends it. LUA sends the text from this field, as in the old tool.",
+                                                                     "es":  "Después de ELF, la consola muestra MAGMAR RTM: ELF Injected y debajo el nombre del archivo. Spoof escribe el texto en el campo Custom LUA y lo envía. LUA envía el texto de este campo, como en la herramienta antigua.",
+                                                                     "fr":  "Après ELF, la console affiche MAGMAR RTM: ELF Injected et le nom du fichier en dessous. Spoof écrit le texte dans le champ Custom LUA et l’envoie. LUA envoie le texte de ce champ, comme dans l’ancien outil.",
+                                                                     "pt":  "Depois de ELF, a consola mostra MAGMAR RTM: ELF Injected e o nome do ficheiro por baixo. Spoof escreve o texto no campo Custom LUA e envia-o. LUA envia o texto deste campo, como na ferramenta antiga.",
+                                                                     "it":  "Dopo ELF, la console mostra MAGMAR RTM: ELF Injected e sotto il nome del file. Spoof scrive il testo nel campo Custom LUA e lo invia. LUA invia il testo di questo campo, come nel vecchio strumento.",
+                                                                     "ru":  "После ELF консоль показывает MAGMAR RTM: ELF Injected и ниже имя файла. Spoof записывает текст в поле Custom LUA и отправляет его. LUA отправляет текст из этого поля, как в старом инструменте.",
+                                                                     "tr":  "ELF sonrasında konsol MAGMAR RTM: ELF Injected ve altında dosya adını gösterir. Spoof metni Custom LUA alanına yazar ve gönderir. LUA bu alandaki metni eski araçtaki gibi gönderir.",
+                                                                     "pl":  "Po ELF konsola pokazuje MAGMAR RTM: ELF Injected i poniżej nazwę pliku. Spoof wpisuje tekst w pole Custom LUA i go wysyła. LUA wysyła tekst z tego pola, tak jak w starym narzędziu.",
+                                                                     "ja":  "ELF のあと、コンソールに MAGMAR RTM: ELF Injected と、その下にファイル名が表示されます。Spoof はテキストを Custom LUA 欄に書いて送信します。LUA は古いツールと同じく、この欄のテキストを送ります。",
+                                                                     "zh":  "ELF 之后，主机显示 MAGMAR RTM: ELF Injected，并在下方显示文件名。Spoof 会把文本写入 Custom LUA 栏并发送。LUA 会像旧工具一样发送该栏中的文本。",
+                                                                     "ko":  "ELF 이후 콘솔에 MAGMAR RTM: ELF Injected와 그 아래 파일 이름이 표시됩니다. Spoof는 텍스트를 Custom LUA 칸에 쓰고 보냅니다. LUA는 이전 도구처럼 이 칸의 텍스트를 보냅니다.",
+                                                                     "nl":  "Na ELF toont de console MAGMAR RTM: ELF Injected en daaronder de bestandsnaam. Spoof schrijft de tekst in het veld Custom LUA en verstuurt die. LUA verstuurt de tekst uit dit veld, zoals in het oude tool."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.016",
                         "notes":  {
@@ -232,36 +296,8 @@
 
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.011",
-                        "notes":  {
-                                      "fixed":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Wenn der Debug antwortet und dann keine Daten mehr schickt, weist das Log darauf hin, GoldHEN neu zu laden.",
-                                                                     "en":  "If the debug answers and then sends no more data, the log tells you to reload GoldHEN.",
-                                                                     "es":  "Si la depuración responde y después no envía más datos, el registro indica volver a cargar GoldHEN.",
-                                                                     "fr":  "Si le débogage répond puis n’envoie plus de données, le journal demande de recharger GoldHEN.",
-                                                                     "pt":  "Se a depuração responder e depois não enviar mais dados, o registo pede para recarregar o GoldHEN.",
-                                                                     "it":  "Se il debug risponde e poi non invia più dati, il registro indica di ricaricare GoldHEN.",
-                                                                     "ru":  "Если отладка ответила и затем не присылает данные, журнал просит перезагрузить GoldHEN.",
-                                                                     "tr":  "Hata ayıklama yanıt verip sonra veri göndermezse günlük GoldHEN’i yeniden yüklemenizi söyler.",
-                                                                     "pl":  "Jeśli debug odpowie, a potem nie prześle danych, dziennik każe ponownie załadować GoldHEN.",
-                                                                     "ja":  "デバッグが応答したあとデータを送らないとき、ログは GoldHEN の再読み込みを案内します。",
-                                                                     "zh":  "如果调试应答后不再发送数据，日志会提示重新加载 GoldHEN。",
-                                                                     "ko":  "디버그가 응답한 뒤 데이터를 보내지 않으면 로그가 GoldHEN을 다시 불러오라고 안내합니다.",
-                                                                     "nl":  "Als de debug antwoordt en daarna geen gegevens meer stuurt, vraagt het log om GoldHEN opnieuw te laden."
-                                                                 }
-                                                    }
-                                                ],
-                                      "added":  [
-
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  16174874
+    "size":  16176289
 }
