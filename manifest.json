@@ -1,5 +1,5 @@
 {
-    "version":  "1.017",
+    "version":  "1.018",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,45 +10,197 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Der Standard-Debug für die PS4 ist jetzt ps4debug-NG v1.3.5.",
-                                                 "en":  "The standard PS4 debug is now ps4debug-NG v1.3.5.",
-                                                 "es":  "El depurador estándar de PS4 ahora es ps4debug-NG v1.3.5.",
-                                                 "fr":  "Le débogage standard de la PS4 est maintenant ps4debug-NG v1.3.5.",
-                                                 "pt":  "O debug padrão da PS4 agora é ps4debug-NG v1.3.5.",
-                                                 "it":  "Il debug standard della PS4 ora è ps4debug-NG v1.3.5.",
-                                                 "ru":  "Стандартная отладка для PS4 теперь ps4debug-NG v1.3.5.",
-                                                 "tr":  "PS4 için standart hata ayıklama artık ps4debug-NG v1.3.5.",
-                                                 "pl":  "Standardowy debug dla PS4 to teraz ps4debug-NG v1.3.5.",
-                                                 "ja":  "PS4 の標準デバッグは ps4debug-NG v1.3.5 になりました。",
-                                                 "zh":  "PS4 的标准调试现在是 ps4debug-NG v1.3.5。",
-                                                 "ko":  "PS4 기본 디버그는 이제 ps4debug-NG v1.3.5입니다.",
-                                                 "nl":  "De standaarddebug voor de PS4 is nu ps4debug-NG v1.3.5."
+                                                 "de":  "Devolution, LUNA und SubVersion schalten jetzt alle 98 Trophäen frei.",
+                                                 "en":  "Devolution, LUNA and SubVersion now unlock all 98 trophies.",
+                                                 "es":  "Devolution, LUNA y SubVersion ahora desbloquean los 98 trofeos.",
+                                                 "fr":  "Devolution, LUNA et SubVersion débloquent maintenant les 98 trophées.",
+                                                 "pt":  "Devolution, LUNA e SubVersion agora desbloqueiam os 98 troféus.",
+                                                 "it":  "Devolution, LUNA e SubVersion sbloccano ora tutti i 98 trofei.",
+                                                 "ru":  "Devolution, LUNA и SubVersion теперь открывают все 98 трофеев.",
+                                                 "tr":  "Devolution, LUNA ve SubVersion artık 98 kupanın tümünü açıyor.",
+                                                 "pl":  "Devolution, LUNA i SubVersion odblokowują teraz wszystkie 98 trofeów.",
+                                                 "ja":  "Devolution、LUNA、SubVersion は、98 個すべてのトロフィーを解除するようになりました。",
+                                                 "zh":  "Devolution、LUNA 和 SubVersion 现在会解锁全部 98 个奖杯。",
+                                                 "ko":  "Devolution, LUNA, SubVersion이 이제 트로피 98개를 모두 해제합니다.",
+                                                 "nl":  "Devolution, LUNA en SubVersion ontgrendelen nu alle 98 trofeeën."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Nach ELF zeigt die Konsole MAGMAR RTM: ELF Injected und darunter den Dateinamen. Spoof schreibt den Text in das Feld Custom LUA und schickt ihn. LUA schickt den Text aus diesem Feld, wie im alten Tool.",
-                                                 "en":  "After ELF, the console shows MAGMAR RTM: ELF Injected and the file name below it. Spoof writes the text into the Custom LUA field and sends it. LUA sends the text from this field, as in the old tool.",
-                                                 "es":  "Después de ELF, la consola muestra MAGMAR RTM: ELF Injected y debajo el nombre del archivo. Spoof escribe el texto en el campo Custom LUA y lo envía. LUA envía el texto de este campo, como en la herramienta antigua.",
-                                                 "fr":  "Après ELF, la console affiche MAGMAR RTM: ELF Injected et le nom du fichier en dessous. Spoof écrit le texte dans le champ Custom LUA et l’envoie. LUA envoie le texte de ce champ, comme dans l’ancien outil.",
-                                                 "pt":  "Depois de ELF, a consola mostra MAGMAR RTM: ELF Injected e o nome do ficheiro por baixo. Spoof escreve o texto no campo Custom LUA e envia-o. LUA envia o texto deste campo, como na ferramenta antiga.",
-                                                 "it":  "Dopo ELF, la console mostra MAGMAR RTM: ELF Injected e sotto il nome del file. Spoof scrive il testo nel campo Custom LUA e lo invia. LUA invia il testo di questo campo, come nel vecchio strumento.",
-                                                 "ru":  "После ELF консоль показывает MAGMAR RTM: ELF Injected и ниже имя файла. Spoof записывает текст в поле Custom LUA и отправляет его. LUA отправляет текст из этого поля, как в старом инструменте.",
-                                                 "tr":  "ELF sonrasında konsol MAGMAR RTM: ELF Injected ve altında dosya adını gösterir. Spoof metni Custom LUA alanına yazar ve gönderir. LUA bu alandaki metni eski araçtaki gibi gönderir.",
-                                                 "pl":  "Po ELF konsola pokazuje MAGMAR RTM: ELF Injected i poniżej nazwę pliku. Spoof wpisuje tekst w pole Custom LUA i go wysyła. LUA wysyła tekst z tego pola, tak jak w starym narzędziu.",
-                                                 "ja":  "ELF のあと、コンソールに MAGMAR RTM: ELF Injected と、その下にファイル名が表示されます。Spoof はテキストを Custom LUA 欄に書いて送信します。LUA は古いツールと同じく、この欄のテキストを送ります。",
-                                                 "zh":  "ELF 之后，主机显示 MAGMAR RTM: ELF Injected，并在下方显示文件名。Spoof 会把文本写入 Custom LUA 栏并发送。LUA 会像旧工具一样发送该栏中的文本。",
-                                                 "ko":  "ELF 이후 콘솔에 MAGMAR RTM: ELF Injected와 그 아래 파일 이름이 표시됩니다. Spoof는 텍스트를 Custom LUA 칸에 쓰고 보냅니다. LUA는 이전 도구처럼 이 칸의 텍스트를 보냅니다.",
-                                                 "nl":  "Na ELF toont de console MAGMAR RTM: ELF Injected en daaronder de bestandsnaam. Spoof schrijft de tekst in het veld Custom LUA en verstuurt die. LUA verstuurt de tekst uit dit veld, zoals in het oude tool."
+                                                 "de":  "Die PS4- und PS5-Verbindung von BO3 bleibt bestehen, wenn du kurz zu BO2 wechselst. Sie endet erst mit Trennen oder wenn das Tool geschlossen wird.",
+                                                 "en":  "The BO3 PS4 and PS5 connection stays open if you briefly switch to BO2. It ends only with Disconnect or when the tool is closed.",
+                                                 "es":  "La conexión PS4 y PS5 de BO3 se mantiene si cambias un momento a BO2. Termina solo con Desconectar o al cerrar la herramienta.",
+                                                 "fr":  "La connexion PS4 et PS5 de BO3 reste ouverte si tu passes un moment sur BO2. Elle se termine seulement avec Déconnecter ou à la fermeture de l’outil.",
+                                                 "pt":  "A ligação PS4 e PS5 do BO3 mantém-se se mudares um momento para o BO2. Termina só com Desligar ou ao fechar a ferramenta.",
+                                                 "it":  "La connessione PS4 e PS5 di BO3 resta attiva se passi per un momento a BO2. Termina solo con Disconnetti o quando chiudi lo strumento.",
+                                                 "ru":  "Подключение PS4 и PS5 в BO3 сохраняется, если ненадолго переключиться на BO2. Оно заканчивается только кнопкой «Отключить» или при закрытии инструмента.",
+                                                 "tr":  "BO3 PS4 ve PS5 bağlantısı, kısa süre BO2’ye geçince açık kalır. Yalnızca Bağlantıyı kes ile veya araç kapanınca biter.",
+                                                 "pl":  "Połączenie PS4 i PS5 w BO3 zostaje, gdy na chwilę przełączysz na BO2. Kończy się dopiero po Rozłącz albo po zamknięciu narzędzia.",
+                                                 "ja":  "BO3 の PS4 と PS5 の接続は、少し BO2 に切り替えても維持されます。切断するか、ツールを閉じたときだけ終了します。",
+                                                 "zh":  "BO3 的 PS4 和 PS5 连接在短暂切换到 BO2 时会保持。只有点击断开或关闭工具时才会结束。",
+                                                 "ko":  "BO3의 PS4 및 PS5 연결은 BO2로 잠시 바꿔도 유지됩니다. 연결 해제를 누르거나 도구를 닫을 때만 끝납니다.",
+                                                 "nl":  "De PS4- en PS5-verbinding van BO3 blijft open als je even naar BO2 wisselt. Die stopt pas met Verbreken of als je het tool sluit."
                                              }
                                 }
                             ],
                   "added":  [
-
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "In der BO3-Bibliothek sind MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 und MAGMAR ZOMBIE V1.",
+                                                 "en":  "The BO3 library now includes MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 and MAGMAR ZOMBIE V1.",
+                                                 "es":  "La biblioteca de BO3 incluye ahora MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 y MAGMAR ZOMBIE V1.",
+                                                 "fr":  "La bibliothèque BO3 contient maintenant MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 et MAGMAR ZOMBIE V1.",
+                                                 "pt":  "A biblioteca do BO3 inclui agora MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1.",
+                                                 "it":  "La libreria BO3 include ora MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1.",
+                                                 "ru":  "В библиотеке BO3 теперь есть MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 и MAGMAR ZOMBIE V1.",
+                                                 "tr":  "BO3 kitaplığında artık MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 ve MAGMAR ZOMBIE V1 var.",
+                                                 "pl":  "W bibliotece BO3 są teraz MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 i MAGMAR ZOMBIE V1.",
+                                                 "ja":  "BO3 ライブラリに MAGMAR CAMPAIGN V1、MAGMAR MULTIPLAYER V1、MAGMAR ZOMBIE V1 が入りました。",
+                                                 "zh":  "BO3 资料库现在包含 MAGMAR CAMPAIGN V1、MAGMAR MULTIPLAYER V1 和 MAGMAR ZOMBIE V1。",
+                                                 "ko":  "BO3 라이브러리에 MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1, MAGMAR ZOMBIE V1이 추가되었습니다.",
+                                                 "nl":  "De BO3-bibliotheek bevat nu MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 en MAGMAR ZOMBIE V1."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Bei MAGMAR MULTIPLAYER V1 und MAGMAR ZOMBIE V1 bekommen neue Spieler das Menü nicht automatisch. Der Host vergibt es einzeln oder für alle.",
+                                                 "en":  "In MAGMAR MULTIPLAYER V1 and MAGMAR ZOMBIE V1, new players do not get the menu automatically. The host gives it to one player or to everyone.",
+                                                 "es":  "En MAGMAR MULTIPLAYER V1 y MAGMAR ZOMBIE V1, los jugadores nuevos no reciben el menú automáticamente. El anfitrión lo da a un jugador o a todos.",
+                                                 "fr":  "Dans MAGMAR MULTIPLAYER V1 et MAGMAR ZOMBIE V1, les nouveaux joueurs ne reçoivent pas le menu automatiquement. L’hôte le donne à un joueur ou à tous.",
+                                                 "pt":  "No MAGMAR MULTIPLAYER V1 e no MAGMAR ZOMBIE V1, os jogadores novos não recebem o menu automaticamente. O anfitrião dá-o a um jogador ou a todos.",
+                                                 "it":  "In MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1 i nuovi giocatori non ricevono il menu automaticamente. L’host lo assegna a un giocatore o a tutti.",
+                                                 "ru":  "В MAGMAR MULTIPLAYER V1 и MAGMAR ZOMBIE V1 новые игроки не получают меню автоматически. Хост выдаёт его одному игроку или всем.",
+                                                 "tr":  "MAGMAR MULTIPLAYER V1 ve MAGMAR ZOMBIE V1 içinde yeni oyuncular menüyü otomatik almaz. Sunucu menüyü bir oyuncuya veya herkese verir.",
+                                                 "pl":  "W MAGMAR MULTIPLAYER V1 i MAGMAR ZOMBIE V1 nowi gracze nie dostają menu automatycznie. Host daje je jednemu graczowi albo wszystkim.",
+                                                 "ja":  "MAGMAR MULTIPLAYER V1 と MAGMAR ZOMBIE V1 では、新しいプレイヤーにメニューは自動では渡りません。ホストが 1 人または全員に渡します。",
+                                                 "zh":  "在 MAGMAR MULTIPLAYER V1 和 MAGMAR ZOMBIE V1 中，新玩家不会自动获得菜单。房主可以发给一名玩家或所有人。",
+                                                 "ko":  "MAGMAR MULTIPLAYER V1과 MAGMAR ZOMBIE V1에서는 새 플레이어가 메뉴를 자동으로 받지 않습니다. 호스트가 한 명 또는 모두에게 줍니다.",
+                                                 "nl":  "In MAGMAR MULTIPLAYER V1 en MAGMAR ZOMBIE V1 krijgen nieuwe spelers het menu niet automatisch. De host geeft het aan één speler of aan iedereen."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "MAGMAR ZOMBIE V1 nimmt eine Liquid-Zahl bis 9 Stellen. Liquid kommt in Schritten von 1000. Alle 98 Trophäen dauern etwa 30 Sekunden.",
+                                                 "en":  "MAGMAR ZOMBIE V1 accepts a liquid number up to 9 digits. Liquid is sent in steps of 1000. All 98 trophies take about 30 seconds.",
+                                                 "es":  "MAGMAR ZOMBIE V1 acepta un número de liquid de hasta 9 cifras. El liquid se envía en pasos de 1000. Los 98 trofeos tardan unos 30 segundos.",
+                                                 "fr":  "MAGMAR ZOMBIE V1 accepte un nombre de liquid jusqu’à 9 chiffres. Le liquid part par pas de 1000. Les 98 trophées prennent environ 30 secondes.",
+                                                 "pt":  "MAGMAR ZOMBIE V1 aceita um número de liquid até 9 dígitos. O liquid é enviado em passos de 1000. Os 98 troféus demoram cerca de 30 segundos.",
+                                                 "it":  "MAGMAR ZOMBIE V1 accetta un numero liquid fino a 9 cifre. Il liquid parte a passi di 1000. Tutti i 98 trofei richiedono circa 30 secondi.",
+                                                 "ru":  "MAGMAR ZOMBIE V1 принимает число liquid до 9 цифр. Liquid отправляется шагами по 1000. Все 98 трофеев занимают около 30 секунд.",
+                                                 "tr":  "MAGMAR ZOMBIE V1 en fazla 9 haneli bir liquid sayısı alır. Liquid 1000’lik adımlarla gider. 98 kupanın tümü yaklaşık 30 saniye sürer.",
+                                                 "pl":  "MAGMAR ZOMBIE V1 przyjmuje liczbę liquid do 9 cyfr. Liquid idzie krokami po 1000. Wszystkie 98 trofeów trwa około 30 sekund.",
+                                                 "ja":  "MAGMAR ZOMBIE V1 は最大 9 桁のリキッド数を受け付けます。リキッドは 1000 ずつ送られます。98 個すべてのトロフィーは約 30 秒です。",
+                                                 "zh":  "MAGMAR ZOMBIE V1 可输入最多 9 位的 Liquid 数量。Liquid 每次发送 1000。全部 98 个奖杯大约需要 30 秒。",
+                                                 "ko":  "MAGMAR ZOMBIE V1은 최대 9자리 리퀴드 숫자를 받습니다. 리퀴드는 1000씩 전송됩니다. 트로피 98개는 약 30초가 걸립니다.",
+                                                 "nl":  "MAGMAR ZOMBIE V1 neemt een liquidgetal tot 9 cijfers. Liquid gaat in stappen van 1000. Alle 98 trofeeën duren ongeveer 30 seconden."
+                                             }
+                                }
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.018",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Devolution, LUNA und SubVersion schalten jetzt alle 98 Trophäen frei.",
+                                                                     "en":  "Devolution, LUNA and SubVersion now unlock all 98 trophies.",
+                                                                     "es":  "Devolution, LUNA y SubVersion ahora desbloquean los 98 trofeos.",
+                                                                     "fr":  "Devolution, LUNA et SubVersion débloquent maintenant les 98 trophées.",
+                                                                     "pt":  "Devolution, LUNA e SubVersion agora desbloqueiam os 98 troféus.",
+                                                                     "it":  "Devolution, LUNA e SubVersion sbloccano ora tutti i 98 trofei.",
+                                                                     "ru":  "Devolution, LUNA и SubVersion теперь открывают все 98 трофеев.",
+                                                                     "tr":  "Devolution, LUNA ve SubVersion artık 98 kupanın tümünü açıyor.",
+                                                                     "pl":  "Devolution, LUNA i SubVersion odblokowują teraz wszystkie 98 trofeów.",
+                                                                     "ja":  "Devolution、LUNA、SubVersion は、98 個すべてのトロフィーを解除するようになりました。",
+                                                                     "zh":  "Devolution、LUNA 和 SubVersion 现在会解锁全部 98 个奖杯。",
+                                                                     "ko":  "Devolution, LUNA, SubVersion이 이제 트로피 98개를 모두 해제합니다.",
+                                                                     "nl":  "Devolution, LUNA en SubVersion ontgrendelen nu alle 98 trofeeën."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Die PS4- und PS5-Verbindung von BO3 bleibt bestehen, wenn du kurz zu BO2 wechselst. Sie endet erst mit Trennen oder wenn das Tool geschlossen wird.",
+                                                                     "en":  "The BO3 PS4 and PS5 connection stays open if you briefly switch to BO2. It ends only with Disconnect or when the tool is closed.",
+                                                                     "es":  "La conexión PS4 y PS5 de BO3 se mantiene si cambias un momento a BO2. Termina solo con Desconectar o al cerrar la herramienta.",
+                                                                     "fr":  "La connexion PS4 et PS5 de BO3 reste ouverte si tu passes un moment sur BO2. Elle se termine seulement avec Déconnecter ou à la fermeture de l’outil.",
+                                                                     "pt":  "A ligação PS4 e PS5 do BO3 mantém-se se mudares um momento para o BO2. Termina só com Desligar ou ao fechar a ferramenta.",
+                                                                     "it":  "La connessione PS4 e PS5 di BO3 resta attiva se passi per un momento a BO2. Termina solo con Disconnetti o quando chiudi lo strumento.",
+                                                                     "ru":  "Подключение PS4 и PS5 в BO3 сохраняется, если ненадолго переключиться на BO2. Оно заканчивается только кнопкой «Отключить» или при закрытии инструмента.",
+                                                                     "tr":  "BO3 PS4 ve PS5 bağlantısı, kısa süre BO2’ye geçince açık kalır. Yalnızca Bağlantıyı kes ile veya araç kapanınca biter.",
+                                                                     "pl":  "Połączenie PS4 i PS5 w BO3 zostaje, gdy na chwilę przełączysz na BO2. Kończy się dopiero po Rozłącz albo po zamknięciu narzędzia.",
+                                                                     "ja":  "BO3 の PS4 と PS5 の接続は、少し BO2 に切り替えても維持されます。切断するか、ツールを閉じたときだけ終了します。",
+                                                                     "zh":  "BO3 的 PS4 和 PS5 连接在短暂切换到 BO2 时会保持。只有点击断开或关闭工具时才会结束。",
+                                                                     "ko":  "BO3의 PS4 및 PS5 연결은 BO2로 잠시 바꿔도 유지됩니다. 연결 해제를 누르거나 도구를 닫을 때만 끝납니다.",
+                                                                     "nl":  "De PS4- en PS5-verbinding van BO3 blijft open als je even naar BO2 wisselt. Die stopt pas met Verbreken of als je het tool sluit."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "In der BO3-Bibliothek sind MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 und MAGMAR ZOMBIE V1.",
+                                                                     "en":  "The BO3 library now includes MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 and MAGMAR ZOMBIE V1.",
+                                                                     "es":  "La biblioteca de BO3 incluye ahora MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 y MAGMAR ZOMBIE V1.",
+                                                                     "fr":  "La bibliothèque BO3 contient maintenant MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 et MAGMAR ZOMBIE V1.",
+                                                                     "pt":  "A biblioteca do BO3 inclui agora MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1.",
+                                                                     "it":  "La libreria BO3 include ora MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1.",
+                                                                     "ru":  "В библиотеке BO3 теперь есть MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 и MAGMAR ZOMBIE V1.",
+                                                                     "tr":  "BO3 kitaplığında artık MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 ve MAGMAR ZOMBIE V1 var.",
+                                                                     "pl":  "W bibliotece BO3 są teraz MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 i MAGMAR ZOMBIE V1.",
+                                                                     "ja":  "BO3 ライブラリに MAGMAR CAMPAIGN V1、MAGMAR MULTIPLAYER V1、MAGMAR ZOMBIE V1 が入りました。",
+                                                                     "zh":  "BO3 资料库现在包含 MAGMAR CAMPAIGN V1、MAGMAR MULTIPLAYER V1 和 MAGMAR ZOMBIE V1。",
+                                                                     "ko":  "BO3 라이브러리에 MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1, MAGMAR ZOMBIE V1이 추가되었습니다.",
+                                                                     "nl":  "De BO3-bibliotheek bevat nu MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 en MAGMAR ZOMBIE V1."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Bei MAGMAR MULTIPLAYER V1 und MAGMAR ZOMBIE V1 bekommen neue Spieler das Menü nicht automatisch. Der Host vergibt es einzeln oder für alle.",
+                                                                     "en":  "In MAGMAR MULTIPLAYER V1 and MAGMAR ZOMBIE V1, new players do not get the menu automatically. The host gives it to one player or to everyone.",
+                                                                     "es":  "En MAGMAR MULTIPLAYER V1 y MAGMAR ZOMBIE V1, los jugadores nuevos no reciben el menú automáticamente. El anfitrión lo da a un jugador o a todos.",
+                                                                     "fr":  "Dans MAGMAR MULTIPLAYER V1 et MAGMAR ZOMBIE V1, les nouveaux joueurs ne reçoivent pas le menu automatiquement. L’hôte le donne à un joueur ou à tous.",
+                                                                     "pt":  "No MAGMAR MULTIPLAYER V1 e no MAGMAR ZOMBIE V1, os jogadores novos não recebem o menu automaticamente. O anfitrião dá-o a um jogador ou a todos.",
+                                                                     "it":  "In MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1 i nuovi giocatori non ricevono il menu automaticamente. L’host lo assegna a un giocatore o a tutti.",
+                                                                     "ru":  "В MAGMAR MULTIPLAYER V1 и MAGMAR ZOMBIE V1 новые игроки не получают меню автоматически. Хост выдаёт его одному игроку или всем.",
+                                                                     "tr":  "MAGMAR MULTIPLAYER V1 ve MAGMAR ZOMBIE V1 içinde yeni oyuncular menüyü otomatik almaz. Sunucu menüyü bir oyuncuya veya herkese verir.",
+                                                                     "pl":  "W MAGMAR MULTIPLAYER V1 i MAGMAR ZOMBIE V1 nowi gracze nie dostają menu automatycznie. Host daje je jednemu graczowi albo wszystkim.",
+                                                                     "ja":  "MAGMAR MULTIPLAYER V1 と MAGMAR ZOMBIE V1 では、新しいプレイヤーにメニューは自動では渡りません。ホストが 1 人または全員に渡します。",
+                                                                     "zh":  "在 MAGMAR MULTIPLAYER V1 和 MAGMAR ZOMBIE V1 中，新玩家不会自动获得菜单。房主可以发给一名玩家或所有人。",
+                                                                     "ko":  "MAGMAR MULTIPLAYER V1과 MAGMAR ZOMBIE V1에서는 새 플레이어가 메뉴를 자동으로 받지 않습니다. 호스트가 한 명 또는 모두에게 줍니다.",
+                                                                     "nl":  "In MAGMAR MULTIPLAYER V1 en MAGMAR ZOMBIE V1 krijgen nieuwe spelers het menu niet automatisch. De host geeft het aan één speler of aan iedereen."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "MAGMAR ZOMBIE V1 nimmt eine Liquid-Zahl bis 9 Stellen. Liquid kommt in Schritten von 1000. Alle 98 Trophäen dauern etwa 30 Sekunden.",
+                                                                     "en":  "MAGMAR ZOMBIE V1 accepts a liquid number up to 9 digits. Liquid is sent in steps of 1000. All 98 trophies take about 30 seconds.",
+                                                                     "es":  "MAGMAR ZOMBIE V1 acepta un número de liquid de hasta 9 cifras. El liquid se envía en pasos de 1000. Los 98 trofeos tardan unos 30 segundos.",
+                                                                     "fr":  "MAGMAR ZOMBIE V1 accepte un nombre de liquid jusqu’à 9 chiffres. Le liquid part par pas de 1000. Les 98 trophées prennent environ 30 secondes.",
+                                                                     "pt":  "MAGMAR ZOMBIE V1 aceita um número de liquid até 9 dígitos. O liquid é enviado em passos de 1000. Os 98 troféus demoram cerca de 30 segundos.",
+                                                                     "it":  "MAGMAR ZOMBIE V1 accetta un numero liquid fino a 9 cifre. Il liquid parte a passi di 1000. Tutti i 98 trofei richiedono circa 30 secondi.",
+                                                                     "ru":  "MAGMAR ZOMBIE V1 принимает число liquid до 9 цифр. Liquid отправляется шагами по 1000. Все 98 трофеев занимают около 30 секунд.",
+                                                                     "tr":  "MAGMAR ZOMBIE V1 en fazla 9 haneli bir liquid sayısı alır. Liquid 1000’lik adımlarla gider. 98 kupanın tümü yaklaşık 30 saniye sürer.",
+                                                                     "pl":  "MAGMAR ZOMBIE V1 przyjmuje liczbę liquid do 9 cyfr. Liquid idzie krokami po 1000. Wszystkie 98 trofeów trwa około 30 sekund.",
+                                                                     "ja":  "MAGMAR ZOMBIE V1 は最大 9 桁のリキッド数を受け付けます。リキッドは 1000 ずつ送られます。98 個すべてのトロフィーは約 30 秒です。",
+                                                                     "zh":  "MAGMAR ZOMBIE V1 可输入最多 9 位的 Liquid 数量。Liquid 每次发送 1000。全部 98 个奖杯大约需要 30 秒。",
+                                                                     "ko":  "MAGMAR ZOMBIE V1은 최대 9자리 리퀴드 숫자를 받습니다. 리퀴드는 1000씩 전송됩니다. 트로피 98개는 약 30초가 걸립니다.",
+                                                                     "nl":  "MAGMAR ZOMBIE V1 neemt een liquidgetal tot 9 cijfers. Liquid gaat in stappen van 1000. Alle 98 trofeeën duren ongeveer 30 seconden."
+                                                                 }
+                                                    }
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.017",
                         "notes":  {
@@ -250,54 +402,8 @@
 
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.012",
-                        "notes":  {
-                                      "fixed":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3 ist nur noch für die PS4. Die Konsole zeigt PS4 und lässt sich nicht mehr umstellen. Die IP-Beschriftung heißt PS4 IP-Adresse.",
-                                                                     "en":  "BO3 is now only for the PS4. The console shows PS4 and can no longer be switched. The IP label is PS4 IP address.",
-                                                                     "es":  "BO3 es ahora solo para PS4. La consola muestra PS4 y ya no se puede cambiar. La etiqueta de IP es Dirección IP de PS4.",
-                                                                     "fr":  "BO3 est désormais uniquement pour la PS4. La console affiche PS4 et ne peut plus être changée. Le libellé IP est Adresse IP PS4.",
-                                                                     "pt":  "O BO3 agora é só para a PS4. A consola mostra PS4 e já não pode ser alterada. O rótulo de IP é Endereço IP da PS4.",
-                                                                     "it":  "BO3 è ora solo per PS4. La console mostra PS4 e non si può più cambiare. L\u0027etichetta IP è Indirizzo IP PS4.",
-                                                                     "ru":  "BO3 теперь только для PS4. Консоль показывает PS4 и больше не переключается. Подпись IP: IP-адрес PS4.",
-                                                                     "tr":  "BO3 artık yalnızca PS4 içindir. Konsol PS4 gösterir ve artık değiştirilemez. IP etiketi PS4 IP adresi.",
-                                                                     "pl":  "BO3 jest teraz tylko dla PS4. Konsola pokazuje PS4 i nie da się jej już zmienić. Etykieta IP to Adres IP PS4.",
-                                                                     "ja":  "BO3はPS4専用になりました。コンソールはPS4のままで、切り替えできません。IPの表示は「PS4のIPアドレス」です。",
-                                                                     "zh":  "BO3 现在仅支持 PS4。主机显示 PS4，无法再切换。IP 标签为 PS4 IP 地址。",
-                                                                     "ko":  "BO3는 이제 PS4 전용입니다. 콘솔은 PS4로 표시되며 더 이상 바꿀 수 없습니다. IP 표시는 PS4 IP 주소입니다.",
-                                                                     "nl":  "BO3 is nu alleen voor de PS4. De console toont PS4 en kan niet meer worden omgezet. Het IP-label is PS4 IP-adres."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3: Anbinden, ELF und Spoof laufen wieder wie im bisherigen Ablauf. LUA schickt nicht mehr denselben Text wie Spoof Lobby. Ein Klick während eines laufenden Schritts wird nicht mehr verworfen.",
-                                                                     "en":  "BO3: Attach, ELF and spoof work like the previous flow again. LUA no longer sends the same text as Spoof Lobby. A click during a running step is no longer dropped.",
-                                                                     "es":  "BO3: Vincular, ELF y spoof vuelven a funcionar como en el flujo anterior. LUA ya no envía el mismo texto que Spoof Lobby. Un clic durante un paso en curso ya no se descarta.",
-                                                                     "fr":  "BO3 : Lier, ELF et spoof suivent de nouveau l’ancien déroulement. LUA n’envoie plus le même texte que Spoof Lobby. Un clic pendant une étape en cours n’est plus ignoré.",
-                                                                     "pt":  "BO3: Ligar, ELF e spoof voltam a seguir o fluxo anterior. LUA já não envia o mesmo texto que Spoof Lobby. Um clique durante um passo em curso já não é descartado.",
-                                                                     "it":  "BO3: Collega, ELF e spoof seguono di nuovo il flusso precedente. LUA non invia più lo stesso testo di Spoof Lobby. Un clic durante un passaggio in corso non viene più ignorato.",
-                                                                     "ru":  "BO3: привязка, ELF и spoof снова идут как в прежнем порядке. LUA больше не отправляет тот же текст, что Spoof Lobby. Нажатие во время текущего шага больше не отбрасывается.",
-                                                                     "tr":  "BO3: Bağlama, ELF ve spoof yeniden önceki akış gibi çalışır. LUA artık Spoof Lobby ile aynı metni göndermez. Çalışan bir adım sırasındaki tıklama artık yok sayılmaz.",
-                                                                     "pl":  "BO3: Podłączanie, ELF i spoof znów działają jak w poprzednim przebiegu. LUA nie wysyła już tego samego tekstu co Spoof Lobby. Kliknięcie podczas trwającego kroku nie jest już pomijane.",
-                                                                     "ja":  "BO3：接続、ELF、Spoof が以前の流れに戻りました。LUA は Spoof Lobby と同じ内容を送りません。実行中の操作のクリックは無視されません。",
-                                                                     "zh":  "BO3：绑定、ELF 和 Spoof 恢复为原来的流程。LUA 不再发送与 Spoof Lobby 相同的内容。步骤进行中的点击不会再被丢弃。",
-                                                                     "ko":  "BO3: 연결, ELF, Spoof가 다시 이전 흐름으로 동작합니다. LUA는 더 이상 Spoof Lobby와 같은 내용을 보내지 않습니다. 진행 중인 단계의 클릭은 더 이상 무시되지 않습니다.",
-                                                                     "nl":  "BO3: Koppelen, ELF en spoof lopen weer zoals de vorige werkwijze. LUA stuurt niet meer dezelfde tekst als Spoof Lobby. Een klik tijdens een lopende stap wordt niet meer genegeerd."
-                                                                 }
-                                                    }
-                                                ],
-                                      "added":  [
-
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  16176289
+    "size":  17714475
 }
