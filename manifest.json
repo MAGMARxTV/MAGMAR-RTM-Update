@@ -1,5 +1,5 @@
 {
-    "version":  "1.019",
+    "version":  "1.020",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,206 +10,199 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "MAGMAR MULTIPLAYER V1 und MAGMAR ZOMBIE V1 laden. Das Spiel schließt sich beim Laden nicht mehr.",
-                                                 "en":  "MAGMAR MULTIPLAYER V1 and MAGMAR ZOMBIE V1 load. The game no longer closes while loading.",
-                                                 "es":  "MAGMAR MULTIPLAYER V1 y MAGMAR ZOMBIE V1 cargan. El juego ya no se cierra al cargar.",
-                                                 "fr":  "MAGMAR MULTIPLAYER V1 et MAGMAR ZOMBIE V1 se chargent. Le jeu ne se ferme plus pendant le chargement.",
-                                                 "pt":  "MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1 carregam. O jogo já não fecha durante o carregamento.",
-                                                 "it":  "MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1 si caricano. Il gioco non si chiude più durante il caricamento.",
-                                                 "ru":  "MAGMAR MULTIPLAYER V1 и MAGMAR ZOMBIE V1 загружаются. Игра больше не закрывается во время загрузки.",
-                                                 "tr":  "MAGMAR MULTIPLAYER V1 ve MAGMAR ZOMBIE V1 yükleniyor. Oyun yükleme sırasında artık kapanmıyor.",
-                                                 "pl":  "MAGMAR MULTIPLAYER V1 i MAGMAR ZOMBIE V1 ładują się. Gra nie zamyka się już podczas ładowania.",
-                                                 "ja":  "MAGMAR MULTIPLAYER V1 と MAGMAR ZOMBIE V1 が読み込まれます。読み込み中にゲームが閉じることはなくなりました。",
-                                                 "zh":  "MAGMAR MULTIPLAYER V1 和 MAGMAR ZOMBIE V1 可以加载。游戏不会再在加载时关闭。",
-                                                 "ko":  "MAGMAR MULTIPLAYER V1과 MAGMAR ZOMBIE V1이 로드됩니다. 게임이 로딩 중에 더 이상 종료되지 않습니다.",
-                                                 "nl":  "MAGMAR MULTIPLAYER V1 en MAGMAR ZOMBIE V1 laden. Het spel sluit niet meer tijdens het laden."
+                                                 "de":  "BO3 Multiplayer – Oben siehst du bei „Give Crypto Keys!“ die Menge und die laufende Summe. Unten links steht pro Vergabe einmal „Give Crypto“ mit der Menge.",
+                                                 "en":  "BO3 Multiplayer – “Give Crypto Keys!” shows the amount and running total at the top. “Give Crypto” and the amount appear once per grant at the bottom left.",
+                                                 "es":  "BO3 Multijugador – «Give Crypto Keys!» muestra la cantidad y el total acumulado arriba. Abajo a la izquierda aparece «Give Crypto» con la cantidad una vez por entrega.",
+                                                 "fr":  "BO3 Multijoueur – « Give Crypto Keys! » affiche la quantité et le total cumulé en haut. « Give Crypto » et la quantité apparaissent une fois par attribution en bas à gauche.",
+                                                 "pt":  "BO3 Multijogador – “Give Crypto Keys!” mostra a quantidade e o total acumulado no topo. “Give Crypto” e a quantidade aparecem uma vez por entrega no canto inferior esquerdo.",
+                                                 "it":  "BO3 Multigiocatore – “Give Crypto Keys!” mostra in alto la quantità e il totale progressivo. In basso a sinistra appare “Give Crypto” con la quantità una volta per assegnazione.",
+                                                 "ru":  "BO3 Мультиплеер — «Give Crypto Keys!» показывает количество и текущую сумму вверху. При каждой выдаче внизу слева один раз появляется «Give Crypto» с количеством.",
+                                                 "tr":  "BO3 Çok Oyunculu – “Give Crypto Keys!” üstte miktarı ve toplamı gösterir. Her işlemde sol altta bir kez “Give Crypto” ve miktar görünür.",
+                                                 "pl":  "BO3 Tryb wieloosobowy – „Give Crypto Keys!” pokazuje u góry liczbę kluczy i bieżącą sumę. Przy każdej transzy w lewym dolnym rogu pojawia się raz „Give Crypto” z liczbą kluczy.",
+                                                 "ja":  "BO3 マルチプレイヤー – 「Give Crypto Keys!」で上部に今回の数量と累計を表示します。左下には付与ごとに「Give Crypto」と数量が1回表示されます。",
+                                                 "zh":  "BO3 多人模式 – “Give Crypto Keys!” 在上方显示本次数量和累计总数。每次发放时，左下角显示一次“Give Crypto”和本次数量。",
+                                                 "ko":  "BO3 멀티플레이어 – “Give Crypto Keys!” 사용 시 상단에 지급량과 누적 합계가 표시됩니다. 지급할 때마다 왼쪽 아래에 “Give Crypto”와 지급량이 한 번 표시됩니다.",
+                                                 "nl":  "BO3 Multiplayer – ‘Give Crypto Keys!’ toont bovenaan het aantal en het lopende totaal. Linksonder verschijnt per toekenning één keer ‘Give Crypto’ met het aantal."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "MAGMAR MULTIPLAYER V1 zeigt die Menüpunkte wieder vollständig. Führung, Stil und Anzeige sind korrigiert. Give Crypto Keys ist wieder da. Freischaltungen zeigen Prozent. Platinum und Achievements dauern etwa 60 Sekunden.",
-                                                 "en":  "MAGMAR MULTIPLAYER V1 shows every menu item again. Navigation, style and display are corrected. Give Crypto Keys is back. Unlocks show a percent. Platinum and achievements take about 60 seconds.",
-                                                 "es":  "MAGMAR MULTIPLAYER V1 vuelve a mostrar todas las opciones. La navegación, el estilo y la vista están corregidos. Give Crypto Keys está de nuevo. Los desbloqueos muestran el porcentaje. Platinum y los logros tardan unos 60 segundos.",
-                                                 "fr":  "MAGMAR MULTIPLAYER V1 affiche de nouveau toutes les options. La navigation, le style et l’affichage sont corrigés. Give Crypto Keys est de retour. Les déblocages montrent le pourcentage. Platinum et les succès prennent environ 60 secondes.",
-                                                 "pt":  "MAGMAR MULTIPLAYER V1 mostra de novo todas as opções. A navegação, o estilo e a vista estão corrigidos. Give Crypto Keys voltou. Os desbloqueios mostram a percentagem. Platinum e as conquistas demoram cerca de 60 segundos.",
-                                                 "it":  "MAGMAR MULTIPLAYER V1 mostra di nuovo tutte le voci. Navigazione, stile e visualizzazione sono corretti. Give Crypto Keys è di nuovo presente. Gli sblocchi mostrano la percentuale. Platinum e achievement richiedono circa 60 secondi.",
-                                                 "ru":  "MAGMAR MULTIPLAYER V1 снова показывает все пункты меню. Навигация, стиль и отображение исправлены. Give Crypto Keys снова на месте. Разблокировки показывают процент. Platinum и достижения занимают около 60 секунд.",
-                                                 "tr":  "MAGMAR MULTIPLAYER V1 menü öğelerini yeniden eksiksiz gösteriyor. Gezinme, stil ve görünüm düzeltildi. Give Crypto Keys geri geldi. Açmalar yüzde gösterir. Platinum ve başarımlar yaklaşık 60 saniye sürer.",
-                                                 "pl":  "MAGMAR MULTIPLAYER V1 znów pokazuje wszystkie pozycje menu. Nawigacja, styl i wygląd są poprawione. Give Crypto Keys jest z powrotem. Odblokowania pokazują procent. Platinum i osiągnięcia trwają około 60 sekund.",
-                                                 "ja":  "MAGMAR MULTIPLAYER V1 はメニュー項目を再びすべて表示します。操作、スタイル、表示を直しました。Give Crypto Keys が戻っています。解除はパーセントを表示します。Platinum と実績は約 60 秒です。",
-                                                 "zh":  "MAGMAR MULTIPLAYER V1 会再次显示全部菜单项。导航、样式和显示已修正。Give Crypto Keys 已恢复。解锁会显示百分比。Platinum 和成就大约需要 60 秒。",
-                                                 "ko":  "MAGMAR MULTIPLAYER V1이 메뉴 항목을 다시 모두 보여 줍니다. 이동, 스타일, 표시를 고쳤습니다. Give Crypto Keys가 다시 있습니다. 해제는 퍼센트를 보여 줍니다. Platinum과 업적은 약 60초가 걸립니다.",
-                                                 "nl":  "MAGMAR MULTIPLAYER V1 toont weer alle menu-items. Navigatie, stijl en weergave zijn gecorrigeerd. Give Crypto Keys is terug. Ontgrendelingen tonen een percentage. Platinum en achievements duren ongeveer 60 seconden."
+                                                 "de":  "BO3 Zombies – Die Musik findest du unter „Sound Tracks“. Der doppelte Eintrag in „Basic Options“ entfällt. Die Titellisten werden erst beim Öffnen einer der vier Musikseiten geladen.",
+                                                 "en":  "BO3 Zombies – Find music under “Sound Tracks”. The duplicate entry in “Basic Options” is gone. Track lists load only when you open one of the four music pages.",
+                                                 "es":  "BO3 Zombis – La música está en «Sound Tracks». Se eliminó el acceso duplicado de «Basic Options». Las listas solo se cargan al abrir una de las cuatro páginas de música.",
+                                                 "fr":  "BO3 Zombies – Retrouvez la musique dans « Sound Tracks ». Le doublon dans « Basic Options » a été retiré. Les listes ne se chargent qu’à l’ouverture de l’une des quatre pages musicales.",
+                                                 "pt":  "BO3 Zumbis – A música fica em “Sound Tracks”. A opção duplicada em “Basic Options” foi removida. As listas só são carregadas ao abrir uma das quatro páginas de música.",
+                                                 "it":  "BO3 Zombi – Trovi la musica in “Sound Tracks”. La voce duplicata in “Basic Options” è stata rimossa. Le liste si caricano solo quando apri una delle quattro pagine musicali.",
+                                                 "ru":  "BO3 Зомби — Музыка доступна в «Sound Tracks». Дубликат в «Basic Options» удалён. Списки треков загружаются только при открытии одной из четырёх музыкальных страниц.",
+                                                 "tr":  "BO3 Zombiler – Müzik “Sound Tracks” menüsünde. “Basic Options” içindeki yinelenen seçenek kaldırıldı. Parça listeleri yalnızca dört müzik sayfasından birini açtığında yüklenir.",
+                                                 "pl":  "BO3 Zombie – Muzykę znajdziesz w „Sound Tracks”. Usunięto powtórzoną pozycję z „Basic Options”. Listy utworów wczytują się dopiero po otwarciu jednej z czterech stron z muzyką.",
+                                                 "ja":  "BO3 ゾンビ – 音楽は「Sound Tracks」にまとめ、「Basic Options」の重複項目を削除しました。曲一覧は4つの音楽ページのいずれかを開いたときだけ読み込まれます。",
+                                                 "zh":  "BO3 僵尸模式 – 音乐集中在“Sound Tracks”中，已移除“Basic Options”中的重复入口。只有打开四个音乐页面之一时才会加载曲目列表。",
+                                                 "ko":  "BO3 좀비 – 음악은 “Sound Tracks”에서 찾을 수 있습니다. “Basic Options”의 중복 항목을 삭제했습니다. 음악 페이지 네 곳 중 하나를 열 때만 곡 목록을 불러옵니다.",
+                                                 "nl":  "BO3 Zombies – Je vindt muziek onder ‘Sound Tracks’. De dubbele optie in ‘Basic Options’ is verwijderd. De lijsten laden pas als je een van de vier muziekpagina’s opent."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "MAGMAR ZOMBIE V1 nimmt bei Liquid Input nur Zahlen. Es gehen höchstens 10 Ziffern und nicht mehr als 2147483647. Die Seite bleibt bedienbar. Die 98 Trophäen dauern etwa 60 Sekunden.",
-                                                 "en":  "MAGMAR ZOMBIE V1 accepts only numbers in Liquid Input. At most 10 digits are allowed, and not more than 2147483647. The page stays usable. All 98 trophies take about 60 seconds.",
-                                                 "es":  "MAGMAR ZOMBIE V1 acepta solo números en Liquid Input. Como máximo 10 cifras, y no más de 2147483647. La página sigue usable. Los 98 trofeos tardan unos 60 segundos.",
-                                                 "fr":  "MAGMAR ZOMBIE V1 accepte seulement des chiffres dans Liquid Input. Au plus 10 chiffres, et pas plus de 2147483647. La page reste utilisable. Les 98 trophées prennent environ 60 secondes.",
-                                                 "pt":  "MAGMAR ZOMBIE V1 aceita só números em Liquid Input. No máximo 10 dígitos, e não mais de 2147483647. A página continua utilizável. Os 98 troféus demoram cerca de 60 segundos.",
-                                                 "it":  "MAGMAR ZOMBIE V1 accetta solo numeri in Liquid Input. Al massimo 10 cifre, e non più di 2147483647. La pagina resta utilizzabile. Tutti i 98 trofei richiedono circa 60 secondi.",
-                                                 "ru":  "MAGMAR ZOMBIE V1 принимает в Liquid Input только цифры. Не больше 10 цифр и не больше 2147483647. Страница остаётся доступной. Все 98 трофеев занимают около 60 секунд.",
-                                                 "tr":  "MAGMAR ZOMBIE V1 Liquid Input içinde yalnızca sayı alır. En fazla 10 hane ve 2147483647’den fazla değil. Sayfa kullanılabilir kalır. 98 kupanın tümü yaklaşık 60 saniye sürer.",
-                                                 "pl":  "MAGMAR ZOMBIE V1 przyjmuje w Liquid Input tylko cyfry. Najwyżej 10 cyfr i nie więcej niż 2147483647. Strona zostaje używalna. Wszystkie 98 trofeów trwa około 60 sekund.",
-                                                 "ja":  "MAGMAR ZOMBIE V1 の Liquid Input は数字だけを受け付けます。最大 10 桁で、2147483647 を超えません。ページはそのまま操作できます。98 個すべてのトロフィーは約 60 秒です。",
-                                                 "zh":  "MAGMAR ZOMBIE V1 的 Liquid Input 只接受数字。最多 10 位，并且不能超过 2147483647。页面仍可操作。全部 98 个奖杯大约需要 60 秒。",
-                                                 "ko":  "MAGMAR ZOMBIE V1의 Liquid Input은 숫자만 받습니다. 최대 10자리이며 2147483647을 넘지 않습니다. 페이지는 계속 사용할 수 있습니다. 트로피 98개는 약 60초가 걸립니다.",
-                                                 "nl":  "MAGMAR ZOMBIE V1 neemt bij Liquid Input alleen cijfers. Hoogstens 10 cijfers, en niet meer dan 2147483647. De pagina blijft bruikbaar. Alle 98 trofeeën duren ongeveer 60 seconden."
+                                                 "de":  "BO3 Zombies und Multiplayer – Beide Menüs sind schmaler. Der Titel sitzt mittig im kleineren Farbbalken. Die Socials sind links und rechts bündig ausgerichtet.",
+                                                 "en":  "BO3 Zombies and Multiplayer – Both menus are narrower, with a centered title in a smaller header and social handles aligned on both sides.",
+                                                 "es":  "BO3 Zombis y Multijugador – Los menús son más estrechos, con el título centrado en una cabecera más baja y las redes sociales alineadas a ambos lados.",
+                                                 "fr":  "BO3 Zombies et Multijoueur – Menus plus étroits, titre centré dans un bandeau réduit et comptes sociaux alignés de chaque côté.",
+                                                 "pt":  "BO3 Zumbis e Multijogador – Menus mais estreitos, título centralizado em uma faixa menor e redes sociais alinhadas dos dois lados.",
+                                                 "it":  "BO3 Zombi e Multigiocatore – Menu più stretti, titolo centrato in una barra più bassa e profili social allineati sui due lati.",
+                                                 "ru":  "BO3 Зомби и Мультиплеер — Меню стали уже, заголовок расположен по центру уменьшенной полосы, названия соцсетей выровнены по краям.",
+                                                 "tr":  "BO3 Zombiler ve Çok Oyunculu – Menüler daraltıldı. Başlık küçültülen şeridin ortasında, sosyal medya hesapları iki yana hizalı.",
+                                                 "pl":  "BO3 Zombie i tryb wieloosobowy – Węższe menu, wyśrodkowany tytuł na niższym pasku i nazwy profili wyrównane po obu stronach.",
+                                                 "ja":  "BO3 ゾンビ・マルチプレイヤー – メニュー幅とヘッダーの高さを縮小し、タイトルを中央に、SNSアカウントを左右に揃えました。",
+                                                 "zh":  "BO3 僵尸和多人模式 – 菜单更窄，顶部色条更低，标题居中，社交账号分别向左右两侧对齐。",
+                                                 "ko":  "BO3 좀비 및 멀티플레이어 – 메뉴 너비와 상단 막대 높이를 줄이고 제목을 가운데에, 소셜 계정을 양쪽 끝에 정렬했습니다.",
+                                                 "nl":  "BO3 Zombies en Multiplayer – Smallere menu’s, een gecentreerde titel in een lagere kleurbalk en sociale accounts uitgelijnd aan beide kanten."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "MAGMAR ZOMBIE V1 öffnet Account Service, Others und Player Options. Der Stil zeigt 1/3, 2/3 und 3/3. Neu sind Unlimited Sprint, Rapid Fire, One Shot Kill und Max Rank \u0026 Prestige.",
-                                                 "en":  "MAGMAR ZOMBIE V1 opens Account Service, Others and Player Options. Style shows 1/3, 2/3 and 3/3. New options are Unlimited Sprint, Rapid Fire, One Shot Kill and Max Rank \u0026 Prestige.",
-                                                 "es":  "MAGMAR ZOMBIE V1 abre Account Service, Others y Player Options. El estilo muestra 1/3, 2/3 y 3/3. Nuevas opciones: Unlimited Sprint, Rapid Fire, One Shot Kill y Max Rank \u0026 Prestige.",
-                                                 "fr":  "MAGMAR ZOMBIE V1 ouvre Account Service, Others et Player Options. Le style affiche 1/3, 2/3 et 3/3. Nouvelles options : Unlimited Sprint, Rapid Fire, One Shot Kill et Max Rank \u0026 Prestige.",
-                                                 "pt":  "MAGMAR ZOMBIE V1 abre Account Service, Others e Player Options. O estilo mostra 1/3, 2/3 e 3/3. Novas opções: Unlimited Sprint, Rapid Fire, One Shot Kill e Max Rank \u0026 Prestige.",
-                                                 "it":  "MAGMAR ZOMBIE V1 apre Account Service, Others e Player Options. Lo stile mostra 1/3, 2/3 e 3/3. Nuove opzioni: Unlimited Sprint, Rapid Fire, One Shot Kill e Max Rank \u0026 Prestige.",
-                                                 "ru":  "MAGMAR ZOMBIE V1 открывает Account Service, Others и Player Options. Стиль показывает 1/3, 2/3 и 3/3. Новые пункты: Unlimited Sprint, Rapid Fire, One Shot Kill и Max Rank \u0026 Prestige.",
-                                                 "tr":  "MAGMAR ZOMBIE V1, Account Service, Others ve Player Options sayfalarını açar. Stil 1/3, 2/3 ve 3/3 gösterir. Yeni seçenekler: Unlimited Sprint, Rapid Fire, One Shot Kill ve Max Rank \u0026 Prestige.",
-                                                 "pl":  "MAGMAR ZOMBIE V1 otwiera Account Service, Others i Player Options. Styl pokazuje 1/3, 2/3 i 3/3. Nowe opcje: Unlimited Sprint, Rapid Fire, One Shot Kill i Max Rank \u0026 Prestige.",
-                                                 "ja":  "MAGMAR ZOMBIE V1 は Account Service、Others、Player Options を開きます。スタイルは 1/3、2/3、3/3 と表示します。追加は Unlimited Sprint、Rapid Fire、One Shot Kill、Max Rank \u0026 Prestige です。",
-                                                 "zh":  "MAGMAR ZOMBIE V1 可以打开 Account Service、Others 和 Player Options。样式显示 1/3、2/3 和 3/3。新增 Unlimited Sprint、Rapid Fire、One Shot Kill 和 Max Rank \u0026 Prestige。",
-                                                 "ko":  "MAGMAR ZOMBIE V1이 Account Service, Others, Player Options를 엽니다. 스타일은 1/3, 2/3, 3/3으로 표시됩니다. 새 항목은 Unlimited Sprint, Rapid Fire, One Shot Kill, Max Rank \u0026 Prestige입니다.",
-                                                 "nl":  "MAGMAR ZOMBIE V1 opent Account Service, Others en Player Options. De stijl toont 1/3, 2/3 en 3/3. Nieuw zijn Unlimited Sprint, Rapid Fire, One Shot Kill en Max Rank \u0026 Prestige."
+                                                 "de":  "BO3 Zombies – Audio-Zitate, Musik, Farben und Spieleroptionen erscheinen nur noch in ihren eigenen Untermenüs.",
+                                                 "en":  "BO3 Zombies – Audio quotes, music, colors and player options now appear only in their own submenus.",
+                                                 "es":  "BO3 Zombis – Las frases de audio, la música, los colores y las opciones de jugadores solo aparecen en sus propios submenús.",
+                                                 "fr":  "BO3 Zombies – Les répliques audio, la musique, les couleurs et les options des joueurs restent dans leurs sous-menus respectifs.",
+                                                 "pt":  "BO3 Zumbis – Falas, músicas, cores e opções dos jogadores aparecem apenas nos seus respectivos submenus.",
+                                                 "it":  "BO3 Zombi – Battute audio, musica, colori e opzioni dei giocatori compaiono solo nei rispettivi sottomenu.",
+                                                 "ru":  "BO3 Зомби — Реплики, музыка, цвета и параметры игроков теперь отображаются только в своих подменю.",
+                                                 "tr":  "BO3 Zombiler – Sesli replikler, müzik, renkler ve oyuncu seçenekleri yalnızca kendi alt menülerinde görünür.",
+                                                 "pl":  "BO3 Zombie – Kwestie głosowe, muzyka, kolory i opcje graczy pojawiają się tylko we właściwych podmenu.",
+                                                 "ja":  "BO3 ゾンビ – セリフ、音楽、色、プレイヤー設定がそれぞれ専用のサブメニューだけに表示されます。",
+                                                 "zh":  "BO3 僵尸模式 – 语音台词、音乐、颜色和玩家选项仅在各自的子菜单中显示。",
+                                                 "ko":  "BO3 좀비 – 음성 대사, 음악, 색상, 플레이어 옵션이 각각 해당 하위 메뉴에만 표시됩니다.",
+                                                 "nl":  "BO3 Zombies – Spraakfragmenten, muziek, kleuren en spelersopties verschijnen alleen in hun eigen submenu’s."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "MAGMAR ZOMBIE V1 zeigt bei Liquid Input normale Tasten und normale Schrift.",
-                                                 "en":  "MAGMAR ZOMBIE V1 shows normal buttons and normal text in Liquid Input.",
-                                                 "es":  "MAGMAR ZOMBIE V1 muestra botones normales y texto normal en Liquid Input.",
-                                                 "fr":  "MAGMAR ZOMBIE V1 affiche des boutons normaux et un texte normal dans Liquid Input.",
-                                                 "pt":  "MAGMAR ZOMBIE V1 mostra botões normais e texto normal em Liquid Input.",
-                                                 "it":  "MAGMAR ZOMBIE V1 mostra pulsanti normali e testo normale in Liquid Input.",
-                                                 "ru":  "MAGMAR ZOMBIE V1 показывает в Liquid Input обычные кнопки и обычный текст.",
-                                                 "tr":  "MAGMAR ZOMBIE V1, Liquid Input içinde normal tuşlar ve normal yazı gösterir.",
-                                                 "pl":  "MAGMAR ZOMBIE V1 pokazuje w Liquid Input zwykłe przyciski i zwykły tekst.",
-                                                 "ja":  "MAGMAR ZOMBIE V1 の Liquid Input は通常のボタンと通常の文字を表示します。",
-                                                 "zh":  "MAGMAR ZOMBIE V1 的 Liquid Input 显示正常按键和正常文字。",
-                                                 "ko":  "MAGMAR ZOMBIE V1의 Liquid Input은 일반 버튼과 일반 글자를 보여 줍니다.",
-                                                 "nl":  "MAGMAR ZOMBIE V1 toont normale knoppen en normale tekst in Liquid Input."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "MAGMAR ZOMBIE V1 zeigt bei den Freischaltungen den Prozentfortschritt. Max Rank, Waffenlevel, Easter Eggs und Gobble Gums werden gespeichert. Die Fertig-Meldung nennt den richtigen Wert.",
-                                                 "en":  "MAGMAR ZOMBIE V1 shows the percent progress on unlocks. Max Rank, weapon level, Easter Eggs and Gobble Gums are saved. The done message names the correct value.",
-                                                 "es":  "MAGMAR ZOMBIE V1 muestra el porcentaje en los desbloqueos. Max Rank, el nivel de armas, los Easter Eggs y los Gobble Gums se guardan. El mensaje final nombra el valor correcto.",
-                                                 "fr":  "MAGMAR ZOMBIE V1 affiche le pourcentage des déblocages. Max Rank, le niveau des armes, les Easter Eggs et les Gobble Gums sont enregistrés. Le message de fin nomme la bonne valeur.",
-                                                 "pt":  "MAGMAR ZOMBIE V1 mostra a percentagem nos desbloqueios. Max Rank, o nível das armas, os Easter Eggs e os Gobble Gums são guardados. A mensagem final indica o valor certo.",
-                                                 "it":  "MAGMAR ZOMBIE V1 mostra la percentuale degli sblocchi. Max Rank, il livello armi, gli Easter Eggs e i Gobble Gums vengono salvati. Il messaggio finale indica il valore corretto.",
-                                                 "ru":  "MAGMAR ZOMBIE V1 показывает процент разблокировок. Max Rank, уровень оружия, Easter Eggs и Gobble Gums сохраняются. Сообщение о завершении называет правильное значение.",
-                                                 "tr":  "MAGMAR ZOMBIE V1 açmalarda yüzde ilerlemesini gösterir. Max Rank, silah seviyesi, Easter Eggs ve Gobble Gums kaydedilir. Bitiş mesajı doğru değeri yazar.",
-                                                 "pl":  "MAGMAR ZOMBIE V1 pokazuje procent odblokowań. Max Rank, poziom broni, Easter Eggs i Gobble Gums są zapisywane. Komunikat końcowy podaje właściwą wartość.",
-                                                 "ja":  "MAGMAR ZOMBIE V1 は解除の進行をパーセントで表示します。Max Rank、武器レベル、Easter Eggs、Gobble Gums を保存します。完了表示は正しい項目名です。",
-                                                 "zh":  "MAGMAR ZOMBIE V1 会显示解锁进度百分比。Max Rank、武器等级、Easter Eggs 和 Gobble Gums 会被保存。完成提示会显示正确的项目。",
-                                                 "ko":  "MAGMAR ZOMBIE V1이 해제 진행을 퍼센트로 보여 줍니다. Max Rank, 무기 레벨, Easter Eggs, Gobble Gums가 저장됩니다. 완료 문구는 올바른 항목을 표시합니다.",
-                                                 "nl":  "MAGMAR ZOMBIE V1 toont het percentage bij ontgrendelingen. Max Rank, wapenniveau, Easter Eggs en Gobble Gums worden opgeslagen. De klaar-melding noemt de juiste waarde."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "MAGMAR ZOMBIE V1 zeigt bei Liquid Input normale Schrift. Set Round setzt die gewählte Runde. Rechts zählt hoch, links zählt runter. Die Fertig-Anzeige verschwindet nach 4 Sekunden.",
-                                                 "en":  "MAGMAR ZOMBIE V1 shows normal text in Liquid Input. Set Round sets the chosen round. Right counts up, left counts down. The done message disappears after 4 seconds.",
-                                                 "es":  "MAGMAR ZOMBIE V1 muestra texto normal en Liquid Input. Set Round pone la ronda elegida. Derecha sube, izquierda baja. El mensaje de fin desaparece a los 4 segundos.",
-                                                 "fr":  "MAGMAR ZOMBIE V1 affiche un texte normal dans Liquid Input. Set Round règle la manche choisie. Droite augmente, gauche diminue. Le message de fin disparaît après 4 secondes.",
-                                                 "pt":  "MAGMAR ZOMBIE V1 mostra texto normal em Liquid Input. Set Round define a ronda escolhida. Direita sobe, esquerda desce. A mensagem final desaparece após 4 segundos.",
-                                                 "it":  "MAGMAR ZOMBIE V1 mostra testo normale in Liquid Input. Set Round imposta il round scelto. Destra aumenta, sinistra diminuisce. Il messaggio finale sparisce dopo 4 secondi.",
-                                                 "ru":  "MAGMAR ZOMBIE V1 показывает в Liquid Input обычный текст. Set Round ставит выбранный раунд. Вправо увеличивает, влево уменьшает. Сообщение о завершении исчезает через 4 секунды.",
-                                                 "tr":  "MAGMAR ZOMBIE V1, Liquid Input içinde normal yazı gösterir. Set Round seçilen turu ayarlar. Sağ artırır, sol azaltır. Bitiş yazısı 4 saniye sonra kaybolur.",
-                                                 "pl":  "MAGMAR ZOMBIE V1 pokazuje w Liquid Input zwykły tekst. Set Round ustawia wybraną rundę. Prawo zwiększa, lewo zmniejsza. Komunikat końcowy znika po 4 sekundach.",
-                                                 "ja":  "MAGMAR ZOMBIE V1 の Liquid Input は通常の文字です。Set Round は選んだラウンドにします。右で増え、左で減ります。完了表示は 4 秒後に消えます。",
-                                                 "zh":  "MAGMAR ZOMBIE V1 的 Liquid Input 显示正常文字。Set Round 会设为所选回合。向右增加，向左减少。完成提示会在 4 秒后消失。",
-                                                 "ko":  "MAGMAR ZOMBIE V1의 Liquid Input은 일반 글자를 보여 줍니다. Set Round는 고른 라운드로 바꿉니다. 오른쪽은 올라가고 왼쪽은 내려갑니다. 완료 문구는 4초 뒤 사라집니다.",
-                                                 "nl":  "MAGMAR ZOMBIE V1 toont normale tekst in Liquid Input. Set Round zet de gekozen ronde. Rechts telt omhoog, links telt omlaag. De klaar-melding verdwijnt na 4 seconden."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "MAGMAR ZOMBIE V1 meldet Schalter und Regler. Unlock All bleibt nicht mehr hängen. Give Liquids, Easter Eggs und Max Weapon Level starten direkt. Clan Tag wird gespeichert.",
-                                                 "en":  "MAGMAR ZOMBIE V1 reports switches and sliders. Unlock All no longer hangs. Give Liquids, Easter Eggs and Max Weapon Level start at once. Clan Tag is saved.",
-                                                 "es":  "MAGMAR ZOMBIE V1 avisa de interruptores y reguladores. Unlock All ya no se queda colgado. Give Liquids, Easter Eggs y Max Weapon Level empiezan al momento. El Clan Tag se guarda.",
-                                                 "fr":  "MAGMAR ZOMBIE V1 signale les interrupteurs et les curseurs. Unlock All ne reste plus bloqué. Give Liquids, Easter Eggs et Max Weapon Level démarrent tout de suite. Le Clan Tag est enregistré.",
-                                                 "pt":  "MAGMAR ZOMBIE V1 avisa interruptores e controlos. Unlock All já não fica preso. Give Liquids, Easter Eggs e Max Weapon Level começam logo. O Clan Tag é guardado.",
-                                                 "it":  "MAGMAR ZOMBIE V1 segnala interruttori e cursori. Unlock All non resta più bloccato. Give Liquids, Easter Eggs e Max Weapon Level partono subito. Il Clan Tag viene salvato.",
-                                                 "ru":  "MAGMAR ZOMBIE V1 сообщает о переключателях и ползунках. Unlock All больше не зависает. Give Liquids, Easter Eggs и Max Weapon Level запускаются сразу. Clan Tag сохраняется.",
-                                                 "tr":  "MAGMAR ZOMBIE V1 anahtarları ve kaydırıcıları bildirir. Unlock All artık takılı kalmaz. Give Liquids, Easter Eggs ve Max Weapon Level hemen başlar. Clan Tag kaydedilir.",
-                                                 "pl":  "MAGMAR ZOMBIE V1 zgłasza przełączniki i suwaki. Unlock All już się nie zawiesza. Give Liquids, Easter Eggs i Max Weapon Level startują od razu. Clan Tag jest zapisywany.",
-                                                 "ja":  "MAGMAR ZOMBIE V1 はスイッチとスライダーを表示します。Unlock All は止まりません。Give Liquids、Easter Eggs、Max Weapon Level はすぐ始まります。Clan Tag は保存されます。",
-                                                 "zh":  "MAGMAR ZOMBIE V1 会提示开关和滑条。Unlock All 不会再卡住。Give Liquids、Easter Eggs 和 Max Weapon Level 会马上开始。Clan Tag 会被保存。",
-                                                 "ko":  "MAGMAR ZOMBIE V1이 스위치와 슬라이더를 알려 줍니다. Unlock All이 더 이상 멈추지 않습니다. Give Liquids, Easter Eggs, Max Weapon Level이 바로 시작됩니다. Clan Tag가 저장됩니다.",
-                                                 "nl":  "MAGMAR ZOMBIE V1 meldt schakelaars en schuiven. Unlock All blijft niet meer hangen. Give Liquids, Easter Eggs en Max Weapon Level starten meteen. Clan Tag wordt opgeslagen."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "MAGMAR MULTIPLAYER V1 zählt rechts hoch und links runter. +50,000 gibt 50000. Upload Stats speichert. Reset Stats setzt zurück. Set Rank nimmt die gewählte Stufe. Freischaltungen speichern. Die Fertig-Anzeige verschwindet nach 4 Sekunden.",
-                                                 "en":  "MAGMAR MULTIPLAYER V1 counts up on the right and down on the left. +50,000 gives 50000. Upload Stats saves. Reset Stats resets. Set Rank uses the chosen rank. Unlocks save. The done message disappears after 4 seconds.",
-                                                 "es":  "MAGMAR MULTIPLAYER V1 sube a la derecha y baja a la izquierda. +50,000 da 50000. Upload Stats guarda. Reset Stats reinicia. Set Rank usa el rango elegido. Los desbloqueos se guardan. El mensaje final desaparece a los 4 segundos.",
-                                                 "fr":  "MAGMAR MULTIPLAYER V1 augmente à droite et diminue à gauche. +50,000 donne 50000. Upload Stats enregistre. Reset Stats remet à zéro. Set Rank prend le rang choisi. Les déblocages sont enregistrés. Le message de fin disparaît après 4 secondes.",
-                                                 "pt":  "MAGMAR MULTIPLAYER V1 sobe à direita e desce à esquerda. +50,000 dá 50000. Upload Stats guarda. Reset Stats repõe. Set Rank usa o nível escolhido. Os desbloqueios são guardados. A mensagem final desaparece após 4 segundos.",
-                                                 "it":  "MAGMAR MULTIPLAYER V1 aumenta a destra e diminuisce a sinistra. +50,000 dà 50000. Upload Stats salva. Reset Stats azzera. Set Rank usa il grado scelto. Gli sblocchi vengono salvati. Il messaggio finale sparisce dopo 4 secondi.",
-                                                 "ru":  "MAGMAR MULTIPLAYER V1 увеличивает вправо и уменьшает влево. +50,000 даёт 50000. Upload Stats сохраняет. Reset Stats сбрасывает. Set Rank берёт выбранный ранг. Разблокировки сохраняются. Сообщение о завершении исчезает через 4 секунды.",
-                                                 "tr":  "MAGMAR MULTIPLAYER V1 sağda artırır, solda azaltır. +50,000 değeri 50000 verir. Upload Stats kaydeder. Reset Stats sıfırlar. Set Rank seçilen rütbeyi kullanır. Açmalar kaydedilir. Bitiş yazısı 4 saniye sonra kaybolur.",
-                                                 "pl":  "MAGMAR MULTIPLAYER V1 zwiększa w prawo i zmniejsza w lewo. +50,000 daje 50000. Upload Stats zapisuje. Reset Stats zeruje. Set Rank bierze wybraną rangę. Odblokowania są zapisywane. Komunikat końcowy znika po 4 sekundach.",
-                                                 "ja":  "MAGMAR MULTIPLAYER V1 は右で増え、左で減ります。+50,000 は 50000 を加えます。Upload Stats は保存します。Reset Stats は戻します。Set Rank は選んだランクです。解除は保存されます。完了表示は 4 秒後に消えます。",
-                                                 "zh":  "MAGMAR MULTIPLAYER V1 向右增加，向左减少。+50,000 会加上 50000。Upload Stats 会保存。Reset Stats 会重置。Set Rank 使用所选等级。解锁会被保存。完成提示会在 4 秒后消失。",
-                                                 "ko":  "MAGMAR MULTIPLAYER V1은 오른쪽에서 올라가고 왼쪽에서 내려갑니다. +50,000은 50000을 더합니다. Upload Stats는 저장합니다. Reset Stats는 되돌립니다. Set Rank는 고른 계급을 씁니다. 해제는 저장됩니다. 완료 문구는 4초 뒤 사라집니다.",
-                                                 "nl":  "MAGMAR MULTIPLAYER V1 telt rechts omhoog en links omlaag. +50,000 geeft 50000. Upload Stats slaat op. Reset Stats zet terug. Set Rank neemt de gekozen rang. Ontgrendelingen worden opgeslagen. De klaar-melding verdwijnt na 4 seconden."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "MAGMAR ZOMBIE V1 meldet Liquid mit 250 alle 0,5 Sekunden. Das gilt für Loop Liquid, Liquid Input, die feste Menge und Give Liquids. Set Round setzt die gewählte Runde wie im Original.",
-                                                 "en":  "MAGMAR ZOMBIE V1 reports Liquid as 250 every 0.5 seconds. This applies to Loop Liquid, Liquid Input, the fixed amount and Give Liquids. Set Round sets the chosen round like the original.",
-                                                 "es":  "MAGMAR ZOMBIE V1 informa Liquid de 250 cada 0,5 segundos. Vale para Loop Liquid, Liquid Input, la cantidad fija y Give Liquids. Set Round pone la ronda elegida como el original.",
-                                                 "fr":  "MAGMAR ZOMBIE V1 annonce Liquid par 250 toutes les 0,5 secondes. Cela vaut pour Loop Liquid, Liquid Input, la quantité fixe et Give Liquids. Set Round place la manche choisie comme l’original.",
-                                                 "pt":  "MAGMAR ZOMBIE V1 informa Liquid de 250 a cada 0,5 segundos. Vale para Loop Liquid, Liquid Input, a quantidade fixa e Give Liquids. Set Round define a ronda escolhida como o original.",
-                                                 "it":  "MAGMAR ZOMBIE V1 segnala Liquid a 250 ogni 0,5 secondi. Vale per Loop Liquid, Liquid Input, la quantità fissa e Give Liquids. Set Round imposta il round scelto come l’originale.",
-                                                 "ru":  "MAGMAR ZOMBIE V1 сообщает Liquid по 250 каждые 0,5 секунды. Это касается Loop Liquid, Liquid Input, фиксированного количества и Give Liquids. Set Round ставит выбранный раунд как в оригинале.",
-                                                 "tr":  "MAGMAR ZOMBIE V1, Liquid değerini her 0,5 saniyede 250 olarak bildirir. Bu Loop Liquid, Liquid Input, sabit miktar ve Give Liquids için geçerlidir. Set Round seçilen turu orijinal gibi ayarlar.",
-                                                 "pl":  "MAGMAR ZOMBIE V1 zgłasza Liquid po 250 co 0,5 sekundy. Dotyczy to Loop Liquid, Liquid Input, stałej ilości i Give Liquids. Set Round ustawia wybraną rundę jak oryginał.",
-                                                 "ja":  "MAGMAR ZOMBIE V1 は Liquid を 0.5 秒ごとに 250 で報告します。Loop Liquid、Liquid Input、固定量、Give Liquids が対象です。Set Round は元と同じく選んだラウンドにします。",
-                                                 "zh":  "MAGMAR ZOMBIE V1 每 0.5 秒报告 250 点 Liquid。Loop Liquid、Liquid Input、固定数量和 Give Liquids 都是这样。Set Round 会像原来一样设置所选回合。",
-                                                 "ko":  "MAGMAR ZOMBIE V1이 0.5초마다 Liquid 250을 알립니다. Loop Liquid, Liquid Input, 고정 수량, Give Liquids에 해당합니다. Set Round는 원래처럼 고른 라운드를 설정합니다.",
-                                                 "nl":  "MAGMAR ZOMBIE V1 meldt Liquid als 250 elke 0,5 seconden. Dat geldt voor Loop Liquid, Liquid Input, de vaste hoeveelheid en Give Liquids. Set Round zet de gekozen ronde zoals het origineel."
+                                                 "de":  "BO3 Multiplayer – „Statistics“ steht unter „Service“, „God Mode“ und „Bind Noclip“ unter „Fun“. Die Zeitsteuerung findest du unter „Lobby“ und „End Game“ unter „Server Setting“.",
+                                                 "en":  "BO3 Multiplayer – Find “Statistics” under “Service”, “God Mode” and “Bind Noclip” under “Fun”, time controls under “Lobby” and “End Game” under “Server Setting”.",
+                                                 "es":  "BO3 Multijugador – «Statistics» está en «Service», «God Mode» y «Bind Noclip» en «Fun», los controles de tiempo en «Lobby» y «End Game» en «Server Setting».",
+                                                 "fr":  "BO3 Multijoueur – Retrouvez « Statistics » dans « Service », « God Mode » et « Bind Noclip » dans « Fun », les réglages du temps dans « Lobby » et « End Game » dans « Server Setting ».",
+                                                 "pt":  "BO3 Multijogador – “Statistics” fica em “Service”, “God Mode” e “Bind Noclip” em “Fun”, os controles de tempo em “Lobby” e “End Game” em “Server Setting”.",
+                                                 "it":  "BO3 Multigiocatore – “Statistics” si trova in “Service”, “God Mode” e “Bind Noclip” in “Fun”, i controlli del tempo in “Lobby” e “End Game” in “Server Setting”.",
+                                                 "ru":  "BO3 Мультиплеер — «Statistics» находится в «Service», «God Mode» и «Bind Noclip» в «Fun», управление временем в «Lobby», а «End Game» в «Server Setting».",
+                                                 "tr":  "BO3 Çok Oyunculu – “Statistics” artık “Service” içinde, “God Mode” ve “Bind Noclip” “Fun” içinde, zaman ayarları “Lobby” içinde ve “End Game” “Server Setting” içinde.",
+                                                 "pl":  "BO3 Tryb wieloosobowy – „Statistics” jest w „Service”, „God Mode” i „Bind Noclip” w „Fun”, sterowanie czasem w „Lobby”, a „End Game” w „Server Setting”.",
+                                                 "ja":  "BO3 マルチプレイヤー – 「Statistics」は「Service」、「God Mode」と「Bind Noclip」は「Fun」、時間設定は「Lobby」、「End Game」は「Server Setting」にあります。",
+                                                 "zh":  "BO3 多人模式 – “Statistics”位于“Service”，“God Mode”和“Bind Noclip”位于“Fun”，时间控制位于“Lobby”，“End Game”位于“Server Setting”。",
+                                                 "ko":  "BO3 멀티플레이어 – “Statistics”는 “Service”, “God Mode”와 “Bind Noclip”은 “Fun”, 시간 설정은 “Lobby”, “End Game”은 “Server Setting”에 있습니다.",
+                                                 "nl":  "BO3 Multiplayer – ‘Statistics’ staat onder ‘Service’, ‘God Mode’ en ‘Bind Noclip’ onder ‘Fun’, de tijdinstellingen onder ‘Lobby’ en ‘End Game’ onder ‘Server Setting’."
                                              }
                                 }
                             ],
                   "added":  [
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Die Menüs im Tool stehen alphabetisch. Das gilt für BO2 und BO3.",
-                                                 "en":  "The menus in the tool are listed alphabetically. This applies to BO2 and BO3.",
-                                                 "es":  "Los menús de la herramienta están en orden alfabético. Vale para BO2 y BO3.",
-                                                 "fr":  "Les menus de l’outil sont classés par ordre alphabétique. Cela vaut pour BO2 et BO3.",
-                                                 "pt":  "Os menus da ferramenta estão em ordem alfabética. Vale para BO2 e BO3.",
-                                                 "it":  "I menu nello strumento sono in ordine alfabetico. Vale per BO2 e BO3.",
-                                                 "ru":  "Меню в инструменте стоят по алфавиту. Это касается BO2 и BO3.",
-                                                 "tr":  "Araçtaki menüler alfabetik sıradadır. Bu BO2 ve BO3 için geçerlidir.",
-                                                 "pl":  "Menu w narzędziu są ułożone alfabetycznie. Dotyczy to BO2 i BO3.",
-                                                 "ja":  "ツール内のメニューはアルファベット順です。BO2 と BO3 の両方です。",
-                                                 "zh":  "工具里的菜单按字母顺序排列。BO2 和 BO3 都是这样。",
-                                                 "ko":  "도구의 메뉴가 알파벳 순서로 표시됩니다. BO2와 BO3 모두 해당됩니다.",
-                                                 "nl":  "De menu’s in het tool staan alfabetisch. Dat geldt voor BO2 en BO3."
-                                             }
-                                }
+
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.020",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 Multiplayer – Oben siehst du bei „Give Crypto Keys!“ die Menge und die laufende Summe. Unten links steht pro Vergabe einmal „Give Crypto“ mit der Menge.",
+                                                                     "en":  "BO3 Multiplayer – “Give Crypto Keys!” shows the amount and running total at the top. “Give Crypto” and the amount appear once per grant at the bottom left.",
+                                                                     "es":  "BO3 Multijugador – «Give Crypto Keys!» muestra la cantidad y el total acumulado arriba. Abajo a la izquierda aparece «Give Crypto» con la cantidad una vez por entrega.",
+                                                                     "fr":  "BO3 Multijoueur – « Give Crypto Keys! » affiche la quantité et le total cumulé en haut. « Give Crypto » et la quantité apparaissent une fois par attribution en bas à gauche.",
+                                                                     "pt":  "BO3 Multijogador – “Give Crypto Keys!” mostra a quantidade e o total acumulado no topo. “Give Crypto” e a quantidade aparecem uma vez por entrega no canto inferior esquerdo.",
+                                                                     "it":  "BO3 Multigiocatore – “Give Crypto Keys!” mostra in alto la quantità e il totale progressivo. In basso a sinistra appare “Give Crypto” con la quantità una volta per assegnazione.",
+                                                                     "ru":  "BO3 Мультиплеер — «Give Crypto Keys!» показывает количество и текущую сумму вверху. При каждой выдаче внизу слева один раз появляется «Give Crypto» с количеством.",
+                                                                     "tr":  "BO3 Çok Oyunculu – “Give Crypto Keys!” üstte miktarı ve toplamı gösterir. Her işlemde sol altta bir kez “Give Crypto” ve miktar görünür.",
+                                                                     "pl":  "BO3 Tryb wieloosobowy – „Give Crypto Keys!” pokazuje u góry liczbę kluczy i bieżącą sumę. Przy każdej transzy w lewym dolnym rogu pojawia się raz „Give Crypto” z liczbą kluczy.",
+                                                                     "ja":  "BO3 マルチプレイヤー – 「Give Crypto Keys!」で上部に今回の数量と累計を表示します。左下には付与ごとに「Give Crypto」と数量が1回表示されます。",
+                                                                     "zh":  "BO3 多人模式 – “Give Crypto Keys!” 在上方显示本次数量和累计总数。每次发放时，左下角显示一次“Give Crypto”和本次数量。",
+                                                                     "ko":  "BO3 멀티플레이어 – “Give Crypto Keys!” 사용 시 상단에 지급량과 누적 합계가 표시됩니다. 지급할 때마다 왼쪽 아래에 “Give Crypto”와 지급량이 한 번 표시됩니다.",
+                                                                     "nl":  "BO3 Multiplayer – ‘Give Crypto Keys!’ toont bovenaan het aantal en het lopende totaal. Linksonder verschijnt per toekenning één keer ‘Give Crypto’ met het aantal."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 Zombies – Die Musik findest du unter „Sound Tracks“. Der doppelte Eintrag in „Basic Options“ entfällt. Die Titellisten werden erst beim Öffnen einer der vier Musikseiten geladen.",
+                                                                     "en":  "BO3 Zombies – Find music under “Sound Tracks”. The duplicate entry in “Basic Options” is gone. Track lists load only when you open one of the four music pages.",
+                                                                     "es":  "BO3 Zombis – La música está en «Sound Tracks». Se eliminó el acceso duplicado de «Basic Options». Las listas solo se cargan al abrir una de las cuatro páginas de música.",
+                                                                     "fr":  "BO3 Zombies – Retrouvez la musique dans « Sound Tracks ». Le doublon dans « Basic Options » a été retiré. Les listes ne se chargent qu’à l’ouverture de l’une des quatre pages musicales.",
+                                                                     "pt":  "BO3 Zumbis – A música fica em “Sound Tracks”. A opção duplicada em “Basic Options” foi removida. As listas só são carregadas ao abrir uma das quatro páginas de música.",
+                                                                     "it":  "BO3 Zombi – Trovi la musica in “Sound Tracks”. La voce duplicata in “Basic Options” è stata rimossa. Le liste si caricano solo quando apri una delle quattro pagine musicali.",
+                                                                     "ru":  "BO3 Зомби — Музыка доступна в «Sound Tracks». Дубликат в «Basic Options» удалён. Списки треков загружаются только при открытии одной из четырёх музыкальных страниц.",
+                                                                     "tr":  "BO3 Zombiler – Müzik “Sound Tracks” menüsünde. “Basic Options” içindeki yinelenen seçenek kaldırıldı. Parça listeleri yalnızca dört müzik sayfasından birini açtığında yüklenir.",
+                                                                     "pl":  "BO3 Zombie – Muzykę znajdziesz w „Sound Tracks”. Usunięto powtórzoną pozycję z „Basic Options”. Listy utworów wczytują się dopiero po otwarciu jednej z czterech stron z muzyką.",
+                                                                     "ja":  "BO3 ゾンビ – 音楽は「Sound Tracks」にまとめ、「Basic Options」の重複項目を削除しました。曲一覧は4つの音楽ページのいずれかを開いたときだけ読み込まれます。",
+                                                                     "zh":  "BO3 僵尸模式 – 音乐集中在“Sound Tracks”中，已移除“Basic Options”中的重复入口。只有打开四个音乐页面之一时才会加载曲目列表。",
+                                                                     "ko":  "BO3 좀비 – 음악은 “Sound Tracks”에서 찾을 수 있습니다. “Basic Options”의 중복 항목을 삭제했습니다. 음악 페이지 네 곳 중 하나를 열 때만 곡 목록을 불러옵니다.",
+                                                                     "nl":  "BO3 Zombies – Je vindt muziek onder ‘Sound Tracks’. De dubbele optie in ‘Basic Options’ is verwijderd. De lijsten laden pas als je een van de vier muziekpagina’s opent."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 Zombies und Multiplayer – Beide Menüs sind schmaler. Der Titel sitzt mittig im kleineren Farbbalken. Die Socials sind links und rechts bündig ausgerichtet.",
+                                                                     "en":  "BO3 Zombies and Multiplayer – Both menus are narrower, with a centered title in a smaller header and social handles aligned on both sides.",
+                                                                     "es":  "BO3 Zombis y Multijugador – Los menús son más estrechos, con el título centrado en una cabecera más baja y las redes sociales alineadas a ambos lados.",
+                                                                     "fr":  "BO3 Zombies et Multijoueur – Menus plus étroits, titre centré dans un bandeau réduit et comptes sociaux alignés de chaque côté.",
+                                                                     "pt":  "BO3 Zumbis e Multijogador – Menus mais estreitos, título centralizado em uma faixa menor e redes sociais alinhadas dos dois lados.",
+                                                                     "it":  "BO3 Zombi e Multigiocatore – Menu più stretti, titolo centrato in una barra più bassa e profili social allineati sui due lati.",
+                                                                     "ru":  "BO3 Зомби и Мультиплеер — Меню стали уже, заголовок расположен по центру уменьшенной полосы, названия соцсетей выровнены по краям.",
+                                                                     "tr":  "BO3 Zombiler ve Çok Oyunculu – Menüler daraltıldı. Başlık küçültülen şeridin ortasında, sosyal medya hesapları iki yana hizalı.",
+                                                                     "pl":  "BO3 Zombie i tryb wieloosobowy – Węższe menu, wyśrodkowany tytuł na niższym pasku i nazwy profili wyrównane po obu stronach.",
+                                                                     "ja":  "BO3 ゾンビ・マルチプレイヤー – メニュー幅とヘッダーの高さを縮小し、タイトルを中央に、SNSアカウントを左右に揃えました。",
+                                                                     "zh":  "BO3 僵尸和多人模式 – 菜单更窄，顶部色条更低，标题居中，社交账号分别向左右两侧对齐。",
+                                                                     "ko":  "BO3 좀비 및 멀티플레이어 – 메뉴 너비와 상단 막대 높이를 줄이고 제목을 가운데에, 소셜 계정을 양쪽 끝에 정렬했습니다.",
+                                                                     "nl":  "BO3 Zombies en Multiplayer – Smallere menu’s, een gecentreerde titel in een lagere kleurbalk en sociale accounts uitgelijnd aan beide kanten."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 Zombies – Audio-Zitate, Musik, Farben und Spieleroptionen erscheinen nur noch in ihren eigenen Untermenüs.",
+                                                                     "en":  "BO3 Zombies – Audio quotes, music, colors and player options now appear only in their own submenus.",
+                                                                     "es":  "BO3 Zombis – Las frases de audio, la música, los colores y las opciones de jugadores solo aparecen en sus propios submenús.",
+                                                                     "fr":  "BO3 Zombies – Les répliques audio, la musique, les couleurs et les options des joueurs restent dans leurs sous-menus respectifs.",
+                                                                     "pt":  "BO3 Zumbis – Falas, músicas, cores e opções dos jogadores aparecem apenas nos seus respectivos submenus.",
+                                                                     "it":  "BO3 Zombi – Battute audio, musica, colori e opzioni dei giocatori compaiono solo nei rispettivi sottomenu.",
+                                                                     "ru":  "BO3 Зомби — Реплики, музыка, цвета и параметры игроков теперь отображаются только в своих подменю.",
+                                                                     "tr":  "BO3 Zombiler – Sesli replikler, müzik, renkler ve oyuncu seçenekleri yalnızca kendi alt menülerinde görünür.",
+                                                                     "pl":  "BO3 Zombie – Kwestie głosowe, muzyka, kolory i opcje graczy pojawiają się tylko we właściwych podmenu.",
+                                                                     "ja":  "BO3 ゾンビ – セリフ、音楽、色、プレイヤー設定がそれぞれ専用のサブメニューだけに表示されます。",
+                                                                     "zh":  "BO3 僵尸模式 – 语音台词、音乐、颜色和玩家选项仅在各自的子菜单中显示。",
+                                                                     "ko":  "BO3 좀비 – 음성 대사, 음악, 색상, 플레이어 옵션이 각각 해당 하위 메뉴에만 표시됩니다.",
+                                                                     "nl":  "BO3 Zombies – Spraakfragmenten, muziek, kleuren en spelersopties verschijnen alleen in hun eigen submenu’s."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 Multiplayer – „Statistics“ steht unter „Service“, „God Mode“ und „Bind Noclip“ unter „Fun“. Die Zeitsteuerung findest du unter „Lobby“ und „End Game“ unter „Server Setting“.",
+                                                                     "en":  "BO3 Multiplayer – Find “Statistics” under “Service”, “God Mode” and “Bind Noclip” under “Fun”, time controls under “Lobby” and “End Game” under “Server Setting”.",
+                                                                     "es":  "BO3 Multijugador – «Statistics» está en «Service», «God Mode» y «Bind Noclip» en «Fun», los controles de tiempo en «Lobby» y «End Game» en «Server Setting».",
+                                                                     "fr":  "BO3 Multijoueur – Retrouvez « Statistics » dans « Service », « God Mode » et « Bind Noclip » dans « Fun », les réglages du temps dans « Lobby » et « End Game » dans « Server Setting ».",
+                                                                     "pt":  "BO3 Multijogador – “Statistics” fica em “Service”, “God Mode” e “Bind Noclip” em “Fun”, os controles de tempo em “Lobby” e “End Game” em “Server Setting”.",
+                                                                     "it":  "BO3 Multigiocatore – “Statistics” si trova in “Service”, “God Mode” e “Bind Noclip” in “Fun”, i controlli del tempo in “Lobby” e “End Game” in “Server Setting”.",
+                                                                     "ru":  "BO3 Мультиплеер — «Statistics» находится в «Service», «God Mode» и «Bind Noclip» в «Fun», управление временем в «Lobby», а «End Game» в «Server Setting».",
+                                                                     "tr":  "BO3 Çok Oyunculu – “Statistics” artık “Service” içinde, “God Mode” ve “Bind Noclip” “Fun” içinde, zaman ayarları “Lobby” içinde ve “End Game” “Server Setting” içinde.",
+                                                                     "pl":  "BO3 Tryb wieloosobowy – „Statistics” jest w „Service”, „God Mode” i „Bind Noclip” w „Fun”, sterowanie czasem w „Lobby”, a „End Game” w „Server Setting”.",
+                                                                     "ja":  "BO3 マルチプレイヤー – 「Statistics」は「Service」、「God Mode」と「Bind Noclip」は「Fun」、時間設定は「Lobby」、「End Game」は「Server Setting」にあります。",
+                                                                     "zh":  "BO3 多人模式 – “Statistics”位于“Service”，“God Mode”和“Bind Noclip”位于“Fun”，时间控制位于“Lobby”，“End Game”位于“Server Setting”。",
+                                                                     "ko":  "BO3 멀티플레이어 – “Statistics”는 “Service”, “God Mode”와 “Bind Noclip”은 “Fun”, 시간 설정은 “Lobby”, “End Game”은 “Server Setting”에 있습니다.",
+                                                                     "nl":  "BO3 Multiplayer – ‘Statistics’ staat onder ‘Service’, ‘God Mode’ en ‘Bind Noclip’ onder ‘Fun’, de tijdinstellingen onder ‘Lobby’ en ‘End Game’ onder ‘Server Setting’."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.019",
                         "notes":  {
@@ -589,90 +582,8 @@
 
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.015",
-                        "notes":  {
-                                      "fixed":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Bei BO3 kannst du wieder zwischen PS4 und PS5 wählen. Die PS5 bekommt ihren Debug, danach läuft Verbinden, Anbinden und Laden über denselben Weg.",
-                                                                     "en":  "In BO3 you can choose PS4 or PS5 again. The PS5 receives its debug, then connect, attach and load use the same path.",
-                                                                     "es":  "En BO3 puedes volver a elegir entre PS4 y PS5. La PS5 recibe su depuración y después conectar, vincular y cargar usan el mismo camino.",
-                                                                     "fr":  "Dans BO3, tu peux à nouveau choisir PS4 ou PS5. La PS5 reçoit son débogage, puis la connexion, l’attache et le chargement suivent le même chemin.",
-                                                                     "pt":  "No BO3 você pode escolher de novo entre PS4 e PS5. A PS5 recebe o debug dela e depois ligar, anexar e carregar usam o mesmo caminho.",
-                                                                     "it":  "In BO3 puoi di nuovo scegliere tra PS4 e PS5. La PS5 riceve il suo debug, poi connessione, aggancio e caricamento usano lo stesso percorso.",
-                                                                     "ru":  "В BO3 снова можно выбрать PS4 или PS5. PS5 получает свою отладку, затем подключение, привязка и загрузка идут тем же путём.",
-                                                                     "tr":  "BO3’te yine PS4 veya PS5 seçebilirsin. PS5 kendi hata ayıklamasını alır, sonra bağlanma, ekleme ve yükleme aynı yolu kullanır.",
-                                                                     "pl":  "W BO3 znów możesz wybrać PS4 albo PS5. PS5 dostaje swój debug, a potem łączenie, podpinanie i wczytywanie idą tą samą drogą.",
-                                                                     "ja":  "BO3 で再び PS4 と PS5 を選べます。PS5 は専用のデバッグを受け取り、その後の接続、アタッチ、読み込みは同じ道です。",
-                                                                     "zh":  "BO3 可以再次在 PS4 和 PS5 之间选择。PS5 会收到它的调试，之后的连接、绑定和加载走同一条路。",
-                                                                     "ko":  "BO3에서 다시 PS4와 PS5를 고를 수 있습니다. PS5는 자기 디버그를 받고, 그다음 연결, 붙이기, 불러오기는 같은 길을 씁니다.",
-                                                                     "nl":  "Bij BO3 kun je weer tussen PS4 en PS5 kiezen. De PS5 krijgt zijn debug, daarna lopen verbinden, koppelen en laden via dezelfde weg."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Bei unklaren Anmeldefehlern steht jetzt: ChatGPT fragen, den Schlüssel nicht eingeben. Wenn nichts funktioniert: Schlüssel aufschreiben, AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM und AppData\\Local\\MAGMAR-GameHub komplett löschen und das Programm neu von Discord holen.",
-                                                                     "en":  "Unclear sign-in errors now say: ask ChatGPT, and do not enter the key. If nothing works: write down the key, delete AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM and AppData\\Local\\MAGMAR-GameHub completely, and get the program again from Discord.",
-                                                                     "es":  "Los errores de inicio poco claros dicen ahora: pregunta a ChatGPT y no introduzcas la clave. Si nada funciona: anota la clave, borra por completo AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM y AppData\\Local\\MAGMAR-GameHub, y descarga el programa de nuevo desde Discord.",
-                                                                     "fr":  "Les erreurs de connexion peu claires disent maintenant : demander à ChatGPT, sans donner la clé. Si rien ne marche : noter la clé, supprimer complètement AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM et AppData\\Local\\MAGMAR-GameHub, puis reprendre le programme sur Discord.",
-                                                                     "pt":  "Erros de início pouco claros dizem agora: pergunte ao ChatGPT e não dê a chave. Se nada funcionar: anote a chave, apague por completo AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM e AppData\\Local\\MAGMAR-GameHub, e baixe o programa de novo no Discord.",
-                                                                     "it":  "Gli errori di accesso poco chiari dicono ora: chiedi a ChatGPT e non dare la chiave. Se non funziona nulla: segna la chiave, elimina del tutto AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM e AppData\\Local\\MAGMAR-GameHub, e scarica di nuovo il programma da Discord.",
-                                                                     "ru":  "Неясные ошибки входа теперь говорят: спросите ChatGPT и не давайте ключ. Если ничего не помогает: запишите ключ, полностью удалите AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM и AppData\\Local\\MAGMAR-GameHub и снова скачайте программу из Discord.",
-                                                                     "tr":  "Belirsiz oturum hataları artık şunu söyler: ChatGPT’ye sor, anahtarı verme. Hiçbir şey işe yaramazsa: anahtarı yaz, AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM ve AppData\\Local\\MAGMAR-GameHub klasörlerini tamamen sil ve programı Discord’dan yeniden al.",
-                                                                     "pl":  "Niejasne błędy logowania mówią teraz: zapytaj ChatGPT i nie podawaj klucza. Jeśli nic nie działa: zapisz klucz, usuń całkowicie AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM i AppData\\Local\\MAGMAR-GameHub, a program pobierz ponownie z Discorda.",
-                                                                     "ja":  "分かりにくいログインエラーには、ChatGPT に聞き、キーは渡さない、と出ます。何も効かない場合はキーを書き留め、AppData\\Roaming\\MAGMAR-RTM、AppData\\Local\\MAGMAR-RTM、AppData\\Local\\MAGMAR-GameHub を完全に削除し、Discord からプログラムを取り直してください。",
-                                                                     "zh":  "不清楚的登录错误现在会写：问 ChatGPT，不要把密钥给它。如果都不行：先抄下密钥，完整删除 AppData\\Roaming\\MAGMAR-RTM、AppData\\Local\\MAGMAR-RTM 和 AppData\\Local\\MAGMAR-GameHub，再从 Discord 重新获取程序。",
-                                                                     "ko":  "분명하지 않은 로그인 오류에는 ChatGPT에게 묻고 키는 주지 말라고 나옵니다. 아무것도 안 되면 키를 적어 두고 AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM, AppData\\Local\\MAGMAR-GameHub 를 완전히 지운 다음 Discord에서 프로그램을 다시 받으세요.",
-                                                                     "nl":  "Onduidelijke aanmeldfouten zeggen nu: vraag ChatGPT en geef de sleutel niet. Als niets werkt: schrijf de sleutel op, verwijder AppData\\Roaming\\MAGMAR-RTM, AppData\\Local\\MAGMAR-RTM en AppData\\Local\\MAGMAR-GameHub helemaal, en haal het programma opnieuw van Discord."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Die Zombie-Einstellungen liegen jetzt bei den übrigen Einstellungen in AppData\\Roaming\\MAGMAR-RTM. Der alte Extra-Ordner wird beim Start übernommen und danach gelöscht.",
-                                                                     "en":  "Zombies settings now sit with the other settings in AppData\\Roaming\\MAGMAR-RTM. The old extra folder is taken over at startup and then deleted.",
-                                                                     "es":  "Los ajustes de Zombies están ahora con el resto en AppData\\Roaming\\MAGMAR-RTM. La carpeta extra antigua se toma al iniciar y después se borra.",
-                                                                     "fr":  "Les réglages Zombies sont maintenant avec les autres dans AppData\\Roaming\\MAGMAR-RTM. L’ancien dossier en plus est repris au démarrage, puis supprimé.",
-                                                                     "pt":  "As definições de Zombies ficam agora com as outras em AppData\\Roaming\\MAGMAR-RTM. A pasta extra antiga é assumida ao iniciar e depois apagada.",
-                                                                     "it":  "Le impostazioni Zombie stanno ora con le altre in AppData\\Roaming\\MAGMAR-RTM. La vecchia cartella extra viene presa all’avvio e poi eliminata.",
-                                                                     "ru":  "Настройки зомби теперь лежат вместе с остальными в AppData\\Roaming\\MAGMAR-RTM. Старая лишняя папка переносится при запуске и затем удаляется.",
-                                                                     "tr":  "Zombie ayarları artık diğer ayarlarla birlikte AppData\\Roaming\\MAGMAR-RTM içinde. Eski ek klasör başlangıçta alınır ve sonra silinir.",
-                                                                     "pl":  "Ustawienia zombie są teraz razem z pozostałymi w AppData\\Roaming\\MAGMAR-RTM. Stary dodatkowy folder jest przejmowany przy starcie i potem usuwany.",
-                                                                     "ja":  "ゾンビの設定は、ほかの設定と同じ AppData\\Roaming\\MAGMAR-RTM に入ります。古い追加フォルダーは起動時に引き継がれ、その後削除されます。",
-                                                                     "zh":  "僵尸设置现在和其他设置一起放在 AppData\\Roaming\\MAGMAR-RTM。旧的额外文件夹会在启动时接手，然后删除。",
-                                                                     "ko":  "좀비 설정은 이제 다른 설정과 함께 AppData\\Roaming\\MAGMAR-RTM에 있습니다. 예전 추가 폴더는 시작할 때 가져온 뒤 삭제됩니다.",
-                                                                     "nl":  "De zombie-instellingen staan nu bij de andere instellingen in AppData\\Roaming\\MAGMAR-RTM. De oude extra map wordt bij het starten overgenomen en daarna verwijderd."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Das Anmeldefenster öffnet sich in der Mitte des Bildschirms. Die Fehlerliste ist ganz zu sehen und muss nicht mehr gescrollt werden.",
-                                                                     "en":  "The sign-in window opens in the middle of the screen. The error list is fully visible and no longer needs scrolling.",
-                                                                     "es":  "La ventana de inicio se abre en el centro de la pantalla. La lista de errores se ve entera y ya no hay que desplazarla.",
-                                                                     "fr":  "La fenêtre de connexion s’ouvre au milieu de l’écran. La liste d’erreurs est entièrement visible et n’a plus besoin d’être défilée.",
-                                                                     "pt":  "A janela de início abre no meio do ecrã. A lista de erros aparece inteira e já não precisa de ser deslocada.",
-                                                                     "it":  "La finestra di accesso si apre al centro dello schermo. L’elenco degli errori si vede tutto e non va più fatto scorrere.",
-                                                                     "ru":  "Окно входа открывается по центру экрана. Список ошибок виден целиком, прокручивать его больше не нужно.",
-                                                                     "tr":  "Oturum penceresi ekranın ortasında açılır. Hata listesi tamamen görünür ve artık kaydırılmaz.",
-                                                                     "pl":  "Okno logowania otwiera się na środku ekranu. Lista błędów jest widoczna w całości i nie trzeba jej już przewijać.",
-                                                                     "ja":  "ログイン画面は画面の中央に開きます。エラー一覧は全部見え、スクロールは不要です。",
-                                                                     "zh":  "登录窗口会在屏幕正中间打开。错误列表全部可见，不用再滚动。",
-                                                                     "ko":  "로그인 창이 화면 한가운데에 열립니다. 오류 목록이 전부 보이고 더 이상 스크롤하지 않아도 됩니다.",
-                                                                     "nl":  "Het aanmeldvenster opent in het midden van het scherm. De foutenlijst is helemaal te zien en hoeft niet meer te worden gescrold."
-                                                                 }
-                                                    }
-                                                ],
-                                      "added":  [
-
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  16873374
+    "size":  16874940
 }
