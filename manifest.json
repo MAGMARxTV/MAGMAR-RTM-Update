@@ -1,5 +1,5 @@
 {
-    "version":  "1.018",
+    "version":  "1.019",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,37 +10,181 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Devolution, LUNA und SubVersion schalten jetzt alle 98 Trophäen frei.",
-                                                 "en":  "Devolution, LUNA and SubVersion now unlock all 98 trophies.",
-                                                 "es":  "Devolution, LUNA y SubVersion ahora desbloquean los 98 trofeos.",
-                                                 "fr":  "Devolution, LUNA et SubVersion débloquent maintenant les 98 trophées.",
-                                                 "pt":  "Devolution, LUNA e SubVersion agora desbloqueiam os 98 troféus.",
-                                                 "it":  "Devolution, LUNA e SubVersion sbloccano ora tutti i 98 trofei.",
-                                                 "ru":  "Devolution, LUNA и SubVersion теперь открывают все 98 трофеев.",
-                                                 "tr":  "Devolution, LUNA ve SubVersion artık 98 kupanın tümünü açıyor.",
-                                                 "pl":  "Devolution, LUNA i SubVersion odblokowują teraz wszystkie 98 trofeów.",
-                                                 "ja":  "Devolution、LUNA、SubVersion は、98 個すべてのトロフィーを解除するようになりました。",
-                                                 "zh":  "Devolution、LUNA 和 SubVersion 现在会解锁全部 98 个奖杯。",
-                                                 "ko":  "Devolution, LUNA, SubVersion이 이제 트로피 98개를 모두 해제합니다.",
-                                                 "nl":  "Devolution, LUNA en SubVersion ontgrendelen nu alle 98 trofeeën."
+                                                 "de":  "MAGMAR MULTIPLAYER V1 und MAGMAR ZOMBIE V1 laden. Das Spiel schließt sich beim Laden nicht mehr.",
+                                                 "en":  "MAGMAR MULTIPLAYER V1 and MAGMAR ZOMBIE V1 load. The game no longer closes while loading.",
+                                                 "es":  "MAGMAR MULTIPLAYER V1 y MAGMAR ZOMBIE V1 cargan. El juego ya no se cierra al cargar.",
+                                                 "fr":  "MAGMAR MULTIPLAYER V1 et MAGMAR ZOMBIE V1 se chargent. Le jeu ne se ferme plus pendant le chargement.",
+                                                 "pt":  "MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1 carregam. O jogo já não fecha durante o carregamento.",
+                                                 "it":  "MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1 si caricano. Il gioco non si chiude più durante il caricamento.",
+                                                 "ru":  "MAGMAR MULTIPLAYER V1 и MAGMAR ZOMBIE V1 загружаются. Игра больше не закрывается во время загрузки.",
+                                                 "tr":  "MAGMAR MULTIPLAYER V1 ve MAGMAR ZOMBIE V1 yükleniyor. Oyun yükleme sırasında artık kapanmıyor.",
+                                                 "pl":  "MAGMAR MULTIPLAYER V1 i MAGMAR ZOMBIE V1 ładują się. Gra nie zamyka się już podczas ładowania.",
+                                                 "ja":  "MAGMAR MULTIPLAYER V1 と MAGMAR ZOMBIE V1 が読み込まれます。読み込み中にゲームが閉じることはなくなりました。",
+                                                 "zh":  "MAGMAR MULTIPLAYER V1 和 MAGMAR ZOMBIE V1 可以加载。游戏不会再在加载时关闭。",
+                                                 "ko":  "MAGMAR MULTIPLAYER V1과 MAGMAR ZOMBIE V1이 로드됩니다. 게임이 로딩 중에 더 이상 종료되지 않습니다.",
+                                                 "nl":  "MAGMAR MULTIPLAYER V1 en MAGMAR ZOMBIE V1 laden. Het spel sluit niet meer tijdens het laden."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Die PS4- und PS5-Verbindung von BO3 bleibt bestehen, wenn du kurz zu BO2 wechselst. Sie endet erst mit Trennen oder wenn das Tool geschlossen wird.",
-                                                 "en":  "The BO3 PS4 and PS5 connection stays open if you briefly switch to BO2. It ends only with Disconnect or when the tool is closed.",
-                                                 "es":  "La conexión PS4 y PS5 de BO3 se mantiene si cambias un momento a BO2. Termina solo con Desconectar o al cerrar la herramienta.",
-                                                 "fr":  "La connexion PS4 et PS5 de BO3 reste ouverte si tu passes un moment sur BO2. Elle se termine seulement avec Déconnecter ou à la fermeture de l’outil.",
-                                                 "pt":  "A ligação PS4 e PS5 do BO3 mantém-se se mudares um momento para o BO2. Termina só com Desligar ou ao fechar a ferramenta.",
-                                                 "it":  "La connessione PS4 e PS5 di BO3 resta attiva se passi per un momento a BO2. Termina solo con Disconnetti o quando chiudi lo strumento.",
-                                                 "ru":  "Подключение PS4 и PS5 в BO3 сохраняется, если ненадолго переключиться на BO2. Оно заканчивается только кнопкой «Отключить» или при закрытии инструмента.",
-                                                 "tr":  "BO3 PS4 ve PS5 bağlantısı, kısa süre BO2’ye geçince açık kalır. Yalnızca Bağlantıyı kes ile veya araç kapanınca biter.",
-                                                 "pl":  "Połączenie PS4 i PS5 w BO3 zostaje, gdy na chwilę przełączysz na BO2. Kończy się dopiero po Rozłącz albo po zamknięciu narzędzia.",
-                                                 "ja":  "BO3 の PS4 と PS5 の接続は、少し BO2 に切り替えても維持されます。切断するか、ツールを閉じたときだけ終了します。",
-                                                 "zh":  "BO3 的 PS4 和 PS5 连接在短暂切换到 BO2 时会保持。只有点击断开或关闭工具时才会结束。",
-                                                 "ko":  "BO3의 PS4 및 PS5 연결은 BO2로 잠시 바꿔도 유지됩니다. 연결 해제를 누르거나 도구를 닫을 때만 끝납니다.",
-                                                 "nl":  "De PS4- en PS5-verbinding van BO3 blijft open als je even naar BO2 wisselt. Die stopt pas met Verbreken of als je het tool sluit."
+                                                 "de":  "MAGMAR MULTIPLAYER V1 zeigt die Menüpunkte wieder vollständig. Führung, Stil und Anzeige sind korrigiert. Give Crypto Keys ist wieder da. Freischaltungen zeigen Prozent. Platinum und Achievements dauern etwa 60 Sekunden.",
+                                                 "en":  "MAGMAR MULTIPLAYER V1 shows every menu item again. Navigation, style and display are corrected. Give Crypto Keys is back. Unlocks show a percent. Platinum and achievements take about 60 seconds.",
+                                                 "es":  "MAGMAR MULTIPLAYER V1 vuelve a mostrar todas las opciones. La navegación, el estilo y la vista están corregidos. Give Crypto Keys está de nuevo. Los desbloqueos muestran el porcentaje. Platinum y los logros tardan unos 60 segundos.",
+                                                 "fr":  "MAGMAR MULTIPLAYER V1 affiche de nouveau toutes les options. La navigation, le style et l’affichage sont corrigés. Give Crypto Keys est de retour. Les déblocages montrent le pourcentage. Platinum et les succès prennent environ 60 secondes.",
+                                                 "pt":  "MAGMAR MULTIPLAYER V1 mostra de novo todas as opções. A navegação, o estilo e a vista estão corrigidos. Give Crypto Keys voltou. Os desbloqueios mostram a percentagem. Platinum e as conquistas demoram cerca de 60 segundos.",
+                                                 "it":  "MAGMAR MULTIPLAYER V1 mostra di nuovo tutte le voci. Navigazione, stile e visualizzazione sono corretti. Give Crypto Keys è di nuovo presente. Gli sblocchi mostrano la percentuale. Platinum e achievement richiedono circa 60 secondi.",
+                                                 "ru":  "MAGMAR MULTIPLAYER V1 снова показывает все пункты меню. Навигация, стиль и отображение исправлены. Give Crypto Keys снова на месте. Разблокировки показывают процент. Platinum и достижения занимают около 60 секунд.",
+                                                 "tr":  "MAGMAR MULTIPLAYER V1 menü öğelerini yeniden eksiksiz gösteriyor. Gezinme, stil ve görünüm düzeltildi. Give Crypto Keys geri geldi. Açmalar yüzde gösterir. Platinum ve başarımlar yaklaşık 60 saniye sürer.",
+                                                 "pl":  "MAGMAR MULTIPLAYER V1 znów pokazuje wszystkie pozycje menu. Nawigacja, styl i wygląd są poprawione. Give Crypto Keys jest z powrotem. Odblokowania pokazują procent. Platinum i osiągnięcia trwają około 60 sekund.",
+                                                 "ja":  "MAGMAR MULTIPLAYER V1 はメニュー項目を再びすべて表示します。操作、スタイル、表示を直しました。Give Crypto Keys が戻っています。解除はパーセントを表示します。Platinum と実績は約 60 秒です。",
+                                                 "zh":  "MAGMAR MULTIPLAYER V1 会再次显示全部菜单项。导航、样式和显示已修正。Give Crypto Keys 已恢复。解锁会显示百分比。Platinum 和成就大约需要 60 秒。",
+                                                 "ko":  "MAGMAR MULTIPLAYER V1이 메뉴 항목을 다시 모두 보여 줍니다. 이동, 스타일, 표시를 고쳤습니다. Give Crypto Keys가 다시 있습니다. 해제는 퍼센트를 보여 줍니다. Platinum과 업적은 약 60초가 걸립니다.",
+                                                 "nl":  "MAGMAR MULTIPLAYER V1 toont weer alle menu-items. Navigatie, stijl en weergave zijn gecorrigeerd. Give Crypto Keys is terug. Ontgrendelingen tonen een percentage. Platinum en achievements duren ongeveer 60 seconden."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "MAGMAR ZOMBIE V1 nimmt bei Liquid Input nur Zahlen. Es gehen höchstens 10 Ziffern und nicht mehr als 2147483647. Die Seite bleibt bedienbar. Die 98 Trophäen dauern etwa 60 Sekunden.",
+                                                 "en":  "MAGMAR ZOMBIE V1 accepts only numbers in Liquid Input. At most 10 digits are allowed, and not more than 2147483647. The page stays usable. All 98 trophies take about 60 seconds.",
+                                                 "es":  "MAGMAR ZOMBIE V1 acepta solo números en Liquid Input. Como máximo 10 cifras, y no más de 2147483647. La página sigue usable. Los 98 trofeos tardan unos 60 segundos.",
+                                                 "fr":  "MAGMAR ZOMBIE V1 accepte seulement des chiffres dans Liquid Input. Au plus 10 chiffres, et pas plus de 2147483647. La page reste utilisable. Les 98 trophées prennent environ 60 secondes.",
+                                                 "pt":  "MAGMAR ZOMBIE V1 aceita só números em Liquid Input. No máximo 10 dígitos, e não mais de 2147483647. A página continua utilizável. Os 98 troféus demoram cerca de 60 segundos.",
+                                                 "it":  "MAGMAR ZOMBIE V1 accetta solo numeri in Liquid Input. Al massimo 10 cifre, e non più di 2147483647. La pagina resta utilizzabile. Tutti i 98 trofei richiedono circa 60 secondi.",
+                                                 "ru":  "MAGMAR ZOMBIE V1 принимает в Liquid Input только цифры. Не больше 10 цифр и не больше 2147483647. Страница остаётся доступной. Все 98 трофеев занимают около 60 секунд.",
+                                                 "tr":  "MAGMAR ZOMBIE V1 Liquid Input içinde yalnızca sayı alır. En fazla 10 hane ve 2147483647’den fazla değil. Sayfa kullanılabilir kalır. 98 kupanın tümü yaklaşık 60 saniye sürer.",
+                                                 "pl":  "MAGMAR ZOMBIE V1 przyjmuje w Liquid Input tylko cyfry. Najwyżej 10 cyfr i nie więcej niż 2147483647. Strona zostaje używalna. Wszystkie 98 trofeów trwa około 60 sekund.",
+                                                 "ja":  "MAGMAR ZOMBIE V1 の Liquid Input は数字だけを受け付けます。最大 10 桁で、2147483647 を超えません。ページはそのまま操作できます。98 個すべてのトロフィーは約 60 秒です。",
+                                                 "zh":  "MAGMAR ZOMBIE V1 的 Liquid Input 只接受数字。最多 10 位，并且不能超过 2147483647。页面仍可操作。全部 98 个奖杯大约需要 60 秒。",
+                                                 "ko":  "MAGMAR ZOMBIE V1의 Liquid Input은 숫자만 받습니다. 최대 10자리이며 2147483647을 넘지 않습니다. 페이지는 계속 사용할 수 있습니다. 트로피 98개는 약 60초가 걸립니다.",
+                                                 "nl":  "MAGMAR ZOMBIE V1 neemt bij Liquid Input alleen cijfers. Hoogstens 10 cijfers, en niet meer dan 2147483647. De pagina blijft bruikbaar. Alle 98 trofeeën duren ongeveer 60 seconden."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "MAGMAR ZOMBIE V1 öffnet Account Service, Others und Player Options. Der Stil zeigt 1/3, 2/3 und 3/3. Neu sind Unlimited Sprint, Rapid Fire, One Shot Kill und Max Rank \u0026 Prestige.",
+                                                 "en":  "MAGMAR ZOMBIE V1 opens Account Service, Others and Player Options. Style shows 1/3, 2/3 and 3/3. New options are Unlimited Sprint, Rapid Fire, One Shot Kill and Max Rank \u0026 Prestige.",
+                                                 "es":  "MAGMAR ZOMBIE V1 abre Account Service, Others y Player Options. El estilo muestra 1/3, 2/3 y 3/3. Nuevas opciones: Unlimited Sprint, Rapid Fire, One Shot Kill y Max Rank \u0026 Prestige.",
+                                                 "fr":  "MAGMAR ZOMBIE V1 ouvre Account Service, Others et Player Options. Le style affiche 1/3, 2/3 et 3/3. Nouvelles options : Unlimited Sprint, Rapid Fire, One Shot Kill et Max Rank \u0026 Prestige.",
+                                                 "pt":  "MAGMAR ZOMBIE V1 abre Account Service, Others e Player Options. O estilo mostra 1/3, 2/3 e 3/3. Novas opções: Unlimited Sprint, Rapid Fire, One Shot Kill e Max Rank \u0026 Prestige.",
+                                                 "it":  "MAGMAR ZOMBIE V1 apre Account Service, Others e Player Options. Lo stile mostra 1/3, 2/3 e 3/3. Nuove opzioni: Unlimited Sprint, Rapid Fire, One Shot Kill e Max Rank \u0026 Prestige.",
+                                                 "ru":  "MAGMAR ZOMBIE V1 открывает Account Service, Others и Player Options. Стиль показывает 1/3, 2/3 и 3/3. Новые пункты: Unlimited Sprint, Rapid Fire, One Shot Kill и Max Rank \u0026 Prestige.",
+                                                 "tr":  "MAGMAR ZOMBIE V1, Account Service, Others ve Player Options sayfalarını açar. Stil 1/3, 2/3 ve 3/3 gösterir. Yeni seçenekler: Unlimited Sprint, Rapid Fire, One Shot Kill ve Max Rank \u0026 Prestige.",
+                                                 "pl":  "MAGMAR ZOMBIE V1 otwiera Account Service, Others i Player Options. Styl pokazuje 1/3, 2/3 i 3/3. Nowe opcje: Unlimited Sprint, Rapid Fire, One Shot Kill i Max Rank \u0026 Prestige.",
+                                                 "ja":  "MAGMAR ZOMBIE V1 は Account Service、Others、Player Options を開きます。スタイルは 1/3、2/3、3/3 と表示します。追加は Unlimited Sprint、Rapid Fire、One Shot Kill、Max Rank \u0026 Prestige です。",
+                                                 "zh":  "MAGMAR ZOMBIE V1 可以打开 Account Service、Others 和 Player Options。样式显示 1/3、2/3 和 3/3。新增 Unlimited Sprint、Rapid Fire、One Shot Kill 和 Max Rank \u0026 Prestige。",
+                                                 "ko":  "MAGMAR ZOMBIE V1이 Account Service, Others, Player Options를 엽니다. 스타일은 1/3, 2/3, 3/3으로 표시됩니다. 새 항목은 Unlimited Sprint, Rapid Fire, One Shot Kill, Max Rank \u0026 Prestige입니다.",
+                                                 "nl":  "MAGMAR ZOMBIE V1 opent Account Service, Others en Player Options. De stijl toont 1/3, 2/3 en 3/3. Nieuw zijn Unlimited Sprint, Rapid Fire, One Shot Kill en Max Rank \u0026 Prestige."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "MAGMAR ZOMBIE V1 zeigt bei Liquid Input normale Tasten und normale Schrift.",
+                                                 "en":  "MAGMAR ZOMBIE V1 shows normal buttons and normal text in Liquid Input.",
+                                                 "es":  "MAGMAR ZOMBIE V1 muestra botones normales y texto normal en Liquid Input.",
+                                                 "fr":  "MAGMAR ZOMBIE V1 affiche des boutons normaux et un texte normal dans Liquid Input.",
+                                                 "pt":  "MAGMAR ZOMBIE V1 mostra botões normais e texto normal em Liquid Input.",
+                                                 "it":  "MAGMAR ZOMBIE V1 mostra pulsanti normali e testo normale in Liquid Input.",
+                                                 "ru":  "MAGMAR ZOMBIE V1 показывает в Liquid Input обычные кнопки и обычный текст.",
+                                                 "tr":  "MAGMAR ZOMBIE V1, Liquid Input içinde normal tuşlar ve normal yazı gösterir.",
+                                                 "pl":  "MAGMAR ZOMBIE V1 pokazuje w Liquid Input zwykłe przyciski i zwykły tekst.",
+                                                 "ja":  "MAGMAR ZOMBIE V1 の Liquid Input は通常のボタンと通常の文字を表示します。",
+                                                 "zh":  "MAGMAR ZOMBIE V1 的 Liquid Input 显示正常按键和正常文字。",
+                                                 "ko":  "MAGMAR ZOMBIE V1의 Liquid Input은 일반 버튼과 일반 글자를 보여 줍니다.",
+                                                 "nl":  "MAGMAR ZOMBIE V1 toont normale knoppen en normale tekst in Liquid Input."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "MAGMAR ZOMBIE V1 zeigt bei den Freischaltungen den Prozentfortschritt. Max Rank, Waffenlevel, Easter Eggs und Gobble Gums werden gespeichert. Die Fertig-Meldung nennt den richtigen Wert.",
+                                                 "en":  "MAGMAR ZOMBIE V1 shows the percent progress on unlocks. Max Rank, weapon level, Easter Eggs and Gobble Gums are saved. The done message names the correct value.",
+                                                 "es":  "MAGMAR ZOMBIE V1 muestra el porcentaje en los desbloqueos. Max Rank, el nivel de armas, los Easter Eggs y los Gobble Gums se guardan. El mensaje final nombra el valor correcto.",
+                                                 "fr":  "MAGMAR ZOMBIE V1 affiche le pourcentage des déblocages. Max Rank, le niveau des armes, les Easter Eggs et les Gobble Gums sont enregistrés. Le message de fin nomme la bonne valeur.",
+                                                 "pt":  "MAGMAR ZOMBIE V1 mostra a percentagem nos desbloqueios. Max Rank, o nível das armas, os Easter Eggs e os Gobble Gums são guardados. A mensagem final indica o valor certo.",
+                                                 "it":  "MAGMAR ZOMBIE V1 mostra la percentuale degli sblocchi. Max Rank, il livello armi, gli Easter Eggs e i Gobble Gums vengono salvati. Il messaggio finale indica il valore corretto.",
+                                                 "ru":  "MAGMAR ZOMBIE V1 показывает процент разблокировок. Max Rank, уровень оружия, Easter Eggs и Gobble Gums сохраняются. Сообщение о завершении называет правильное значение.",
+                                                 "tr":  "MAGMAR ZOMBIE V1 açmalarda yüzde ilerlemesini gösterir. Max Rank, silah seviyesi, Easter Eggs ve Gobble Gums kaydedilir. Bitiş mesajı doğru değeri yazar.",
+                                                 "pl":  "MAGMAR ZOMBIE V1 pokazuje procent odblokowań. Max Rank, poziom broni, Easter Eggs i Gobble Gums są zapisywane. Komunikat końcowy podaje właściwą wartość.",
+                                                 "ja":  "MAGMAR ZOMBIE V1 は解除の進行をパーセントで表示します。Max Rank、武器レベル、Easter Eggs、Gobble Gums を保存します。完了表示は正しい項目名です。",
+                                                 "zh":  "MAGMAR ZOMBIE V1 会显示解锁进度百分比。Max Rank、武器等级、Easter Eggs 和 Gobble Gums 会被保存。完成提示会显示正确的项目。",
+                                                 "ko":  "MAGMAR ZOMBIE V1이 해제 진행을 퍼센트로 보여 줍니다. Max Rank, 무기 레벨, Easter Eggs, Gobble Gums가 저장됩니다. 완료 문구는 올바른 항목을 표시합니다.",
+                                                 "nl":  "MAGMAR ZOMBIE V1 toont het percentage bij ontgrendelingen. Max Rank, wapenniveau, Easter Eggs en Gobble Gums worden opgeslagen. De klaar-melding noemt de juiste waarde."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "MAGMAR ZOMBIE V1 zeigt bei Liquid Input normale Schrift. Set Round setzt die gewählte Runde. Rechts zählt hoch, links zählt runter. Die Fertig-Anzeige verschwindet nach 4 Sekunden.",
+                                                 "en":  "MAGMAR ZOMBIE V1 shows normal text in Liquid Input. Set Round sets the chosen round. Right counts up, left counts down. The done message disappears after 4 seconds.",
+                                                 "es":  "MAGMAR ZOMBIE V1 muestra texto normal en Liquid Input. Set Round pone la ronda elegida. Derecha sube, izquierda baja. El mensaje de fin desaparece a los 4 segundos.",
+                                                 "fr":  "MAGMAR ZOMBIE V1 affiche un texte normal dans Liquid Input. Set Round règle la manche choisie. Droite augmente, gauche diminue. Le message de fin disparaît après 4 secondes.",
+                                                 "pt":  "MAGMAR ZOMBIE V1 mostra texto normal em Liquid Input. Set Round define a ronda escolhida. Direita sobe, esquerda desce. A mensagem final desaparece após 4 segundos.",
+                                                 "it":  "MAGMAR ZOMBIE V1 mostra testo normale in Liquid Input. Set Round imposta il round scelto. Destra aumenta, sinistra diminuisce. Il messaggio finale sparisce dopo 4 secondi.",
+                                                 "ru":  "MAGMAR ZOMBIE V1 показывает в Liquid Input обычный текст. Set Round ставит выбранный раунд. Вправо увеличивает, влево уменьшает. Сообщение о завершении исчезает через 4 секунды.",
+                                                 "tr":  "MAGMAR ZOMBIE V1, Liquid Input içinde normal yazı gösterir. Set Round seçilen turu ayarlar. Sağ artırır, sol azaltır. Bitiş yazısı 4 saniye sonra kaybolur.",
+                                                 "pl":  "MAGMAR ZOMBIE V1 pokazuje w Liquid Input zwykły tekst. Set Round ustawia wybraną rundę. Prawo zwiększa, lewo zmniejsza. Komunikat końcowy znika po 4 sekundach.",
+                                                 "ja":  "MAGMAR ZOMBIE V1 の Liquid Input は通常の文字です。Set Round は選んだラウンドにします。右で増え、左で減ります。完了表示は 4 秒後に消えます。",
+                                                 "zh":  "MAGMAR ZOMBIE V1 的 Liquid Input 显示正常文字。Set Round 会设为所选回合。向右增加，向左减少。完成提示会在 4 秒后消失。",
+                                                 "ko":  "MAGMAR ZOMBIE V1의 Liquid Input은 일반 글자를 보여 줍니다. Set Round는 고른 라운드로 바꿉니다. 오른쪽은 올라가고 왼쪽은 내려갑니다. 완료 문구는 4초 뒤 사라집니다.",
+                                                 "nl":  "MAGMAR ZOMBIE V1 toont normale tekst in Liquid Input. Set Round zet de gekozen ronde. Rechts telt omhoog, links telt omlaag. De klaar-melding verdwijnt na 4 seconden."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "MAGMAR ZOMBIE V1 meldet Schalter und Regler. Unlock All bleibt nicht mehr hängen. Give Liquids, Easter Eggs und Max Weapon Level starten direkt. Clan Tag wird gespeichert.",
+                                                 "en":  "MAGMAR ZOMBIE V1 reports switches and sliders. Unlock All no longer hangs. Give Liquids, Easter Eggs and Max Weapon Level start at once. Clan Tag is saved.",
+                                                 "es":  "MAGMAR ZOMBIE V1 avisa de interruptores y reguladores. Unlock All ya no se queda colgado. Give Liquids, Easter Eggs y Max Weapon Level empiezan al momento. El Clan Tag se guarda.",
+                                                 "fr":  "MAGMAR ZOMBIE V1 signale les interrupteurs et les curseurs. Unlock All ne reste plus bloqué. Give Liquids, Easter Eggs et Max Weapon Level démarrent tout de suite. Le Clan Tag est enregistré.",
+                                                 "pt":  "MAGMAR ZOMBIE V1 avisa interruptores e controlos. Unlock All já não fica preso. Give Liquids, Easter Eggs e Max Weapon Level começam logo. O Clan Tag é guardado.",
+                                                 "it":  "MAGMAR ZOMBIE V1 segnala interruttori e cursori. Unlock All non resta più bloccato. Give Liquids, Easter Eggs e Max Weapon Level partono subito. Il Clan Tag viene salvato.",
+                                                 "ru":  "MAGMAR ZOMBIE V1 сообщает о переключателях и ползунках. Unlock All больше не зависает. Give Liquids, Easter Eggs и Max Weapon Level запускаются сразу. Clan Tag сохраняется.",
+                                                 "tr":  "MAGMAR ZOMBIE V1 anahtarları ve kaydırıcıları bildirir. Unlock All artık takılı kalmaz. Give Liquids, Easter Eggs ve Max Weapon Level hemen başlar. Clan Tag kaydedilir.",
+                                                 "pl":  "MAGMAR ZOMBIE V1 zgłasza przełączniki i suwaki. Unlock All już się nie zawiesza. Give Liquids, Easter Eggs i Max Weapon Level startują od razu. Clan Tag jest zapisywany.",
+                                                 "ja":  "MAGMAR ZOMBIE V1 はスイッチとスライダーを表示します。Unlock All は止まりません。Give Liquids、Easter Eggs、Max Weapon Level はすぐ始まります。Clan Tag は保存されます。",
+                                                 "zh":  "MAGMAR ZOMBIE V1 会提示开关和滑条。Unlock All 不会再卡住。Give Liquids、Easter Eggs 和 Max Weapon Level 会马上开始。Clan Tag 会被保存。",
+                                                 "ko":  "MAGMAR ZOMBIE V1이 스위치와 슬라이더를 알려 줍니다. Unlock All이 더 이상 멈추지 않습니다. Give Liquids, Easter Eggs, Max Weapon Level이 바로 시작됩니다. Clan Tag가 저장됩니다.",
+                                                 "nl":  "MAGMAR ZOMBIE V1 meldt schakelaars en schuiven. Unlock All blijft niet meer hangen. Give Liquids, Easter Eggs en Max Weapon Level starten meteen. Clan Tag wordt opgeslagen."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "MAGMAR MULTIPLAYER V1 zählt rechts hoch und links runter. +50,000 gibt 50000. Upload Stats speichert. Reset Stats setzt zurück. Set Rank nimmt die gewählte Stufe. Freischaltungen speichern. Die Fertig-Anzeige verschwindet nach 4 Sekunden.",
+                                                 "en":  "MAGMAR MULTIPLAYER V1 counts up on the right and down on the left. +50,000 gives 50000. Upload Stats saves. Reset Stats resets. Set Rank uses the chosen rank. Unlocks save. The done message disappears after 4 seconds.",
+                                                 "es":  "MAGMAR MULTIPLAYER V1 sube a la derecha y baja a la izquierda. +50,000 da 50000. Upload Stats guarda. Reset Stats reinicia. Set Rank usa el rango elegido. Los desbloqueos se guardan. El mensaje final desaparece a los 4 segundos.",
+                                                 "fr":  "MAGMAR MULTIPLAYER V1 augmente à droite et diminue à gauche. +50,000 donne 50000. Upload Stats enregistre. Reset Stats remet à zéro. Set Rank prend le rang choisi. Les déblocages sont enregistrés. Le message de fin disparaît après 4 secondes.",
+                                                 "pt":  "MAGMAR MULTIPLAYER V1 sobe à direita e desce à esquerda. +50,000 dá 50000. Upload Stats guarda. Reset Stats repõe. Set Rank usa o nível escolhido. Os desbloqueios são guardados. A mensagem final desaparece após 4 segundos.",
+                                                 "it":  "MAGMAR MULTIPLAYER V1 aumenta a destra e diminuisce a sinistra. +50,000 dà 50000. Upload Stats salva. Reset Stats azzera. Set Rank usa il grado scelto. Gli sblocchi vengono salvati. Il messaggio finale sparisce dopo 4 secondi.",
+                                                 "ru":  "MAGMAR MULTIPLAYER V1 увеличивает вправо и уменьшает влево. +50,000 даёт 50000. Upload Stats сохраняет. Reset Stats сбрасывает. Set Rank берёт выбранный ранг. Разблокировки сохраняются. Сообщение о завершении исчезает через 4 секунды.",
+                                                 "tr":  "MAGMAR MULTIPLAYER V1 sağda artırır, solda azaltır. +50,000 değeri 50000 verir. Upload Stats kaydeder. Reset Stats sıfırlar. Set Rank seçilen rütbeyi kullanır. Açmalar kaydedilir. Bitiş yazısı 4 saniye sonra kaybolur.",
+                                                 "pl":  "MAGMAR MULTIPLAYER V1 zwiększa w prawo i zmniejsza w lewo. +50,000 daje 50000. Upload Stats zapisuje. Reset Stats zeruje. Set Rank bierze wybraną rangę. Odblokowania są zapisywane. Komunikat końcowy znika po 4 sekundach.",
+                                                 "ja":  "MAGMAR MULTIPLAYER V1 は右で増え、左で減ります。+50,000 は 50000 を加えます。Upload Stats は保存します。Reset Stats は戻します。Set Rank は選んだランクです。解除は保存されます。完了表示は 4 秒後に消えます。",
+                                                 "zh":  "MAGMAR MULTIPLAYER V1 向右增加，向左减少。+50,000 会加上 50000。Upload Stats 会保存。Reset Stats 会重置。Set Rank 使用所选等级。解锁会被保存。完成提示会在 4 秒后消失。",
+                                                 "ko":  "MAGMAR MULTIPLAYER V1은 오른쪽에서 올라가고 왼쪽에서 내려갑니다. +50,000은 50000을 더합니다. Upload Stats는 저장합니다. Reset Stats는 되돌립니다. Set Rank는 고른 계급을 씁니다. 해제는 저장됩니다. 완료 문구는 4초 뒤 사라집니다.",
+                                                 "nl":  "MAGMAR MULTIPLAYER V1 telt rechts omhoog en links omlaag. +50,000 geeft 50000. Upload Stats slaat op. Reset Stats zet terug. Set Rank neemt de gekozen rang. Ontgrendelingen worden opgeslagen. De klaar-melding verdwijnt na 4 seconden."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "MAGMAR ZOMBIE V1 meldet Liquid mit 250 alle 0,5 Sekunden. Das gilt für Loop Liquid, Liquid Input, die feste Menge und Give Liquids. Set Round setzt die gewählte Runde wie im Original.",
+                                                 "en":  "MAGMAR ZOMBIE V1 reports Liquid as 250 every 0.5 seconds. This applies to Loop Liquid, Liquid Input, the fixed amount and Give Liquids. Set Round sets the chosen round like the original.",
+                                                 "es":  "MAGMAR ZOMBIE V1 informa Liquid de 250 cada 0,5 segundos. Vale para Loop Liquid, Liquid Input, la cantidad fija y Give Liquids. Set Round pone la ronda elegida como el original.",
+                                                 "fr":  "MAGMAR ZOMBIE V1 annonce Liquid par 250 toutes les 0,5 secondes. Cela vaut pour Loop Liquid, Liquid Input, la quantité fixe et Give Liquids. Set Round place la manche choisie comme l’original.",
+                                                 "pt":  "MAGMAR ZOMBIE V1 informa Liquid de 250 a cada 0,5 segundos. Vale para Loop Liquid, Liquid Input, a quantidade fixa e Give Liquids. Set Round define a ronda escolhida como o original.",
+                                                 "it":  "MAGMAR ZOMBIE V1 segnala Liquid a 250 ogni 0,5 secondi. Vale per Loop Liquid, Liquid Input, la quantità fissa e Give Liquids. Set Round imposta il round scelto come l’originale.",
+                                                 "ru":  "MAGMAR ZOMBIE V1 сообщает Liquid по 250 каждые 0,5 секунды. Это касается Loop Liquid, Liquid Input, фиксированного количества и Give Liquids. Set Round ставит выбранный раунд как в оригинале.",
+                                                 "tr":  "MAGMAR ZOMBIE V1, Liquid değerini her 0,5 saniyede 250 olarak bildirir. Bu Loop Liquid, Liquid Input, sabit miktar ve Give Liquids için geçerlidir. Set Round seçilen turu orijinal gibi ayarlar.",
+                                                 "pl":  "MAGMAR ZOMBIE V1 zgłasza Liquid po 250 co 0,5 sekundy. Dotyczy to Loop Liquid, Liquid Input, stałej ilości i Give Liquids. Set Round ustawia wybraną rundę jak oryginał.",
+                                                 "ja":  "MAGMAR ZOMBIE V1 は Liquid を 0.5 秒ごとに 250 で報告します。Loop Liquid、Liquid Input、固定量、Give Liquids が対象です。Set Round は元と同じく選んだラウンドにします。",
+                                                 "zh":  "MAGMAR ZOMBIE V1 每 0.5 秒报告 250 点 Liquid。Loop Liquid、Liquid Input、固定数量和 Give Liquids 都是这样。Set Round 会像原来一样设置所选回合。",
+                                                 "ko":  "MAGMAR ZOMBIE V1이 0.5초마다 Liquid 250을 알립니다. Loop Liquid, Liquid Input, 고정 수량, Give Liquids에 해당합니다. Set Round는 원래처럼 고른 라운드를 설정합니다.",
+                                                 "nl":  "MAGMAR ZOMBIE V1 meldt Liquid als 250 elke 0,5 seconden. Dat geldt voor Loop Liquid, Liquid Input, de vaste hoeveelheid en Give Liquids. Set Round zet de gekozen ronde zoals het origineel."
                                              }
                                 }
                             ],
@@ -48,60 +192,231 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "In der BO3-Bibliothek sind MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 und MAGMAR ZOMBIE V1.",
-                                                 "en":  "The BO3 library now includes MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 and MAGMAR ZOMBIE V1.",
-                                                 "es":  "La biblioteca de BO3 incluye ahora MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 y MAGMAR ZOMBIE V1.",
-                                                 "fr":  "La bibliothèque BO3 contient maintenant MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 et MAGMAR ZOMBIE V1.",
-                                                 "pt":  "A biblioteca do BO3 inclui agora MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1.",
-                                                 "it":  "La libreria BO3 include ora MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1.",
-                                                 "ru":  "В библиотеке BO3 теперь есть MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 и MAGMAR ZOMBIE V1.",
-                                                 "tr":  "BO3 kitaplığında artık MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 ve MAGMAR ZOMBIE V1 var.",
-                                                 "pl":  "W bibliotece BO3 są teraz MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 i MAGMAR ZOMBIE V1.",
-                                                 "ja":  "BO3 ライブラリに MAGMAR CAMPAIGN V1、MAGMAR MULTIPLAYER V1、MAGMAR ZOMBIE V1 が入りました。",
-                                                 "zh":  "BO3 资料库现在包含 MAGMAR CAMPAIGN V1、MAGMAR MULTIPLAYER V1 和 MAGMAR ZOMBIE V1。",
-                                                 "ko":  "BO3 라이브러리에 MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1, MAGMAR ZOMBIE V1이 추가되었습니다.",
-                                                 "nl":  "De BO3-bibliotheek bevat nu MAGMAR CAMPAIGN V1, MAGMAR MULTIPLAYER V1 en MAGMAR ZOMBIE V1."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Bei MAGMAR MULTIPLAYER V1 und MAGMAR ZOMBIE V1 bekommen neue Spieler das Menü nicht automatisch. Der Host vergibt es einzeln oder für alle.",
-                                                 "en":  "In MAGMAR MULTIPLAYER V1 and MAGMAR ZOMBIE V1, new players do not get the menu automatically. The host gives it to one player or to everyone.",
-                                                 "es":  "En MAGMAR MULTIPLAYER V1 y MAGMAR ZOMBIE V1, los jugadores nuevos no reciben el menú automáticamente. El anfitrión lo da a un jugador o a todos.",
-                                                 "fr":  "Dans MAGMAR MULTIPLAYER V1 et MAGMAR ZOMBIE V1, les nouveaux joueurs ne reçoivent pas le menu automatiquement. L’hôte le donne à un joueur ou à tous.",
-                                                 "pt":  "No MAGMAR MULTIPLAYER V1 e no MAGMAR ZOMBIE V1, os jogadores novos não recebem o menu automaticamente. O anfitrião dá-o a um jogador ou a todos.",
-                                                 "it":  "In MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1 i nuovi giocatori non ricevono il menu automaticamente. L’host lo assegna a un giocatore o a tutti.",
-                                                 "ru":  "В MAGMAR MULTIPLAYER V1 и MAGMAR ZOMBIE V1 новые игроки не получают меню автоматически. Хост выдаёт его одному игроку или всем.",
-                                                 "tr":  "MAGMAR MULTIPLAYER V1 ve MAGMAR ZOMBIE V1 içinde yeni oyuncular menüyü otomatik almaz. Sunucu menüyü bir oyuncuya veya herkese verir.",
-                                                 "pl":  "W MAGMAR MULTIPLAYER V1 i MAGMAR ZOMBIE V1 nowi gracze nie dostają menu automatycznie. Host daje je jednemu graczowi albo wszystkim.",
-                                                 "ja":  "MAGMAR MULTIPLAYER V1 と MAGMAR ZOMBIE V1 では、新しいプレイヤーにメニューは自動では渡りません。ホストが 1 人または全員に渡します。",
-                                                 "zh":  "在 MAGMAR MULTIPLAYER V1 和 MAGMAR ZOMBIE V1 中，新玩家不会自动获得菜单。房主可以发给一名玩家或所有人。",
-                                                 "ko":  "MAGMAR MULTIPLAYER V1과 MAGMAR ZOMBIE V1에서는 새 플레이어가 메뉴를 자동으로 받지 않습니다. 호스트가 한 명 또는 모두에게 줍니다.",
-                                                 "nl":  "In MAGMAR MULTIPLAYER V1 en MAGMAR ZOMBIE V1 krijgen nieuwe spelers het menu niet automatisch. De host geeft het aan één speler of aan iedereen."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "MAGMAR ZOMBIE V1 nimmt eine Liquid-Zahl bis 9 Stellen. Liquid kommt in Schritten von 1000. Alle 98 Trophäen dauern etwa 30 Sekunden.",
-                                                 "en":  "MAGMAR ZOMBIE V1 accepts a liquid number up to 9 digits. Liquid is sent in steps of 1000. All 98 trophies take about 30 seconds.",
-                                                 "es":  "MAGMAR ZOMBIE V1 acepta un número de liquid de hasta 9 cifras. El liquid se envía en pasos de 1000. Los 98 trofeos tardan unos 30 segundos.",
-                                                 "fr":  "MAGMAR ZOMBIE V1 accepte un nombre de liquid jusqu’à 9 chiffres. Le liquid part par pas de 1000. Les 98 trophées prennent environ 30 secondes.",
-                                                 "pt":  "MAGMAR ZOMBIE V1 aceita um número de liquid até 9 dígitos. O liquid é enviado em passos de 1000. Os 98 troféus demoram cerca de 30 segundos.",
-                                                 "it":  "MAGMAR ZOMBIE V1 accetta un numero liquid fino a 9 cifre. Il liquid parte a passi di 1000. Tutti i 98 trofei richiedono circa 30 secondi.",
-                                                 "ru":  "MAGMAR ZOMBIE V1 принимает число liquid до 9 цифр. Liquid отправляется шагами по 1000. Все 98 трофеев занимают около 30 секунд.",
-                                                 "tr":  "MAGMAR ZOMBIE V1 en fazla 9 haneli bir liquid sayısı alır. Liquid 1000’lik adımlarla gider. 98 kupanın tümü yaklaşık 30 saniye sürer.",
-                                                 "pl":  "MAGMAR ZOMBIE V1 przyjmuje liczbę liquid do 9 cyfr. Liquid idzie krokami po 1000. Wszystkie 98 trofeów trwa około 30 sekund.",
-                                                 "ja":  "MAGMAR ZOMBIE V1 は最大 9 桁のリキッド数を受け付けます。リキッドは 1000 ずつ送られます。98 個すべてのトロフィーは約 30 秒です。",
-                                                 "zh":  "MAGMAR ZOMBIE V1 可输入最多 9 位的 Liquid 数量。Liquid 每次发送 1000。全部 98 个奖杯大约需要 30 秒。",
-                                                 "ko":  "MAGMAR ZOMBIE V1은 최대 9자리 리퀴드 숫자를 받습니다. 리퀴드는 1000씩 전송됩니다. 트로피 98개는 약 30초가 걸립니다.",
-                                                 "nl":  "MAGMAR ZOMBIE V1 neemt een liquidgetal tot 9 cijfers. Liquid gaat in stappen van 1000. Alle 98 trofeeën duren ongeveer 30 seconden."
+                                                 "de":  "Die Menüs im Tool stehen alphabetisch. Das gilt für BO2 und BO3.",
+                                                 "en":  "The menus in the tool are listed alphabetically. This applies to BO2 and BO3.",
+                                                 "es":  "Los menús de la herramienta están en orden alfabético. Vale para BO2 y BO3.",
+                                                 "fr":  "Les menus de l’outil sont classés par ordre alphabétique. Cela vaut pour BO2 et BO3.",
+                                                 "pt":  "Os menus da ferramenta estão em ordem alfabética. Vale para BO2 e BO3.",
+                                                 "it":  "I menu nello strumento sono in ordine alfabetico. Vale per BO2 e BO3.",
+                                                 "ru":  "Меню в инструменте стоят по алфавиту. Это касается BO2 и BO3.",
+                                                 "tr":  "Araçtaki menüler alfabetik sıradadır. Bu BO2 ve BO3 için geçerlidir.",
+                                                 "pl":  "Menu w narzędziu są ułożone alfabetycznie. Dotyczy to BO2 i BO3.",
+                                                 "ja":  "ツール内のメニューはアルファベット順です。BO2 と BO3 の両方です。",
+                                                 "zh":  "工具里的菜单按字母顺序排列。BO2 和 BO3 都是这样。",
+                                                 "ko":  "도구의 메뉴가 알파벳 순서로 표시됩니다. BO2와 BO3 모두 해당됩니다.",
+                                                 "nl":  "De menu’s in het tool staan alfabetisch. Dat geldt voor BO2 en BO3."
                                              }
                                 }
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.019",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "MAGMAR MULTIPLAYER V1 und MAGMAR ZOMBIE V1 laden. Das Spiel schließt sich beim Laden nicht mehr.",
+                                                                     "en":  "MAGMAR MULTIPLAYER V1 and MAGMAR ZOMBIE V1 load. The game no longer closes while loading.",
+                                                                     "es":  "MAGMAR MULTIPLAYER V1 y MAGMAR ZOMBIE V1 cargan. El juego ya no se cierra al cargar.",
+                                                                     "fr":  "MAGMAR MULTIPLAYER V1 et MAGMAR ZOMBIE V1 se chargent. Le jeu ne se ferme plus pendant le chargement.",
+                                                                     "pt":  "MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1 carregam. O jogo já não fecha durante o carregamento.",
+                                                                     "it":  "MAGMAR MULTIPLAYER V1 e MAGMAR ZOMBIE V1 si caricano. Il gioco non si chiude più durante il caricamento.",
+                                                                     "ru":  "MAGMAR MULTIPLAYER V1 и MAGMAR ZOMBIE V1 загружаются. Игра больше не закрывается во время загрузки.",
+                                                                     "tr":  "MAGMAR MULTIPLAYER V1 ve MAGMAR ZOMBIE V1 yükleniyor. Oyun yükleme sırasında artık kapanmıyor.",
+                                                                     "pl":  "MAGMAR MULTIPLAYER V1 i MAGMAR ZOMBIE V1 ładują się. Gra nie zamyka się już podczas ładowania.",
+                                                                     "ja":  "MAGMAR MULTIPLAYER V1 と MAGMAR ZOMBIE V1 が読み込まれます。読み込み中にゲームが閉じることはなくなりました。",
+                                                                     "zh":  "MAGMAR MULTIPLAYER V1 和 MAGMAR ZOMBIE V1 可以加载。游戏不会再在加载时关闭。",
+                                                                     "ko":  "MAGMAR MULTIPLAYER V1과 MAGMAR ZOMBIE V1이 로드됩니다. 게임이 로딩 중에 더 이상 종료되지 않습니다.",
+                                                                     "nl":  "MAGMAR MULTIPLAYER V1 en MAGMAR ZOMBIE V1 laden. Het spel sluit niet meer tijdens het laden."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "MAGMAR MULTIPLAYER V1 zeigt die Menüpunkte wieder vollständig. Führung, Stil und Anzeige sind korrigiert. Give Crypto Keys ist wieder da. Freischaltungen zeigen Prozent. Platinum und Achievements dauern etwa 60 Sekunden.",
+                                                                     "en":  "MAGMAR MULTIPLAYER V1 shows every menu item again. Navigation, style and display are corrected. Give Crypto Keys is back. Unlocks show a percent. Platinum and achievements take about 60 seconds.",
+                                                                     "es":  "MAGMAR MULTIPLAYER V1 vuelve a mostrar todas las opciones. La navegación, el estilo y la vista están corregidos. Give Crypto Keys está de nuevo. Los desbloqueos muestran el porcentaje. Platinum y los logros tardan unos 60 segundos.",
+                                                                     "fr":  "MAGMAR MULTIPLAYER V1 affiche de nouveau toutes les options. La navigation, le style et l’affichage sont corrigés. Give Crypto Keys est de retour. Les déblocages montrent le pourcentage. Platinum et les succès prennent environ 60 secondes.",
+                                                                     "pt":  "MAGMAR MULTIPLAYER V1 mostra de novo todas as opções. A navegação, o estilo e a vista estão corrigidos. Give Crypto Keys voltou. Os desbloqueios mostram a percentagem. Platinum e as conquistas demoram cerca de 60 segundos.",
+                                                                     "it":  "MAGMAR MULTIPLAYER V1 mostra di nuovo tutte le voci. Navigazione, stile e visualizzazione sono corretti. Give Crypto Keys è di nuovo presente. Gli sblocchi mostrano la percentuale. Platinum e achievement richiedono circa 60 secondi.",
+                                                                     "ru":  "MAGMAR MULTIPLAYER V1 снова показывает все пункты меню. Навигация, стиль и отображение исправлены. Give Crypto Keys снова на месте. Разблокировки показывают процент. Platinum и достижения занимают около 60 секунд.",
+                                                                     "tr":  "MAGMAR MULTIPLAYER V1 menü öğelerini yeniden eksiksiz gösteriyor. Gezinme, stil ve görünüm düzeltildi. Give Crypto Keys geri geldi. Açmalar yüzde gösterir. Platinum ve başarımlar yaklaşık 60 saniye sürer.",
+                                                                     "pl":  "MAGMAR MULTIPLAYER V1 znów pokazuje wszystkie pozycje menu. Nawigacja, styl i wygląd są poprawione. Give Crypto Keys jest z powrotem. Odblokowania pokazują procent. Platinum i osiągnięcia trwają około 60 sekund.",
+                                                                     "ja":  "MAGMAR MULTIPLAYER V1 はメニュー項目を再びすべて表示します。操作、スタイル、表示を直しました。Give Crypto Keys が戻っています。解除はパーセントを表示します。Platinum と実績は約 60 秒です。",
+                                                                     "zh":  "MAGMAR MULTIPLAYER V1 会再次显示全部菜单项。导航、样式和显示已修正。Give Crypto Keys 已恢复。解锁会显示百分比。Platinum 和成就大约需要 60 秒。",
+                                                                     "ko":  "MAGMAR MULTIPLAYER V1이 메뉴 항목을 다시 모두 보여 줍니다. 이동, 스타일, 표시를 고쳤습니다. Give Crypto Keys가 다시 있습니다. 해제는 퍼센트를 보여 줍니다. Platinum과 업적은 약 60초가 걸립니다.",
+                                                                     "nl":  "MAGMAR MULTIPLAYER V1 toont weer alle menu-items. Navigatie, stijl en weergave zijn gecorrigeerd. Give Crypto Keys is terug. Ontgrendelingen tonen een percentage. Platinum en achievements duren ongeveer 60 seconden."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "MAGMAR ZOMBIE V1 nimmt bei Liquid Input nur Zahlen. Es gehen höchstens 10 Ziffern und nicht mehr als 2147483647. Die Seite bleibt bedienbar. Die 98 Trophäen dauern etwa 60 Sekunden.",
+                                                                     "en":  "MAGMAR ZOMBIE V1 accepts only numbers in Liquid Input. At most 10 digits are allowed, and not more than 2147483647. The page stays usable. All 98 trophies take about 60 seconds.",
+                                                                     "es":  "MAGMAR ZOMBIE V1 acepta solo números en Liquid Input. Como máximo 10 cifras, y no más de 2147483647. La página sigue usable. Los 98 trofeos tardan unos 60 segundos.",
+                                                                     "fr":  "MAGMAR ZOMBIE V1 accepte seulement des chiffres dans Liquid Input. Au plus 10 chiffres, et pas plus de 2147483647. La page reste utilisable. Les 98 trophées prennent environ 60 secondes.",
+                                                                     "pt":  "MAGMAR ZOMBIE V1 aceita só números em Liquid Input. No máximo 10 dígitos, e não mais de 2147483647. A página continua utilizável. Os 98 troféus demoram cerca de 60 segundos.",
+                                                                     "it":  "MAGMAR ZOMBIE V1 accetta solo numeri in Liquid Input. Al massimo 10 cifre, e non più di 2147483647. La pagina resta utilizzabile. Tutti i 98 trofei richiedono circa 60 secondi.",
+                                                                     "ru":  "MAGMAR ZOMBIE V1 принимает в Liquid Input только цифры. Не больше 10 цифр и не больше 2147483647. Страница остаётся доступной. Все 98 трофеев занимают около 60 секунд.",
+                                                                     "tr":  "MAGMAR ZOMBIE V1 Liquid Input içinde yalnızca sayı alır. En fazla 10 hane ve 2147483647’den fazla değil. Sayfa kullanılabilir kalır. 98 kupanın tümü yaklaşık 60 saniye sürer.",
+                                                                     "pl":  "MAGMAR ZOMBIE V1 przyjmuje w Liquid Input tylko cyfry. Najwyżej 10 cyfr i nie więcej niż 2147483647. Strona zostaje używalna. Wszystkie 98 trofeów trwa około 60 sekund.",
+                                                                     "ja":  "MAGMAR ZOMBIE V1 の Liquid Input は数字だけを受け付けます。最大 10 桁で、2147483647 を超えません。ページはそのまま操作できます。98 個すべてのトロフィーは約 60 秒です。",
+                                                                     "zh":  "MAGMAR ZOMBIE V1 的 Liquid Input 只接受数字。最多 10 位，并且不能超过 2147483647。页面仍可操作。全部 98 个奖杯大约需要 60 秒。",
+                                                                     "ko":  "MAGMAR ZOMBIE V1의 Liquid Input은 숫자만 받습니다. 최대 10자리이며 2147483647을 넘지 않습니다. 페이지는 계속 사용할 수 있습니다. 트로피 98개는 약 60초가 걸립니다.",
+                                                                     "nl":  "MAGMAR ZOMBIE V1 neemt bij Liquid Input alleen cijfers. Hoogstens 10 cijfers, en niet meer dan 2147483647. De pagina blijft bruikbaar. Alle 98 trofeeën duren ongeveer 60 seconden."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "MAGMAR ZOMBIE V1 öffnet Account Service, Others und Player Options. Der Stil zeigt 1/3, 2/3 und 3/3. Neu sind Unlimited Sprint, Rapid Fire, One Shot Kill und Max Rank \u0026 Prestige.",
+                                                                     "en":  "MAGMAR ZOMBIE V1 opens Account Service, Others and Player Options. Style shows 1/3, 2/3 and 3/3. New options are Unlimited Sprint, Rapid Fire, One Shot Kill and Max Rank \u0026 Prestige.",
+                                                                     "es":  "MAGMAR ZOMBIE V1 abre Account Service, Others y Player Options. El estilo muestra 1/3, 2/3 y 3/3. Nuevas opciones: Unlimited Sprint, Rapid Fire, One Shot Kill y Max Rank \u0026 Prestige.",
+                                                                     "fr":  "MAGMAR ZOMBIE V1 ouvre Account Service, Others et Player Options. Le style affiche 1/3, 2/3 et 3/3. Nouvelles options : Unlimited Sprint, Rapid Fire, One Shot Kill et Max Rank \u0026 Prestige.",
+                                                                     "pt":  "MAGMAR ZOMBIE V1 abre Account Service, Others e Player Options. O estilo mostra 1/3, 2/3 e 3/3. Novas opções: Unlimited Sprint, Rapid Fire, One Shot Kill e Max Rank \u0026 Prestige.",
+                                                                     "it":  "MAGMAR ZOMBIE V1 apre Account Service, Others e Player Options. Lo stile mostra 1/3, 2/3 e 3/3. Nuove opzioni: Unlimited Sprint, Rapid Fire, One Shot Kill e Max Rank \u0026 Prestige.",
+                                                                     "ru":  "MAGMAR ZOMBIE V1 открывает Account Service, Others и Player Options. Стиль показывает 1/3, 2/3 и 3/3. Новые пункты: Unlimited Sprint, Rapid Fire, One Shot Kill и Max Rank \u0026 Prestige.",
+                                                                     "tr":  "MAGMAR ZOMBIE V1, Account Service, Others ve Player Options sayfalarını açar. Stil 1/3, 2/3 ve 3/3 gösterir. Yeni seçenekler: Unlimited Sprint, Rapid Fire, One Shot Kill ve Max Rank \u0026 Prestige.",
+                                                                     "pl":  "MAGMAR ZOMBIE V1 otwiera Account Service, Others i Player Options. Styl pokazuje 1/3, 2/3 i 3/3. Nowe opcje: Unlimited Sprint, Rapid Fire, One Shot Kill i Max Rank \u0026 Prestige.",
+                                                                     "ja":  "MAGMAR ZOMBIE V1 は Account Service、Others、Player Options を開きます。スタイルは 1/3、2/3、3/3 と表示します。追加は Unlimited Sprint、Rapid Fire、One Shot Kill、Max Rank \u0026 Prestige です。",
+                                                                     "zh":  "MAGMAR ZOMBIE V1 可以打开 Account Service、Others 和 Player Options。样式显示 1/3、2/3 和 3/3。新增 Unlimited Sprint、Rapid Fire、One Shot Kill 和 Max Rank \u0026 Prestige。",
+                                                                     "ko":  "MAGMAR ZOMBIE V1이 Account Service, Others, Player Options를 엽니다. 스타일은 1/3, 2/3, 3/3으로 표시됩니다. 새 항목은 Unlimited Sprint, Rapid Fire, One Shot Kill, Max Rank \u0026 Prestige입니다.",
+                                                                     "nl":  "MAGMAR ZOMBIE V1 opent Account Service, Others en Player Options. De stijl toont 1/3, 2/3 en 3/3. Nieuw zijn Unlimited Sprint, Rapid Fire, One Shot Kill en Max Rank \u0026 Prestige."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "MAGMAR ZOMBIE V1 zeigt bei Liquid Input normale Tasten und normale Schrift.",
+                                                                     "en":  "MAGMAR ZOMBIE V1 shows normal buttons and normal text in Liquid Input.",
+                                                                     "es":  "MAGMAR ZOMBIE V1 muestra botones normales y texto normal en Liquid Input.",
+                                                                     "fr":  "MAGMAR ZOMBIE V1 affiche des boutons normaux et un texte normal dans Liquid Input.",
+                                                                     "pt":  "MAGMAR ZOMBIE V1 mostra botões normais e texto normal em Liquid Input.",
+                                                                     "it":  "MAGMAR ZOMBIE V1 mostra pulsanti normali e testo normale in Liquid Input.",
+                                                                     "ru":  "MAGMAR ZOMBIE V1 показывает в Liquid Input обычные кнопки и обычный текст.",
+                                                                     "tr":  "MAGMAR ZOMBIE V1, Liquid Input içinde normal tuşlar ve normal yazı gösterir.",
+                                                                     "pl":  "MAGMAR ZOMBIE V1 pokazuje w Liquid Input zwykłe przyciski i zwykły tekst.",
+                                                                     "ja":  "MAGMAR ZOMBIE V1 の Liquid Input は通常のボタンと通常の文字を表示します。",
+                                                                     "zh":  "MAGMAR ZOMBIE V1 的 Liquid Input 显示正常按键和正常文字。",
+                                                                     "ko":  "MAGMAR ZOMBIE V1의 Liquid Input은 일반 버튼과 일반 글자를 보여 줍니다.",
+                                                                     "nl":  "MAGMAR ZOMBIE V1 toont normale knoppen en normale tekst in Liquid Input."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "MAGMAR ZOMBIE V1 zeigt bei den Freischaltungen den Prozentfortschritt. Max Rank, Waffenlevel, Easter Eggs und Gobble Gums werden gespeichert. Die Fertig-Meldung nennt den richtigen Wert.",
+                                                                     "en":  "MAGMAR ZOMBIE V1 shows the percent progress on unlocks. Max Rank, weapon level, Easter Eggs and Gobble Gums are saved. The done message names the correct value.",
+                                                                     "es":  "MAGMAR ZOMBIE V1 muestra el porcentaje en los desbloqueos. Max Rank, el nivel de armas, los Easter Eggs y los Gobble Gums se guardan. El mensaje final nombra el valor correcto.",
+                                                                     "fr":  "MAGMAR ZOMBIE V1 affiche le pourcentage des déblocages. Max Rank, le niveau des armes, les Easter Eggs et les Gobble Gums sont enregistrés. Le message de fin nomme la bonne valeur.",
+                                                                     "pt":  "MAGMAR ZOMBIE V1 mostra a percentagem nos desbloqueios. Max Rank, o nível das armas, os Easter Eggs e os Gobble Gums são guardados. A mensagem final indica o valor certo.",
+                                                                     "it":  "MAGMAR ZOMBIE V1 mostra la percentuale degli sblocchi. Max Rank, il livello armi, gli Easter Eggs e i Gobble Gums vengono salvati. Il messaggio finale indica il valore corretto.",
+                                                                     "ru":  "MAGMAR ZOMBIE V1 показывает процент разблокировок. Max Rank, уровень оружия, Easter Eggs и Gobble Gums сохраняются. Сообщение о завершении называет правильное значение.",
+                                                                     "tr":  "MAGMAR ZOMBIE V1 açmalarda yüzde ilerlemesini gösterir. Max Rank, silah seviyesi, Easter Eggs ve Gobble Gums kaydedilir. Bitiş mesajı doğru değeri yazar.",
+                                                                     "pl":  "MAGMAR ZOMBIE V1 pokazuje procent odblokowań. Max Rank, poziom broni, Easter Eggs i Gobble Gums są zapisywane. Komunikat końcowy podaje właściwą wartość.",
+                                                                     "ja":  "MAGMAR ZOMBIE V1 は解除の進行をパーセントで表示します。Max Rank、武器レベル、Easter Eggs、Gobble Gums を保存します。完了表示は正しい項目名です。",
+                                                                     "zh":  "MAGMAR ZOMBIE V1 会显示解锁进度百分比。Max Rank、武器等级、Easter Eggs 和 Gobble Gums 会被保存。完成提示会显示正确的项目。",
+                                                                     "ko":  "MAGMAR ZOMBIE V1이 해제 진행을 퍼센트로 보여 줍니다. Max Rank, 무기 레벨, Easter Eggs, Gobble Gums가 저장됩니다. 완료 문구는 올바른 항목을 표시합니다.",
+                                                                     "nl":  "MAGMAR ZOMBIE V1 toont het percentage bij ontgrendelingen. Max Rank, wapenniveau, Easter Eggs en Gobble Gums worden opgeslagen. De klaar-melding noemt de juiste waarde."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "MAGMAR ZOMBIE V1 zeigt bei Liquid Input normale Schrift. Set Round setzt die gewählte Runde. Rechts zählt hoch, links zählt runter. Die Fertig-Anzeige verschwindet nach 4 Sekunden.",
+                                                                     "en":  "MAGMAR ZOMBIE V1 shows normal text in Liquid Input. Set Round sets the chosen round. Right counts up, left counts down. The done message disappears after 4 seconds.",
+                                                                     "es":  "MAGMAR ZOMBIE V1 muestra texto normal en Liquid Input. Set Round pone la ronda elegida. Derecha sube, izquierda baja. El mensaje de fin desaparece a los 4 segundos.",
+                                                                     "fr":  "MAGMAR ZOMBIE V1 affiche un texte normal dans Liquid Input. Set Round règle la manche choisie. Droite augmente, gauche diminue. Le message de fin disparaît après 4 secondes.",
+                                                                     "pt":  "MAGMAR ZOMBIE V1 mostra texto normal em Liquid Input. Set Round define a ronda escolhida. Direita sobe, esquerda desce. A mensagem final desaparece após 4 segundos.",
+                                                                     "it":  "MAGMAR ZOMBIE V1 mostra testo normale in Liquid Input. Set Round imposta il round scelto. Destra aumenta, sinistra diminuisce. Il messaggio finale sparisce dopo 4 secondi.",
+                                                                     "ru":  "MAGMAR ZOMBIE V1 показывает в Liquid Input обычный текст. Set Round ставит выбранный раунд. Вправо увеличивает, влево уменьшает. Сообщение о завершении исчезает через 4 секунды.",
+                                                                     "tr":  "MAGMAR ZOMBIE V1, Liquid Input içinde normal yazı gösterir. Set Round seçilen turu ayarlar. Sağ artırır, sol azaltır. Bitiş yazısı 4 saniye sonra kaybolur.",
+                                                                     "pl":  "MAGMAR ZOMBIE V1 pokazuje w Liquid Input zwykły tekst. Set Round ustawia wybraną rundę. Prawo zwiększa, lewo zmniejsza. Komunikat końcowy znika po 4 sekundach.",
+                                                                     "ja":  "MAGMAR ZOMBIE V1 の Liquid Input は通常の文字です。Set Round は選んだラウンドにします。右で増え、左で減ります。完了表示は 4 秒後に消えます。",
+                                                                     "zh":  "MAGMAR ZOMBIE V1 的 Liquid Input 显示正常文字。Set Round 会设为所选回合。向右增加，向左减少。完成提示会在 4 秒后消失。",
+                                                                     "ko":  "MAGMAR ZOMBIE V1의 Liquid Input은 일반 글자를 보여 줍니다. Set Round는 고른 라운드로 바꿉니다. 오른쪽은 올라가고 왼쪽은 내려갑니다. 완료 문구는 4초 뒤 사라집니다.",
+                                                                     "nl":  "MAGMAR ZOMBIE V1 toont normale tekst in Liquid Input. Set Round zet de gekozen ronde. Rechts telt omhoog, links telt omlaag. De klaar-melding verdwijnt na 4 seconden."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "MAGMAR ZOMBIE V1 meldet Schalter und Regler. Unlock All bleibt nicht mehr hängen. Give Liquids, Easter Eggs und Max Weapon Level starten direkt. Clan Tag wird gespeichert.",
+                                                                     "en":  "MAGMAR ZOMBIE V1 reports switches and sliders. Unlock All no longer hangs. Give Liquids, Easter Eggs and Max Weapon Level start at once. Clan Tag is saved.",
+                                                                     "es":  "MAGMAR ZOMBIE V1 avisa de interruptores y reguladores. Unlock All ya no se queda colgado. Give Liquids, Easter Eggs y Max Weapon Level empiezan al momento. El Clan Tag se guarda.",
+                                                                     "fr":  "MAGMAR ZOMBIE V1 signale les interrupteurs et les curseurs. Unlock All ne reste plus bloqué. Give Liquids, Easter Eggs et Max Weapon Level démarrent tout de suite. Le Clan Tag est enregistré.",
+                                                                     "pt":  "MAGMAR ZOMBIE V1 avisa interruptores e controlos. Unlock All já não fica preso. Give Liquids, Easter Eggs e Max Weapon Level começam logo. O Clan Tag é guardado.",
+                                                                     "it":  "MAGMAR ZOMBIE V1 segnala interruttori e cursori. Unlock All non resta più bloccato. Give Liquids, Easter Eggs e Max Weapon Level partono subito. Il Clan Tag viene salvato.",
+                                                                     "ru":  "MAGMAR ZOMBIE V1 сообщает о переключателях и ползунках. Unlock All больше не зависает. Give Liquids, Easter Eggs и Max Weapon Level запускаются сразу. Clan Tag сохраняется.",
+                                                                     "tr":  "MAGMAR ZOMBIE V1 anahtarları ve kaydırıcıları bildirir. Unlock All artık takılı kalmaz. Give Liquids, Easter Eggs ve Max Weapon Level hemen başlar. Clan Tag kaydedilir.",
+                                                                     "pl":  "MAGMAR ZOMBIE V1 zgłasza przełączniki i suwaki. Unlock All już się nie zawiesza. Give Liquids, Easter Eggs i Max Weapon Level startują od razu. Clan Tag jest zapisywany.",
+                                                                     "ja":  "MAGMAR ZOMBIE V1 はスイッチとスライダーを表示します。Unlock All は止まりません。Give Liquids、Easter Eggs、Max Weapon Level はすぐ始まります。Clan Tag は保存されます。",
+                                                                     "zh":  "MAGMAR ZOMBIE V1 会提示开关和滑条。Unlock All 不会再卡住。Give Liquids、Easter Eggs 和 Max Weapon Level 会马上开始。Clan Tag 会被保存。",
+                                                                     "ko":  "MAGMAR ZOMBIE V1이 스위치와 슬라이더를 알려 줍니다. Unlock All이 더 이상 멈추지 않습니다. Give Liquids, Easter Eggs, Max Weapon Level이 바로 시작됩니다. Clan Tag가 저장됩니다.",
+                                                                     "nl":  "MAGMAR ZOMBIE V1 meldt schakelaars en schuiven. Unlock All blijft niet meer hangen. Give Liquids, Easter Eggs en Max Weapon Level starten meteen. Clan Tag wordt opgeslagen."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "MAGMAR MULTIPLAYER V1 zählt rechts hoch und links runter. +50,000 gibt 50000. Upload Stats speichert. Reset Stats setzt zurück. Set Rank nimmt die gewählte Stufe. Freischaltungen speichern. Die Fertig-Anzeige verschwindet nach 4 Sekunden.",
+                                                                     "en":  "MAGMAR MULTIPLAYER V1 counts up on the right and down on the left. +50,000 gives 50000. Upload Stats saves. Reset Stats resets. Set Rank uses the chosen rank. Unlocks save. The done message disappears after 4 seconds.",
+                                                                     "es":  "MAGMAR MULTIPLAYER V1 sube a la derecha y baja a la izquierda. +50,000 da 50000. Upload Stats guarda. Reset Stats reinicia. Set Rank usa el rango elegido. Los desbloqueos se guardan. El mensaje final desaparece a los 4 segundos.",
+                                                                     "fr":  "MAGMAR MULTIPLAYER V1 augmente à droite et diminue à gauche. +50,000 donne 50000. Upload Stats enregistre. Reset Stats remet à zéro. Set Rank prend le rang choisi. Les déblocages sont enregistrés. Le message de fin disparaît après 4 secondes.",
+                                                                     "pt":  "MAGMAR MULTIPLAYER V1 sobe à direita e desce à esquerda. +50,000 dá 50000. Upload Stats guarda. Reset Stats repõe. Set Rank usa o nível escolhido. Os desbloqueios são guardados. A mensagem final desaparece após 4 segundos.",
+                                                                     "it":  "MAGMAR MULTIPLAYER V1 aumenta a destra e diminuisce a sinistra. +50,000 dà 50000. Upload Stats salva. Reset Stats azzera. Set Rank usa il grado scelto. Gli sblocchi vengono salvati. Il messaggio finale sparisce dopo 4 secondi.",
+                                                                     "ru":  "MAGMAR MULTIPLAYER V1 увеличивает вправо и уменьшает влево. +50,000 даёт 50000. Upload Stats сохраняет. Reset Stats сбрасывает. Set Rank берёт выбранный ранг. Разблокировки сохраняются. Сообщение о завершении исчезает через 4 секунды.",
+                                                                     "tr":  "MAGMAR MULTIPLAYER V1 sağda artırır, solda azaltır. +50,000 değeri 50000 verir. Upload Stats kaydeder. Reset Stats sıfırlar. Set Rank seçilen rütbeyi kullanır. Açmalar kaydedilir. Bitiş yazısı 4 saniye sonra kaybolur.",
+                                                                     "pl":  "MAGMAR MULTIPLAYER V1 zwiększa w prawo i zmniejsza w lewo. +50,000 daje 50000. Upload Stats zapisuje. Reset Stats zeruje. Set Rank bierze wybraną rangę. Odblokowania są zapisywane. Komunikat końcowy znika po 4 sekundach.",
+                                                                     "ja":  "MAGMAR MULTIPLAYER V1 は右で増え、左で減ります。+50,000 は 50000 を加えます。Upload Stats は保存します。Reset Stats は戻します。Set Rank は選んだランクです。解除は保存されます。完了表示は 4 秒後に消えます。",
+                                                                     "zh":  "MAGMAR MULTIPLAYER V1 向右增加，向左减少。+50,000 会加上 50000。Upload Stats 会保存。Reset Stats 会重置。Set Rank 使用所选等级。解锁会被保存。完成提示会在 4 秒后消失。",
+                                                                     "ko":  "MAGMAR MULTIPLAYER V1은 오른쪽에서 올라가고 왼쪽에서 내려갑니다. +50,000은 50000을 더합니다. Upload Stats는 저장합니다. Reset Stats는 되돌립니다. Set Rank는 고른 계급을 씁니다. 해제는 저장됩니다. 완료 문구는 4초 뒤 사라집니다.",
+                                                                     "nl":  "MAGMAR MULTIPLAYER V1 telt rechts omhoog en links omlaag. +50,000 geeft 50000. Upload Stats slaat op. Reset Stats zet terug. Set Rank neemt de gekozen rang. Ontgrendelingen worden opgeslagen. De klaar-melding verdwijnt na 4 seconden."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "MAGMAR ZOMBIE V1 meldet Liquid mit 250 alle 0,5 Sekunden. Das gilt für Loop Liquid, Liquid Input, die feste Menge und Give Liquids. Set Round setzt die gewählte Runde wie im Original.",
+                                                                     "en":  "MAGMAR ZOMBIE V1 reports Liquid as 250 every 0.5 seconds. This applies to Loop Liquid, Liquid Input, the fixed amount and Give Liquids. Set Round sets the chosen round like the original.",
+                                                                     "es":  "MAGMAR ZOMBIE V1 informa Liquid de 250 cada 0,5 segundos. Vale para Loop Liquid, Liquid Input, la cantidad fija y Give Liquids. Set Round pone la ronda elegida como el original.",
+                                                                     "fr":  "MAGMAR ZOMBIE V1 annonce Liquid par 250 toutes les 0,5 secondes. Cela vaut pour Loop Liquid, Liquid Input, la quantité fixe et Give Liquids. Set Round place la manche choisie comme l’original.",
+                                                                     "pt":  "MAGMAR ZOMBIE V1 informa Liquid de 250 a cada 0,5 segundos. Vale para Loop Liquid, Liquid Input, a quantidade fixa e Give Liquids. Set Round define a ronda escolhida como o original.",
+                                                                     "it":  "MAGMAR ZOMBIE V1 segnala Liquid a 250 ogni 0,5 secondi. Vale per Loop Liquid, Liquid Input, la quantità fissa e Give Liquids. Set Round imposta il round scelto come l’originale.",
+                                                                     "ru":  "MAGMAR ZOMBIE V1 сообщает Liquid по 250 каждые 0,5 секунды. Это касается Loop Liquid, Liquid Input, фиксированного количества и Give Liquids. Set Round ставит выбранный раунд как в оригинале.",
+                                                                     "tr":  "MAGMAR ZOMBIE V1, Liquid değerini her 0,5 saniyede 250 olarak bildirir. Bu Loop Liquid, Liquid Input, sabit miktar ve Give Liquids için geçerlidir. Set Round seçilen turu orijinal gibi ayarlar.",
+                                                                     "pl":  "MAGMAR ZOMBIE V1 zgłasza Liquid po 250 co 0,5 sekundy. Dotyczy to Loop Liquid, Liquid Input, stałej ilości i Give Liquids. Set Round ustawia wybraną rundę jak oryginał.",
+                                                                     "ja":  "MAGMAR ZOMBIE V1 は Liquid を 0.5 秒ごとに 250 で報告します。Loop Liquid、Liquid Input、固定量、Give Liquids が対象です。Set Round は元と同じく選んだラウンドにします。",
+                                                                     "zh":  "MAGMAR ZOMBIE V1 每 0.5 秒报告 250 点 Liquid。Loop Liquid、Liquid Input、固定数量和 Give Liquids 都是这样。Set Round 会像原来一样设置所选回合。",
+                                                                     "ko":  "MAGMAR ZOMBIE V1이 0.5초마다 Liquid 250을 알립니다. Loop Liquid, Liquid Input, 고정 수량, Give Liquids에 해당합니다. Set Round는 원래처럼 고른 라운드를 설정합니다.",
+                                                                     "nl":  "MAGMAR ZOMBIE V1 meldt Liquid als 250 elke 0,5 seconden. Dat geldt voor Loop Liquid, Liquid Input, de vaste hoeveelheid en Give Liquids. Set Round zet de gekozen ronde zoals het origineel."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Die Menüs im Tool stehen alphabetisch. Das gilt für BO2 und BO3.",
+                                                                     "en":  "The menus in the tool are listed alphabetically. This applies to BO2 and BO3.",
+                                                                     "es":  "Los menús de la herramienta están en orden alfabético. Vale para BO2 y BO3.",
+                                                                     "fr":  "Les menus de l’outil sont classés par ordre alphabétique. Cela vaut pour BO2 et BO3.",
+                                                                     "pt":  "Os menus da ferramenta estão em ordem alfabética. Vale para BO2 e BO3.",
+                                                                     "it":  "I menu nello strumento sono in ordine alfabetico. Vale per BO2 e BO3.",
+                                                                     "ru":  "Меню в инструменте стоят по алфавиту. Это касается BO2 и BO3.",
+                                                                     "tr":  "Araçtaki menüler alfabetik sıradadır. Bu BO2 ve BO3 için geçerlidir.",
+                                                                     "pl":  "Menu w narzędziu są ułożone alfabetycznie. Dotyczy to BO2 i BO3.",
+                                                                     "ja":  "ツール内のメニューはアルファベット順です。BO2 と BO3 の両方です。",
+                                                                     "zh":  "工具里的菜单按字母顺序排列。BO2 和 BO3 都是这样。",
+                                                                     "ko":  "도구의 메뉴가 알파벳 순서로 표시됩니다. BO2와 BO3 모두 해당됩니다.",
+                                                                     "nl":  "De menu’s in het tool staan alfabetisch. Dat geldt voor BO2 en BO3."
+                                                                 }
+                                                    }
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.018",
                         "notes":  {
@@ -356,54 +671,8 @@
 
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.014",
-                        "notes":  {
-                                      "fixed":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Beim Anmelden erklärt das Fenster jeden Fehler für sich: kein Internet, keine rechtzeitige Antwort, sofort abgewiesene Verbindung, ungeprüfte Antwort, abgelehntes Programm oder abgelehnter Schlüssel.",
-                                                                     "en":  "At sign-in, the window explains each problem on its own: no internet, no answer in time, a connection rejected at once, an answer that could not be checked, a program that was not accepted, or a refused key.",
-                                                                     "es":  "Al iniciar sesión, la ventana explica cada error por separado: sin internet, sin respuesta a tiempo, conexión rechazada al instante, respuesta no comprobada, programa no aceptado o clave rechazada.",
-                                                                     "fr":  "À la connexion, la fenêtre explique chaque erreur à part : pas d’internet, pas de réponse à temps, connexion rejetée tout de suite, réponse non vérifiée, programme refusé ou clé refusée.",
-                                                                     "pt":  "No início de sessão, a janela explica cada erro à parte: sem internet, sem resposta a tempo, ligação recusada de imediato, resposta não verificada, programa não aceite ou chave recusada.",
-                                                                     "it":  "All’accesso, la finestra spiega ogni errore da solo: niente internet, nessuna risposta in tempo, connessione rifiutata subito, risposta non verificata, programma non accettato o chiave rifiutata.",
-                                                                     "ru":  "При входе окно объясняет каждую ошибку отдельно: нет интернета, нет ответа вовремя, соединение сразу отклонено, ответ не проверен, программа не принята или ключ отклонён.",
-                                                                     "tr":  "Oturum açarken pencere her hatayı ayrı açıklar: internet yok, zamanında yanıt yok, bağlantı hemen reddedildi, yanıt doğrulanamadı, program kabul edilmedi veya anahtar reddedildi.",
-                                                                     "pl":  "Przy logowaniu okno wyjaśnia każdy błąd osobno: brak internetu, brak odpowiedzi na czas, połączenie od razu odrzucone, odpowiedź niesprawdzona, program nieprzyjęty albo klucz odrzucony.",
-                                                                     "ja":  "ログイン時、画面は各エラーを分けて説明します。インターネットなし、時間内に応答なし、接続がすぐ拒否、応答を確認できない、プログラムを受け付けない、またはキーを拒否。",
-                                                                     "zh":  "登录时，窗口会分别说明每一种错误：没有网络、没有及时回复、连接被立刻拒绝、回复无法核验、程序不被接受，或密钥被拒绝。",
-                                                                     "ko":  "로그인할 때 창이 각 오류를 따로 설명합니다. 인터넷 없음, 제때 응답 없음, 연결이 바로 거부됨, 응답을 확인할 수 없음, 프로그램이 받아들여지지 않음, 또는 키가 거부됨.",
-                                                                     "nl":  "Bij het aanmelden legt het venster elke fout apart uit: geen internet, geen antwoord op tijd, verbinding meteen geweigerd, antwoord niet gecontroleerd, programma niet geaccepteerd of sleutel geweigerd."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Bei einem Anmeldefehler zeigt das Fenster passende Prüfschritte, höchstens sechs. Der letzte Punkt sagt, dass du eine KI fragen kannst, was du prüfen sollst. Den Schlüssel gibst du der KI nicht.",
-                                                                     "en":  "When sign-in fails, the window shows matching checks, at most six. The last point says you can ask an AI what to check. Do not give the AI the key.",
-                                                                     "es":  "Si falla el inicio de sesión, la ventana muestra comprobaciones que encajan, como máximo seis. El último punto dice que puedes preguntar a una IA qué comprobar. No le des la clave.",
-                                                                     "fr":  "Si la connexion échoue, la fenêtre montre des vérifications adaptées, six au plus. Le dernier point dit de demander à une IA ce qu’il faut vérifier. Ne lui donnez pas la clé.",
-                                                                     "pt":  "Se o início de sessão falhar, a janela mostra verificações adequadas, no máximo seis. O último ponto diz que você pode perguntar a uma IA o que verificar. Não dê a chave a ela.",
-                                                                     "it":  "Se l’accesso non riesce, la finestra mostra controlli adatti, al massimo sei. L’ultimo punto dice che puoi chiedere a un’IA cosa controllare. Non darle la chiave.",
-                                                                     "ru":  "Если вход не удался, окно показывает подходящие проверки, не больше шести. Последний пункт говорит, что можно спросить ИИ, что проверить. Ключ ИИ не давайте.",
-                                                                     "tr":  "Oturum açma başarısız olursa pencere uygun kontrolleri gösterir, en fazla altı. Son madde, neyi kontrol edeceğini bir yapay zekâya sorabileceğini söyler. Anahtarı ona verme.",
-                                                                     "pl":  "Gdy logowanie się nie uda, okno pokazuje pasujące sprawdzenia, najwyżej sześć. Ostatni punkt mówi, że możesz zapytać AI, co sprawdzić. Nie podawaj jej klucza.",
-                                                                     "ja":  "ログインに失敗すると、そのエラーに合う確認が最大6つ出ます。最後の項目は、何を確認すればよいか AI に聞いてよい、という案内です。キーは AI に渡さないでください。",
-                                                                     "zh":  "登录失败时，窗口会列出对应的检查项，最多六条。最后一条说明可以问 AI 该检查什么。不要把密钥给 AI。",
-                                                                     "ko":  "로그인이 실패하면 창에 그 오류에 맞는 확인 항목이 최대 여섯 개 나옵니다. 마지막 항목은 무엇을 확인하면 되는지 AI에게 물어봐도 된다는 안내입니다. 키는 AI에게 주지 마세요.",
-                                                                     "nl":  "Als het aanmelden mislukt, toont het venster passende controles, hoogstens zes. Het laatste punt zegt dat je een AI kunt vragen wat je moet controleren. Geef de AI de sleutel niet."
-                                                                 }
-                                                    }
-                                                ],
-                                      "added":  [
-
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  17714475
+    "size":  16873374
 }
