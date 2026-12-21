@@ -1,5 +1,5 @@
 {
-    "version":  "1.021",
+    "version":  "1.022",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,135 +10,629 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "BO3 Zombies – Unter „Account Name Colour“ wird jede Farbe in ihrem Farbton angezeigt. Die Aufsatzliste verwendet die aktuelle Auswahl. Bei „Entity Distance“ funktionieren Erhöhen, Verringern und Zurücksetzen getrennt.",
-                                                 "en":  "BO3 Zombies – “Account Name Colour” now shows each color in its own shade. The attachment list follows the current selection. “Entity Distance” has separate increase, decrease and reset actions.",
-                                                 "es":  "BO3 Zombis – «Account Name Colour» muestra cada color en su tono. La lista de accesorios sigue la selección actual. «Entity Distance» permite aumentar, reducir y restablecer la distancia por separado.",
-                                                 "fr":  "BO3 Zombies – « Account Name Colour » affiche chaque couleur dans sa teinte. La liste des accessoires suit la sélection. « Entity Distance » permet d’augmenter, de réduire ou de réinitialiser la distance séparément.",
-                                                 "pt":  "BO3 Zumbis – “Account Name Colour” mostra cada cor no seu tom. A lista de acessórios acompanha a seleção atual. “Entity Distance” tem ações separadas para aumentar, diminuir e redefinir a distância.",
-                                                 "it":  "BO3 Zombi – “Account Name Colour” mostra ogni colore nella sua tonalità. L’elenco degli accessori segue la selezione. “Entity Distance” offre comandi distinti per aumentare, ridurre e ripristinare la distanza.",
-                                                 "ru":  "BO3 Зомби — Названия цветов в «Account Name Colour» окрашены в соответствующий цвет. Список модулей учитывает текущий выбор. В «Entity Distance» разделены увеличение, уменьшение и сброс расстояния.",
-                                                 "tr":  "BO3 Zombiler – “Account Name Colour” renkleri kendi tonlarında gösterir. Eklenti listesi seçime göre güncellenir. “Entity Distance” için artırma, azaltma ve sıfırlama ayrıldı.",
-                                                 "pl":  "BO3 Zombie – „Account Name Colour” pokazuje nazwy kolorów w ich odcieniach. Lista dodatków uwzględnia bieżący wybór. W „Entity Distance” oddzielono zwiększanie, zmniejszanie i resetowanie odległości.",
-                                                 "ja":  "BO3 ゾンビ – 「Account Name Colour」の各色名を該当の色で表示します。アタッチメント一覧が現在の選択に対応し、「Entity Distance」の増加・減少・リセットを個別に操作できます。",
-                                                 "zh":  "BO3 僵尸模式 – “Account Name Colour”中的颜色名称按对应颜色显示。配件列表与当前选择同步。“Entity Distance”可分别增加、减小和重置距离。",
-                                                 "ko":  "BO3 좀비 – “Account Name Colour”의 색상 이름을 해당 색으로 표시합니다. 부착물 목록에 현재 선택을 반영합니다. “Entity Distance”의 증가, 감소, 초기화 동작을 분리했습니다.",
-                                                 "nl":  "BO3 Zombies – ‘Account Name Colour’ toont elke kleurnaam in de bijbehorende kleur. De lijst met accessoires volgt de selectie. ‘Entity Distance’ heeft aparte opties voor vergroten, verkleinen en herstellen."
+                                                 "de":  "Doppelte Menüeinträge in BO3 Zombies und Multiplayer entfernt. Beim Stilwechsel steht der Name jetzt unten links.",
+                                                 "en":  "Removed duplicate menu entries in BO3 Zombies and Multiplayer. The selected style name now appears at the bottom left.",
+                                                 "es":  "Se eliminaron las opciones duplicadas en BO3 Zombis y Multijugador. El nombre del estilo elegido ahora aparece abajo a la izquierda.",
+                                                 "fr":  "Les doublons ont été supprimés des menus Zombies et Multijoueur de BO3. Le nom du style choisi apparaît en bas à gauche.",
+                                                 "pt":  "Removemos as opções duplicadas dos menus de Zumbis e Multijogador do BO3. O nome do estilo escolhido aparece no canto inferior esquerdo.",
+                                                 "it":  "Rimosse le voci duplicate dai menu Zombi e Multigiocatore di BO3. Il nome dello stile scelto appare in basso a sinistra.",
+                                                 "ru":  "Убраны повторяющиеся пункты меню в режимах «Зомби» и «Сетевая игра» BO3. Название выбранного стиля теперь видно слева внизу.",
+                                                 "tr":  "BO3 Zombiler ve Çok Oyunculu menülerindeki yinelenen seçenekler kaldırıldı. Seçilen stilin adı artık sol altta görünüyor.",
+                                                 "pl":  "Usunięto powtarzające się opcje w menu Zombie i trybu wieloosobowego BO3. Nazwa wybranego stylu pojawia się w lewym dolnym rogu.",
+                                                 "ja":  "BO3のゾンビとマルチプレイヤーでメニュー項目の重複を解消しました。選んだスタイル名が左下に表示されます。",
+                                                 "zh":  "已移除 BO3 僵尸模式和多人模式菜单中的重复选项。所选样式的名称现在显示在左下角。",
+                                                 "ko":  "BO3 좀비와 멀티플레이어 메뉴에서 중복 항목을 제거했습니다. 선택한 스타일 이름이 왼쪽 하단에 표시됩니다.",
+                                                 "nl":  "Dubbele menuopties in BO3 Zombies en Multiplayer zijn verwijderd. De naam van de gekozen stijl verschijnt nu linksonder."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "BO3 Zombies und Multiplayer – Die Meldungen für „Style“ und „Toggle Style“ erscheinen unten links.",
-                                                 "en":  "BO3 Zombies and Multiplayer – “Style” and “Toggle Style” messages appear at the bottom left.",
-                                                 "es":  "BO3 Zombis y Multijugador – Los avisos de «Style» y «Toggle Style» aparecen abajo a la izquierda.",
-                                                 "fr":  "BO3 Zombies et Multijoueur – Les messages de « Style » et « Toggle Style » s’affichent en bas à gauche.",
-                                                 "pt":  "BO3 Zumbis e Multijogador – Os avisos de “Style” e “Toggle Style” aparecem no canto inferior esquerdo.",
-                                                 "it":  "BO3 Zombi e Multigiocatore – I messaggi di “Style” e “Toggle Style” appaiono in basso a sinistra.",
-                                                 "ru":  "BO3 Зомби и Мультиплеер — Уведомления «Style» и «Toggle Style» появляются внизу слева.",
-                                                 "tr":  "BO3 Zombiler ve Çok Oyunculu – “Style” ve “Toggle Style” bildirimleri sol altta gösterilir.",
-                                                 "pl":  "BO3 Zombie i tryb wieloosobowy – Komunikaty „Style” i „Toggle Style” pojawiają się w lewym dolnym rogu.",
-                                                 "ja":  "BO3 ゾンビ・マルチプレイヤー – 「Style」と「Toggle Style」の通知が左下に表示されます。",
-                                                 "zh":  "BO3 僵尸和多人模式 – “Style”和“Toggle Style”的提示显示在左下角。",
-                                                 "ko":  "BO3 좀비 및 멀티플레이어 – “Style”과 “Toggle Style” 알림이 왼쪽 아래에 표시됩니다.",
-                                                 "nl":  "BO3 Zombies en Multiplayer – Meldingen voor ‘Style’ en ‘Toggle Style’ verschijnen linksonder."
+                                                 "de":  "BO3 Zombies und Multiplayer zeigen Fortschritt und Zielmenge in der gewählten Menüsprache. Unvollständige Durchläufe werden gekennzeichnet.",
+                                                 "en":  "BO3 Zombies and Multiplayer show progress and targets in the selected menu language. Incomplete runs are flagged.",
+                                                 "es":  "BO3 Zombis y Multijugador muestran el progreso y el objetivo en el idioma del menú. Se indican los procesos incompletos.",
+                                                 "fr":  "Dans BO3 Zombies et Multijoueur, la progression et l’objectif s’affichent dans la langue du menu. Les opérations incomplètes sont signalées.",
+                                                 "pt":  "Zumbis e Multijogador do BO3 mostram o progresso e a meta no idioma do menu. Operações incompletas são sinalizadas.",
+                                                 "it":  "In BO3 Zombi e Multigiocatore, avanzamento e obiettivo appaiono nella lingua del menu. Le operazioni incomplete vengono segnalate.",
+                                                 "ru":  "В режимах «Зомби» и «Сетевая игра» BO3 прогресс и цель отображаются на языке меню. Незавершённые операции отмечаются отдельно.",
+                                                 "tr":  "BO3 Zombiler ve Çok Oyunculu modlarında ilerleme ve hedef menü dilinde gösterilir. Eksik işlemler belirtilir.",
+                                                 "pl":  "W trybach Zombie i wieloosobowym BO3 postęp i cel są wyświetlane w języku menu. Nieukończone operacje są oznaczone.",
+                                                 "ja":  "BO3のゾンビとマルチプレイヤーで進捗と目標がメニューの言語で表示されます。未完了の処理にはその旨が表示されます。",
+                                                 "zh":  "BO3 僵尸模式和多人模式会以菜单语言显示进度和目标，并标出未完成的操作。",
+                                                 "ko":  "BO3 좀비와 멀티플레이어에서 진행 상황과 목표가 메뉴 언어로 표시됩니다. 완료되지 않은 작업은 별도로 표시됩니다.",
+                                                 "nl":  "BO3 Zombies en Multiplayer tonen de voortgang en het doel in de gekozen menutaal. Onvoltooide acties worden gemarkeerd."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "BO3 Multiplayer – „BlackJack Contracts“ verwendet den eingegebenen Zielstand für den ausgewählten Spieler und prüft den Zähler nach dem Speichern. Clantag-Farben behalten die Spielerauswahl bei. Mehrere Menüaufrufe und die Zuordnung von „Season Vet“ und „Modded Medals“ wurden korrigiert.",
-                                                 "en":  "BO3 Multiplayer – “BlackJack Contracts” uses the target total for the selected player and checks the count after saving. Clan tag colors retain the player selection. Several menu actions and player selection for “Season Vet” and “Modded Medals” were corrected.",
-                                                 "es":  "BO3 Multijugador – «BlackJack Contracts» usa el total objetivo del jugador elegido y comprueba el contador tras guardar. Los colores del clan conservan el jugador elegido. Se corrigieron varias acciones y la selección de jugador en «Season Vet» y «Modded Medals».",
-                                                 "fr":  "BO3 Multijoueur – « BlackJack Contracts » utilise le total visé pour le joueur choisi et vérifie le compteur après sauvegarde. Les couleurs de clan conservent le joueur choisi. Plusieurs actions et la sélection du joueur dans « Season Vet » et « Modded Medals » ont été corrigées.",
-                                                 "pt":  "BO3 Multijogador – “BlackJack Contracts” usa o total desejado para o jogador selecionado e confere o contador após salvar. As cores da tag do clã mantêm a seleção do jogador. Corrigimos várias ações e a seleção em “Season Vet” e “Modded Medals”.",
-                                                 "it":  "BO3 Multigiocatore – “BlackJack Contracts” usa il totale desiderato per il giocatore scelto e verifica il contatore dopo il salvataggio. I colori della tag del clan mantengono il giocatore scelto. Corrette varie azioni e la selezione in “Season Vet” e “Modded Medals”.",
-                                                 "ru":  "BO3 Мультиплеер — «BlackJack Contracts» использует целевое количество для выбранного игрока и проверяет счётчик после сохранения. При выборе цвета клановой метки игрок сохраняется. Исправлены несколько действий и выбор игрока в «Season Vet» и «Modded Medals».",
-                                                 "tr":  "BO3 Çok Oyunculu – “BlackJack Contracts” seçilen oyuncu için hedef toplamı kullanır ve kayıttan sonra sayacı kontrol eder. Klan etiketi renklerinde oyuncu seçimi korunur. Bazı menü işlemleri ile “Season Vet” ve “Modded Medals” için oyuncu seçimi düzeltildi.",
-                                                 "pl":  "BO3 Tryb wieloosobowy – „BlackJack Contracts” używa docelowej liczby dla wybranego gracza i sprawdza licznik po zapisie. Wybór koloru tagu klanu zachowuje gracza. Poprawiono kilka akcji i wybór gracza w „Season Vet” i „Modded Medals”.",
-                                                 "ja":  "BO3 マルチプレイヤー – 「BlackJack Contracts」は選択したプレイヤーの目標総数を使い、保存後に件数を確認します。クランタグの色を選ぶ際にプレイヤーの選択を維持します。複数のメニュー操作と「Season Vet」「Modded Medals」の対象選択を修正しました。",
-                                                 "zh":  "BO3 多人模式 – “BlackJack Contracts”使用所选玩家的目标总数，并在保存后检查计数。选择战队标签颜色时保留所选玩家。修正了多项菜单操作以及“Season Vet”和“Modded Medals”的玩家选择。",
-                                                 "ko":  "BO3 멀티플레이어 – “BlackJack Contracts”는 선택한 플레이어의 목표 총량을 사용하고 저장 후 수량을 확인합니다. 클랜 태그 색상을 선택할 때 플레이어 선택이 유지됩니다. 여러 메뉴 동작과 “Season Vet”, “Modded Medals”의 대상 선택을 수정했습니다.",
-                                                 "nl":  "BO3 Multiplayer – ‘BlackJack Contracts’ gebruikt het gewenste totaal voor de gekozen speler en controleert de teller na het opslaan. Bij het kiezen van clantagkleuren blijft de speler geselecteerd. Diverse menuacties en de spelerkeuze voor ‘Season Vet’ en ‘Modded Medals’ zijn gecorrigeerd."
+                                                 "de":  "BO3 Multiplayer verwendet für Platinum dieselbe Liste wie für die PS4- und PS5-Erfolge. Die kombinierte Waffenliste enthält die drei Spezialwaffen. Die letzte gültige Tabellenzeile wird mitgezählt.",
+                                                 "en":  "BO3 Multiplayer now uses the same list for Platinum and PS4/PS5 achievements. The combined weapon list includes all three special weapons. The last valid table row is counted.",
+                                                 "es":  "En BO3 Multijugador, Platino utiliza la misma lista que los logros de PS4 y PS5. La lista combinada incluye las tres armas especiales. Se cuenta la última fila válida.",
+                                                 "fr":  "Dans BO3 Multijoueur, Platine utilise la même liste que les succès PS4 et PS5. La liste combinée inclut les trois armes spéciales. La dernière ligne valide est prise en compte.",
+                                                 "pt":  "No Multijogador do BO3, Platina usa a mesma lista das conquistas de PS4 e PS5. A lista combinada inclui as três armas especiais. A última linha válida é contada.",
+                                                 "it":  "Nel Multigiocatore di BO3, Platino usa la stessa lista degli obiettivi PS4 e PS5. La lista combinata include le tre armi speciali. Viene conteggiata l’ultima riga valida.",
+                                                 "ru":  "В сетевом режиме BO3 для платины и достижений PS4 и PS5 используется один список. В общий список включены три специальных оружия. Последняя корректная строка учитывается.",
+                                                 "tr":  "BO3 Çok Oyunculu modunda Platin ve PS4/PS5 başarımları aynı listeyi kullanıyor. Birleşik listede üç özel silah da bulunuyor. Son geçerli satır sayılıyor.",
+                                                 "pl":  "W trybie wieloosobowym BO3 platyna korzysta z tej samej listy co osiągnięcia PS4 i PS5. Połączona lista zawiera trzy bronie specjalne. Ostatni poprawny wiersz jest uwzględniany.",
+                                                 "ja":  "BO3マルチプレイヤーでプラチナとPS4・PS5の実績リストを統一しました。統合リストには特殊武器3種を含め、有効な最終行も集計します。",
+                                                 "zh":  "BO3 多人模式的白金和 PS4、PS5 成就现共用一份列表。合并列表包含三种特殊武器，并会计入最后一条有效记录。",
+                                                 "ko":  "BO3 멀티플레이어에서 플래티넘과 PS4 및 PS5 도전 과제 목록을 통일했습니다. 통합 목록에 특수 무기 3종을 포함하고 마지막 유효 행도 집계합니다.",
+                                                 "nl":  "BO3 Multiplayer gebruikt dezelfde lijst voor Platinum en PS4- en PS5-prestaties. De gecombineerde lijst bevat alle drie de speciale wapens. De laatste geldige rij telt mee."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "BO3 Zombies und Multiplayer – Alle 14 Designfarben haben eine farbige Vorschau. Zombies bietet zehn Namensfarben und 200 farbige Clantag-Vorlagen. Die Farbnamen der Multiplayer-Clantags wurden angeglichen.",
-                                                 "en":  "BO3 Zombies and Multiplayer – All 14 theme colors have a color preview. Zombies offers ten name colors and 200 colored clan tag presets. Multiplayer clan tag color names now match those in Zombies.",
-                                                 "es":  "BO3 Zombis y Multijugador – Los 14 colores de diseño tienen vista previa. Zombis ofrece diez colores de nombre y 200 etiquetas de clan de colores predefinidas. Los nombres de los colores de las etiquetas se han unificado en ambos modos.",
-                                                 "fr":  "BO3 Zombies et Multijoueur – Les 14 couleurs du thème ont un aperçu. Zombies propose dix couleurs de nom et 200 tags de clan colorés prédéfinis. Les noms des couleurs des tags sont harmonisés dans les deux modes.",
-                                                 "pt":  "BO3 Zumbis e Multijogador – As 14 cores do tema têm prévia. Zumbis oferece dez cores de nome e 200 tags de clã coloridas predefinidas. Os nomes das cores das tags foram padronizados nos dois modos.",
-                                                 "it":  "BO3 Zombi e Multigiocatore – Tutti i 14 colori del tema hanno un’anteprima. Zombi offre dieci colori per il nome e 200 tag clan colorati predefiniti. I nomi dei colori dei tag sono uniformi nelle due modalità.",
-                                                 "ru":  "BO3 Зомби и сетевая игра – Добавлен предпросмотр всех 14 цветов оформления. В режиме «Зомби» доступны десять цветов имени и 200 готовых цветных тегов клана. Названия цветов тегов совпадают в обоих режимах.",
-                                                 "tr":  "BO3 Zombiler ve Çok Oyunculu – 14 tema renginin tamamı önizlenebilir. Zombiler modunda on isim rengi ve 200 hazır renkli klan etiketi var. Klan etiketi renk adları iki modda da aynı.",
-                                                 "pl":  "BO3 Zombie i tryb wieloosobowy – Dodano podgląd wszystkich 14 kolorów motywu. W Zombie dostępnych jest dziesięć kolorów nazwy i 200 gotowych kolorowych tagów klanu. Ujednolicono nazwy kolorów tagów w obu trybach.",
-                                                 "ja":  "BO3 ゾンビとマルチプレイヤー – テーマカラー全14色をプレビューできます。ゾンビでは名前の色10色とカラークランタグのプリセット200種類を選べます。両モードでクランタグの色名を統一しました。",
-                                                 "zh":  "BO3 僵尸和多人模式 – 14 种主题色均可预览。僵尸模式提供 10 种名字颜色和 200 个彩色战队标签预设。两种模式的战队标签颜色名称已统一。",
-                                                 "ko":  "BO3 좀비와 멀티플레이어 – 테마 색상 14개를 모두 미리 볼 수 있습니다. 좀비 모드에서 이름 색상 10개와 컬러 클랜 태그 프리셋 200개를 선택할 수 있습니다. 두 모드의 클랜 태그 색상 이름을 통일했습니다.",
-                                                 "nl":  "BO3 Zombies en Multiplayer – Alle 14 themakleuren hebben een kleurvoorbeeld. Zombies biedt tien naamkleuren en 200 vooraf ingestelde gekleurde clantags. De kleurnamen voor clantags zijn in beide standen gelijk."
+                                                 "de":  "BO3 Zombies und Multiplayer verteilen die 98 Trophäen und Erfolge einschließlich Platinum auf rund 90 Sekunden pro Spieler.",
+                                                 "en":  "BO3 Zombies and Multiplayer now spread the 98 trophies and achievements, including Platinum, over about 90 seconds per player.",
+                                                 "es":  "En BO3 Zombis y Multijugador, los 98 trofeos y logros, incluido Platino, se reparten en unos 90 segundos por jugador.",
+                                                 "fr":  "Dans BO3 Zombies et Multijoueur, les 98 trophées et succès, dont Platine, sont répartis sur environ 90 secondes par joueur.",
+                                                 "pt":  "Em Zumbis e Multijogador do BO3, os 98 troféus e conquistas, incluindo Platina, são distribuídos ao longo de cerca de 90 segundos por jogador.",
+                                                 "it":  "In BO3 Zombi e Multigiocatore i 98 trofei e obiettivi, incluso Platino, sono distribuiti su circa 90 secondi per giocatore.",
+                                                 "ru":  "В режимах «Зомби» и «Сетевая игра» BO3 выдача 98 трофеев и достижений, включая платину, теперь занимает около 90 секунд на игрока.",
+                                                 "tr":  "BO3 Zombiler ve Çok Oyunculu modlarında Platin dahil 98 kupa ve başarım artık oyuncu başına yaklaşık 90 saniyeye yayılıyor.",
+                                                 "pl":  "W trybie Zombie i wieloosobowym BO3 przyznawanie 98 trofeów i osiągnięć, w tym platyny, trwa teraz około 90 sekund na gracza.",
+                                                 "ja":  "BO3のゾンビとマルチプレイヤーで、プラチナを含む98個のトロフィーと実績の処理をプレイヤーごとに約90秒かけて行うようにしました。",
+                                                 "zh":  "BO3 僵尸模式和多人模式中，包括白金在内的 98 项奖杯与成就现按每位玩家约 90 秒的节奏处理。",
+                                                 "ko":  "BO3 좀비와 멀티플레이어에서 플래티넘을 포함한 트로피와 도전 과제 98개를 플레이어당 약 90초에 걸쳐 처리합니다.",
+                                                 "nl":  "BO3 Zombies en Multiplayer spreiden de 98 trofeeën en prestaties, inclusief Platinum, over ongeveer 90 seconden per speler."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "BO3 Zombies und Multiplayer – Regler, Zahleneingaben, Ranggrenzen und Fortschrittsmeldungen wurden korrigiert. Kleinere Werte bei „Max Options“ bleiben beim Laden erhalten. Zombies verarbeitet Auswahllisten und Liquid-Restmengen korrekt. Multiplayer prüft die Spielerauswahl und verhindert doppelte Crypto-Vorgänge.",
-                                                 "en":  "BO3 Zombies and Multiplayer – Fixed sliders, number entry, rank limits and progress messages. Lower Max Options settings are retained on load. Zombies handles selection lists and remaining Liquid amounts correctly. Multiplayer checks the selected player and prevents overlapping Crypto actions.",
-                                                 "es":  "BO3 Zombis y Multijugador – Se corrigieron los controles deslizantes, la entrada numérica, los límites de rango y los avisos de progreso. Se conservan los valores bajos de Max Options al cargar. Zombis gestiona las listas y el saldo restante de Liquid. Multijugador comprueba el jugador elegido y evita operaciones de Crypto simultáneas.",
-                                                 "fr":  "BO3 Zombies et Multijoueur – Correction des curseurs, de la saisie des nombres, des limites de rang et des messages de progression. Les valeurs basses de Max Options sont conservées au chargement. Zombies gère les listes et les quantités restantes de Liquid. Le mode Multijoueur vérifie le joueur choisi et empêche les opérations Crypto simultanées.",
-                                                 "pt":  "BO3 Zumbis e Multijogador – Corrigimos os controles deslizantes, a entrada de números, os limites de nível e os avisos de progresso. Valores menores de Max Options são mantidos ao carregar. Zumbis trata as listas e o restante de Liquid. O Multijogador verifica o jogador selecionado e evita operações simultâneas de Crypto.",
-                                                 "it":  "BO3 Zombi e Multigiocatore – Corretti cursori, inserimento dei numeri, limiti di grado e messaggi di avanzamento. I valori bassi di Max Options restano al caricamento. Zombi gestisce gli elenchi e le quantità residue di Liquid. Il Multigiocatore verifica il giocatore scelto ed evita operazioni Crypto sovrapposte.",
-                                                 "ru":  "BO3 Зомби и сетевая игра – Исправлены ползунки, ввод чисел, границы рангов и сообщения о ходе операций. Низкие значения Max Options сохраняются при загрузке. В «Зомби» исправлена обработка списков и остатка Liquid. В сетевой игре проверяется выбранный игрок и исключён одновременный запуск нескольких операций Crypto.",
-                                                 "tr":  "BO3 Zombiler ve Çok Oyunculu – Kaydırıcılar, sayı girişi, rütbe sınırları ve ilerleme mesajları düzeltildi. Düşük Max Options değerleri yüklenirken korunur. Zombiler modunda listeler ve kalan Liquid miktarı düzeltildi. Çok Oyunculu modda seçilen oyuncu kontrol edilir ve eşzamanlı Crypto işlemleri engellenir.",
-                                                 "pl":  "BO3 Zombie i tryb wieloosobowy – Poprawiono suwaki, wprowadzanie liczb, limity rang i komunikaty postępu. Niższe wartości Max Options pozostają po wczytaniu. W Zombie poprawiono obsługę list i pozostałej ilości Liquid. Tryb wieloosobowy sprawdza wybranego gracza i zapobiega nakładaniu się operacji Crypto.",
-                                                 "ja":  "BO3 ゾンビとマルチプレイヤー – スライダー、数値入力、ランクの上限と下限、進捗表示を修正しました。Max Options の小さい値も読み込み時に維持されます。ゾンビでは選択リストと Liquid の端数処理を修正しました。マルチプレイヤーでは対象プレイヤーを確認し、Crypto の二重実行を防ぎます。",
-                                                 "zh":  "BO3 僵尸和多人模式 – 修复了滑块、数字输入、等级范围和进度提示。加载时保留较小的 Max Options 设置。僵尸模式修复了选项列表和 Liquid 余量处理。多人模式会检查所选玩家，防止同时重复执行 Crypto 操作。",
-                                                 "ko":  "BO3 좀비와 멀티플레이어 – 슬라이더, 숫자 입력, 랭크 범위와 진행 메시지를 수정했습니다. 불러올 때 Max Options의 낮은 설정값도 유지됩니다. 좀비 모드에서 선택 목록과 Liquid 잔량 처리를 수정했습니다. 멀티플레이어는 선택한 플레이어를 확인하고 Crypto 중복 실행을 방지합니다.",
-                                                 "nl":  "BO3 Zombies en Multiplayer – Schuifregelaars, getalinvoer, ranggrenzen en voortgangsmeldingen zijn gecorrigeerd. Lagere waarden voor Max Options blijven bij het laden behouden. Zombies verwerkt keuzelijsten en de resterende hoeveelheid Liquid correct. Multiplayer controleert de gekozen speler en voorkomt gelijktijdige Crypto-acties."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "BO3 Multiplayer – Die Zahleneingabe für BlackJack Contracts behält die Breite des Black Market. Der Zähler steigt einzeln bis zum Zielstand. Alle 100 Verträge und am Ziel wird der Stand angezeigt und gespeichert.",
-                                                 "en":  "BO3 Multiplayer – The BlackJack Contracts keypad now keeps the Black Market width. Contracts are counted one at a time up to the target total. Progress is displayed and saved every 100 contracts and at the target.",
-                                                 "es":  "BO3 Multijugador – El teclado de BlackJack Contracts mantiene el ancho del Mercado Negro. Los contratos se añaden de uno en uno hasta alcanzar el total indicado. El progreso se muestra y se guarda cada 100 contratos y al llegar al objetivo.",
-                                                 "fr":  "BO3 Multijoueur – Le pavé numérique de BlackJack Contracts conserve la largeur du marché noir. Les contrats s’ajoutent un par un jusqu’au total demandé. La progression est affichée et sauvegardée tous les 100 contrats et à la fin.",
-                                                 "pt":  "BO3 Multijogador – O teclado de BlackJack Contracts mantém a largura do Mercado Negro. Os contratos são adicionados um por vez até o total escolhido. O progresso é exibido e salvo a cada 100 contratos e ao atingir a meta.",
-                                                 "it":  "BO3 Multigiocatore – Il tastierino di BlackJack Contracts mantiene la larghezza del Mercato nero. I contratti vengono aggiunti uno alla volta fino al totale scelto. I progressi vengono mostrati e salvati ogni 100 contratti e al raggiungimento dell’obiettivo.",
-                                                 "ru":  "BO3 Сетевая игра – Цифровая клавиатура BlackJack Contracts сохраняет ширину чёрного рынка. Контракты добавляются по одному до указанного количества. Прогресс отображается и сохраняется каждые 100 контрактов и по достижении цели.",
-                                                 "tr":  "BO3 Çok Oyunculu – BlackJack Contracts tuş takımı Karaborsa menüsünün genişliğini korur. Sözleşmeler hedefe ulaşana kadar tek tek eklenir. İlerleme her 100 sözleşmede ve hedefe ulaşıldığında gösterilir ve kaydedilir.",
-                                                 "pl":  "BO3 Tryb wieloosobowy – Klawiatura BlackJack Contracts zachowuje szerokość czarnego rynku. Kontrakty są dodawane pojedynczo do wybranej liczby. Postęp jest wyświetlany i zapisywany co 100 kontraktów oraz po osiągnięciu celu.",
-                                                 "ja":  "BO3 マルチプレイヤー – BlackJack Contracts の数字入力画面でブラックマーケットの幅を維持します。目標数まで契約を1件ずつ追加し、100件ごとと目標到達時に進捗を表示して保存します。",
-                                                 "zh":  "BO3 多人模式 – BlackJack Contracts 数字键盘与黑市菜单保持相同宽度。合约逐个增加至目标总数，每增加 100 个合约及达到目标时显示并保存进度。",
-                                                 "ko":  "BO3 멀티플레이어 – BlackJack Contracts 숫자 키패드가 암시장 메뉴의 너비를 유지합니다. 목표 수량까지 계약이 하나씩 추가되며 100개마다, 그리고 목표에 도달하면 진행 상황을 표시하고 저장합니다.",
-                                                 "nl":  "BO3 Multiplayer – Het toetsenblok van BlackJack Contracts behoudt de breedte van de zwarte markt. Contracten worden één voor één toegevoegd tot het gekozen totaal. De voortgang wordt na elke 100 contracten en bij het bereiken van het doel getoond en opgeslagen."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "BO3 Multiplayer – Bei der Eingabe für BlackJack Contracts wird die geschätzte Vergabe von rund 600 Verträgen pro Minute angezeigt.",
-                                                 "en":  "BO3 Multiplayer – The BlackJack Contracts keypad now shows the estimated rate of about 600 contracts per minute.",
-                                                 "es":  "BO3 Multijugador – El teclado de BlackJack Contracts muestra el ritmo estimado de unos 600 contratos por minuto.",
-                                                 "fr":  "BO3 Multijoueur – Le pavé numérique de BlackJack Contracts indique le rythme estimé d’environ 600 contrats par minute.",
-                                                 "pt":  "BO3 Multijogador – O teclado de BlackJack Contracts mostra a taxa estimada de cerca de 600 contratos por minuto.",
-                                                 "it":  "BO3 Multigiocatore – Il tastierino di BlackJack Contracts indica il ritmo stimato di circa 600 contratti al minuto.",
-                                                 "ru":  "BO3 Сетевая игра – На экране ввода BlackJack Contracts теперь указана примерная скорость выдачи — около 600 контрактов в минуту.",
-                                                 "tr":  "BO3 Çok Oyunculu – BlackJack Contracts giriş ekranında dakikada yaklaşık 600 sözleşme verildiği gösteriliyor.",
-                                                 "pl":  "BO3 Tryb wieloosobowy – Ekran wprowadzania liczby BlackJack Contracts pokazuje szacowane tempo około 600 kontraktów na minutę.",
-                                                 "ja":  "BO3 マルチプレイヤー – BlackJack Contracts の入力画面に、1分あたり約600件という付与ペースの目安が表示されます。",
-                                                 "zh":  "BO3 多人模式 – BlackJack Contracts 输入界面现会显示预计发放速度，约为每分钟 600 个合约。",
-                                                 "ko":  "BO3 멀티플레이어 – BlackJack Contracts 입력 화면에 분당 약 600건의 예상 지급 속도가 표시됩니다.",
-                                                 "nl":  "BO3 Multiplayer – Het toetsenblok van BlackJack Contracts toont het geschatte tempo van ongeveer 600 contracten per minuut."
+                                                 "de":  "BO3 zeigt gleichzeitige Fortschritte in getrennten Zeilen. Bei MAGMAR Old School stehen sie links.",
+                                                 "en":  "BO3 now shows simultaneous progress in separate rows. MAGMAR Old School places them on the left.",
+                                                 "es":  "BO3 muestra los progresos simultáneos en líneas separadas. En MAGMAR Old School aparecen a la izquierda.",
+                                                 "fr":  "BO3 affiche les progressions simultanées sur des lignes distinctes, à gauche dans MAGMAR Old School.",
+                                                 "pt":  "O BO3 mostra o progresso de cada ação em uma linha separada. No MAGMAR Old School, as linhas ficam à esquerda.",
+                                                 "it":  "BO3 mostra gli avanzamenti simultanei su righe separate. In MAGMAR Old School appaiono a sinistra.",
+                                                 "ru":  "BO3 показывает прогресс одновременных действий в отдельных строках. В MAGMAR Old School они расположены слева.",
+                                                 "tr":  "BO3, eş zamanlı işlemlerin ilerlemesini ayrı satırlarda gösterir. MAGMAR Old School’da satırlar soldadır.",
+                                                 "pl":  "BO3 pokazuje postęp równoczesnych działań w osobnych wierszach. W MAGMAR Old School znajdują się one po lewej.",
+                                                 "ja":  "BO3で複数の進捗を別々の行に表示します。MAGMAR Old Schoolでは左側に表示されます。",
+                                                 "zh":  "BO3 会分行显示同时进行的任务进度。在 MAGMAR Old School 样式下，进度显示在左侧。",
+                                                 "ko":  "BO3에서 동시에 진행되는 작업의 진행 상황을 각각 다른 줄에 표시합니다. MAGMAR Old School에서는 왼쪽에 표시됩니다.",
+                                                 "nl":  "BO3 toont de voortgang van gelijktijdige acties op aparte regels. In MAGMAR Old School staan ze links."
                                              }
                                 }
                             ],
                   "added":  [
-
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3 Zombies und Multiplayer haben dieselben Hauptkategorien. Für die Menüs stehen Englisch, Deutsch, Spanisch und Französisch zur Wahl. Einige Meldungen bleiben auf Englisch.",
+                                                 "en":  "BO3 Zombies and Multiplayer now share the same main categories. Choose English, German, Spanish or French for menu labels. Some messages remain in English.",
+                                                 "es":  "BO3 Zombis y Multijugador tienen las mismas categorías principales. Puedes elegir inglés, alemán, español o francés para los menús. Algunos mensajes siguen en inglés.",
+                                                 "fr":  "Les menus Zombies et Multijoueur de BO3 ont les mêmes catégories principales. Les libellés sont disponibles en anglais, allemand, espagnol et français. Certains messages restent en anglais.",
+                                                 "pt":  "Os menus de Zumbis e Multijogador do BO3 agora têm as mesmas categorias principais. Escolha inglês, alemão, espanhol ou francês para os menus. Algumas mensagens continuam em inglês.",
+                                                 "it":  "I menu Zombi e Multigiocatore di BO3 hanno le stesse categorie principali. Puoi scegliere inglese, tedesco, spagnolo o francese. Alcuni messaggi restano in inglese.",
+                                                 "ru":  "Главные разделы меню в режимах «Зомби» и «Сетевая игра» BO3 теперь совпадают. Для меню доступны английский, немецкий, испанский и французский языки. Часть сообщений остаётся на английском.",
+                                                 "tr":  "BO3 Zombiler ve Çok Oyunculu menülerinin ana kategorileri artık aynı. Menüler için İngilizce, Almanca, İspanyolca veya Fransızca seçebilirsiniz. Bazı mesajlar İngilizce kalır.",
+                                                 "pl":  "Menu Zombie i trybu wieloosobowego BO3 mają teraz te same główne kategorie. Dostępne języki menu to angielski, niemiecki, hiszpański i francuski. Niektóre komunikaty pozostają po angielsku.",
+                                                 "ja":  "BO3のゾンビとマルチプレイヤーでメニューの主要カテゴリを統一しました。表示言語は英語、ドイツ語、スペイン語、フランス語から選べます。一部のメッセージは英語のままです。",
+                                                 "zh":  "BO3 僵尸模式和多人模式的菜单主分类现已统一。菜单可选择英语、德语、西班牙语或法语，部分提示仍以英语显示。",
+                                                 "ko":  "BO3 좀비와 멀티플레이어의 메뉴 주요 분류를 통일했습니다. 메뉴 언어는 영어, 독일어, 스페인어, 프랑스어 중에서 선택할 수 있습니다. 일부 메시지는 영어로 표시됩니다.",
+                                                 "nl":  "BO3 Zombies en Multiplayer hebben nu dezelfde hoofdcategorieën. Kies Engels, Duits, Spaans of Frans voor de menu’s. Sommige meldingen blijven in het Engels."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Die Zahleneingabe ist größer. Fortschritt und Meldungen lassen sich auf Englisch, Deutsch, Französisch und Spanisch anzeigen.",
+                                                 "en":  "The number pad is larger. Progress and messages are available in English, German, French and Spanish.",
+                                                 "es":  "El teclado numérico es más grande. El progreso y los avisos están disponibles en inglés, alemán, francés y español.",
+                                                 "fr":  "Le pavé numérique est agrandi. La progression et les messages sont disponibles en anglais, allemand, français et espagnol.",
+                                                 "pt":  "O teclado numérico ficou maior. O progresso e os avisos estão disponíveis em inglês, alemão, francês e espanhol.",
+                                                 "it":  "Il tastierino numerico è più grande. Avanzamento e messaggi sono disponibili in inglese, tedesco, francese e spagnolo.",
+                                                 "ru":  "Цифровая клавиатура стала крупнее. Прогресс и сообщения доступны на английском, немецком, французском и испанском языках.",
+                                                 "tr":  "Sayı tuşları büyütüldü. İlerleme ve mesajlar İngilizce, Almanca, Fransızca ve İspanyolca görüntülenebilir.",
+                                                 "pl":  "Powiększono klawiaturę numeryczną. Postęp i komunikaty są dostępne po angielsku, niemiecku, francusku i hiszpańsku.",
+                                                 "ja":  "数字入力欄を拡大しました。進捗とメッセージは英語、ドイツ語、フランス語、スペイン語に対応しています。",
+                                                 "zh":  "数字输入区已放大。进度和提示支持英语、德语、法语和西班牙语。",
+                                                 "ko":  "숫자 입력창을 확대했습니다. 진행 상황과 메시지는 영어, 독일어, 프랑스어, 스페인어로 표시됩니다.",
+                                                 "nl":  "Het numerieke toetsenblok is groter. Voortgang en meldingen zijn beschikbaar in het Engels, Duits, Frans en Spaans."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Mit „Saison rueckgaengig“ kannst du deine eigenen Season-Vet-Änderungen in derselben Sitzung zurücknehmen, sofern die gesicherten Daten noch passen.",
+                                                 "en":  "Undo Season Vet restores your own previous values in the same session if the saved data still matches.",
+                                                 "es":  "Deshacer veterano restaura tus valores anteriores en la misma sesión si los datos guardados aún coinciden.",
+                                                 "fr":  "Annuler vétéran restaure tes valeurs précédentes dans la même session si les données sauvegardées correspondent toujours.",
+                                                 "pt":  "Desfazer veterano restaura seus valores anteriores na mesma sessão se os dados salvos ainda corresponderem.",
+                                                 "it":  "Annulla veterano ripristina i tuoi valori precedenti nella stessa sessione se i dati salvati corrispondono ancora.",
+                                                 "ru":  "Отмена Season Vet восстанавливает ваши прежние значения в том же сеансе, если сохранённые данные всё ещё соответствуют текущим.",
+                                                 "tr":  "Season Vet işlemini geri alma seçeneği, kayıtlı veriler hâlâ eşleşiyorsa aynı oturumdaki eski değerlerinizi geri yükler.",
+                                                 "pl":  "Cofnięcie Season Vet przywraca Twoje poprzednie wartości w tej samej sesji, jeśli zapisane dane wciąż pasują.",
+                                                 "ja":  "Season Vetの取り消しでは、保存データがまだ一致する場合に限り、同じセッション内で自分の元の値を復元できます。",
+                                                 "zh":  "若保存的数据仍然匹配，可在同一会话中撤销自己的 Season Vet 更改，恢复之前的数值。",
+                                                 "ko":  "저장된 데이터가 일치하면 같은 세션에서 자신의 Season Vet 변경을 취소하고 이전 값으로 복원할 수 있습니다.",
+                                                 "nl":  "Met Undo Season Vet herstel je je eigen eerdere waarden in dezelfde sessie als de opgeslagen gegevens nog overeenkomen."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Statistik-Seite (BO2): Importierte Stats-Codes kannst du jetzt speichern, in der Liste direkt umbenennen und per Klick wieder laden. Ein neues Feld nimmt einen eingefügten Code direkt an, und ein Knopf löscht alle gespeicherten Codes.",
+                                                 "en":  "Statistics page (BO2): you can now save imported stat codes, rename them directly in the list and reload them with one click. A new field takes a pasted code directly, and a button clears all saved codes.",
+                                                 "es":  "Página de estadísticas (BO2): ahora puedes guardar los códigos de estadísticas importados, renombrarlos directamente en la lista y volver a cargarlos con un clic. Un nuevo campo acepta un código pegado y un botón borra todos los códigos guardados.",
+                                                 "fr":  "Page Statistiques (BO2) : vous pouvez désormais enregistrer les codes de stats importés, les renommer directement dans la liste et les recharger d\u0027un clic. Un nouveau champ accepte un code collé, et un bouton efface tous les codes enregistrés.",
+                                                 "pt":  "Página de estatísticas (BO2): agora você pode salvar os códigos de estatísticas importados, renomeá-los diretamente na lista e recarregá-los com um clique. Um novo campo aceita um código colado e um botão apaga todos os códigos salvos.",
+                                                 "it":  "Pagina Statistiche (BO2): ora puoi salvare i codici di statistiche importati, rinominarli direttamente nella lista e ricaricarli con un clic. Un nuovo campo accetta un codice incollato e un pulsante cancella tutti i codici salvati.",
+                                                 "ru":  "Страница статистики (BO2): теперь можно сохранять импортированные коды статистики, переименовывать их прямо в списке и загружать снова одним нажатием. Новое поле принимает вставленный код, а кнопка удаляет все сохранённые коды.",
+                                                 "tr":  "İstatistik sayfası (BO2): içe aktarılan istatistik kodlarını artık kaydedebilir, listede doğrudan yeniden adlandırabilir ve tek tıkla yeniden yükleyebilirsin. Yeni bir alan yapıştırılan kodu doğrudan alır, bir düğme ise tüm kayıtlı kodları siler.",
+                                                 "pl":  "Strona statystyk (BO2): możesz teraz zapisywać zaimportowane kody statystyk, zmieniać ich nazwy bezpośrednio na liście i wczytywać je ponownie jednym kliknięciem. Nowe pole przyjmuje wklejony kod, a przycisk usuwa wszystkie zapisane kody.",
+                                                 "ja":  "統計ページ（BO2）：インポートした統計コードを保存し、リスト内で直接名前を変更して、ワンクリックで再読み込みできるようになりました。新しい入力欄に貼り付けたコードをそのまま読み込め、ボタンで保存済みのコードをすべて削除できます。",
+                                                 "zh":  "统计页面（BO2）：现在可以保存导入的统计代码，在列表中直接重命名，并一键重新加载。新的输入框可直接接受粘贴的代码，一个按钮可清除所有已保存的代码。",
+                                                 "ko":  "통계 페이지(BO2): 이제 가져온 통계 코드를 저장하고 목록에서 바로 이름을 변경하며 클릭 한 번으로 다시 불러올 수 있습니다. 새 입력창에 붙여넣은 코드를 바로 불러오고, 버튼으로 저장된 코드를 모두 삭제할 수 있습니다.",
+                                                 "nl":  "Statistiekenpagina (BO2): je kunt geïmporteerde stat-codes nu opslaan, direct in de lijst hernoemen en met één klik opnieuw laden. Een nieuw veld neemt een geplakte code direct over, en een knop wist alle opgeslagen codes."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Dark Matter \u0026 Max Weapons führt beide Einzelaktionen nacheinander aus. Die 512 Waffenaufgaben bleiben separat verfügbar.",
+                                                 "en":  "Dark Matter \u0026 Max Weapons runs both actions in sequence. The 512 weapon challenges remain available separately.",
+                                                 "es":  "Dark Matter \u0026 Max Weapons ejecuta las dos acciones una tras otra. Los 512 desafíos de armas siguen disponibles por separado.",
+                                                 "fr":  "Dark Matter \u0026 Max Weapons enchaîne les deux actions. Les 512 défis d’armes restent disponibles séparément.",
+                                                 "pt":  "Dark Matter \u0026 Max Weapons executa as duas ações em sequência. Os 512 desafios de armas continuam disponíveis separadamente.",
+                                                 "it":  "Dark Matter \u0026 Max Weapons esegue le due azioni in sequenza. Le 512 sfide delle armi restano disponibili separatamente.",
+                                                 "ru":  "Dark Matter \u0026 Max Weapons выполняет два действия по очереди. Все 512 испытаний оружия по-прежнему доступны отдельно.",
+                                                 "tr":  "Dark Matter \u0026 Max Weapons iki işlemi sırayla çalıştırır. 512 silah görevi ayrı olarak da kullanılabilir.",
+                                                 "pl":  "Dark Matter \u0026 Max Weapons wykonuje obie czynności kolejno. 512 wyzwań broni jest nadal dostępnych osobno.",
+                                                 "ja":  "Dark Matter \u0026 Max Weaponsは2つの操作を順番に実行します。512の武器チャレンジは引き続き個別メニューから利用できます。",
+                                                 "zh":  "Dark Matter \u0026 Max Weapons 会依次执行两项操作。512 项武器挑战仍可单独选择。",
+                                                 "ko":  "Dark Matter \u0026 Max Weapons는 두 작업을 순서대로 실행합니다. 무기 도전 과제 512개는 별도로 선택할 수 있습니다.",
+                                                 "nl":  "Dark Matter \u0026 Max Weapons voert beide acties na elkaar uit. De 512 wapenuitdagingen blijven apart beschikbaar."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Die BO3-Menüs für Zombies und Multiplayer unterstützen jetzt auch Türkisch, Niederländisch, Portugiesisch und Italienisch.",
+                                                 "en":  "The BO3 Zombies and Multiplayer menus now also support Turkish, Dutch, Portuguese and Italian.",
+                                                 "es":  "Los menús de Zombis y Multijugador de BO3 ahora también están disponibles en turco, neerlandés, portugués e italiano.",
+                                                 "fr":  "Les menus Zombies et Multijoueur de BO3 sont désormais aussi disponibles en turc, néerlandais, portugais et italien.",
+                                                 "pt":  "Os menus de Zumbis e Multijogador de BO3 agora também estão disponíveis em turco, holandês, português e italiano.",
+                                                 "it":  "I menu Zombi e Multigiocatore di BO3 ora sono disponibili anche in turco, olandese, portoghese e italiano.",
+                                                 "ru":  "Меню BO3 для зомби и сетевой игры теперь также доступны на турецком, нидерландском, португальском и итальянском языках.",
+                                                 "tr":  "BO3 Zombi ve Çok Oyunculu menüleri artık Türkçe, Felemenkçe, Portekizce ve İtalyancayı da destekliyor.",
+                                                 "pl":  "Menu trybów Zombie i wieloosobowego w BO3 są teraz dostępne również po turecku, niderlandzku, portugalsku i włosku.",
+                                                 "ja":  "BO3のゾンビとマルチプレイヤーのメニューにトルコ語、オランダ語、ポルトガル語、イタリア語を追加しました。",
+                                                 "zh":  "BO3 僵尸和多人模式菜单新增土耳其语、荷兰语、葡萄牙语和意大利语。",
+                                                 "ko":  "BO3 좀비와 멀티플레이어 메뉴에 터키어, 네덜란드어, 포르투갈어, 이탈리아어가 추가되었습니다.",
+                                                 "nl":  "De BO3-menu’s voor Zombies en Multiplayer zijn nu ook beschikbaar in het Turks, Nederlands, Portugees en Italiaans."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Beim Sprachwechsel in BO3 Zombies und Multiplayer werden auch aktive Fortschrittsanzeigen und Kurzmeldungen aktualisiert. Weitere Untermenüs, Eingabehilfen und Fehlertexte sind in allen acht Menüsprachen verfügbar.",
+                                                 "en":  "Switching languages in BO3 Zombies and Multiplayer now refreshes active progress indicators and short notifications. More submenus, input hints and error messages are available in all eight menu languages.",
+                                                 "es":  "Al cambiar el idioma en Zombis y Multijugador de BO3 se actualizan los indicadores de progreso y los avisos activos. Más submenús, ayudas y errores están disponibles en los ocho idiomas.",
+                                                 "fr":  "Dans les menus Zombies et Multijoueur de BO3, changer de langue actualise la progression et les notifications en cours. Davantage de sous-menus, d’aides et de messages d’erreur sont disponibles dans les huit langues.",
+                                                 "pt":  "Ao mudar o idioma em Zumbis e Multijogador de BO3, o progresso e os avisos ativos são atualizados. Mais submenus, dicas e mensagens de erro estão disponíveis nos oito idiomas.",
+                                                 "it":  "Cambiando lingua in Zombi e Multigiocatore di BO3 si aggiornano anche gli indicatori di avanzamento e gli avvisi attivi. Altri sottomenu, suggerimenti ed errori sono disponibili in tutte e otto le lingue.",
+                                                 "ru":  "При смене языка в режимах зомби и сетевой игры BO3 обновляются индикаторы прогресса и активные уведомления. На все восемь языков переведены дополнительные подменю, подсказки и сообщения об ошибках.",
+                                                 "tr":  "BO3 Zombi ve Çok Oyunculu menülerinde dil değişince ilerleme göstergeleri ve etkin bildirimler de güncellenir. Daha fazla alt menü, ipucu ve hata mesajı sekiz dilde sunulur.",
+                                                 "pl":  "Zmiana języka w trybach Zombie i wieloosobowym BO3 odświeża wskaźniki postępu i aktywne powiadomienia. Kolejne podmenu, wskazówki i komunikaty o błędach są dostępne w ośmiu językach.",
+                                                 "ja":  "BO3のゾンビとマルチプレイヤーで言語を切り替えると進捗表示と通知も更新されます。さらに多くのサブメニュー、操作ヒント、エラー表示が8言語に対応しました。",
+                                                 "zh":  "在 BO3 僵尸和多人模式中切换语言时，进度和当前通知也会更新。更多子菜单、操作提示和错误消息现已支持全部八种语言。",
+                                                 "ko":  "BO3 좀비와 멀티플레이어에서 언어를 바꾸면 진행 상황과 현재 알림도 갱신됩니다. 더 많은 하위 메뉴, 입력 도움말, 오류 메시지가 8개 언어로 제공됩니다.",
+                                                 "nl":  "Bij een taalwissel in BO3 Zombies en Multiplayer worden de voortgang en actieve meldingen bijgewerkt. Meer submenu’s, invoertips en foutmeldingen zijn beschikbaar in alle acht talen."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "In BO3 Zombies und Multiplayer erscheinen Fortschritt und Kurzmeldungen jetzt in einem gemeinsamen Verlauf mit bis zu sechs größeren Zeilen. Die neueste Meldung steht unten.",
+                                                 "en":  "BO3 Zombies and Multiplayer now show progress and notifications in one feed with up to six larger lines. New messages appear at the bottom.",
+                                                 "es":  "En Zombis y Multijugador de BO3, el progreso y los avisos comparten un historial de hasta seis líneas más grandes. Los mensajes nuevos aparecen abajo.",
+                                                 "fr":  "Dans Zombies et Multijoueur de BO3, la progression et les notifications partagent un historique de six lignes agrandies au maximum. Les nouveaux messages apparaissent en bas.",
+                                                 "pt":  "Em Zumbis e Multijogador de BO3, o progresso e os avisos aparecem juntos em até seis linhas maiores. As novas mensagens aparecem embaixo.",
+                                                 "it":  "In Zombi e Multigiocatore di BO3, progressi e notifiche condividono una cronologia di sei righe al massimo con testo più grande. I nuovi messaggi appaiono in basso.",
+                                                 "ru":  "В режимах зомби и сетевой игры BO3 прогресс и уведомления выводятся в общей ленте из шести строк с увеличенным шрифтом. Новые сообщения появляются внизу.",
+                                                 "tr":  "BO3 Zombi ve Çok Oyunculu modlarında ilerleme ve bildirimler artık daha büyük yazıyla en fazla altı satırda gösteriliyor. Yeni mesajlar altta görünür.",
+                                                 "pl":  "W trybach Zombie i wieloosobowym BO3 postępy i powiadomienia są teraz wyświetlane razem w maksymalnie sześciu wierszach większą czcionką. Nowe wiadomości pojawiają się na dole.",
+                                                 "ja":  "BO3のゾンビとマルチプレイヤーでは、進捗と通知が大きな文字で最大6行の履歴にまとめて表示されます。最新の通知は下に表示されます。",
+                                                 "zh":  "BO3 僵尸和多人模式的进度和通知现在以更大字体合并显示，最多六行。最新消息显示在底部。",
+                                                 "ko":  "BO3 좀비와 멀티플레이어에서 진행 상황과 알림을 더 큰 글씨로 최대 6줄까지 함께 표시합니다. 새 메시지는 아래에 표시됩니다.",
+                                                 "nl":  "In BO3 Zombies en Multiplayer staan voortgang en meldingen samen in maximaal zes regels met grotere letters. Nieuwe berichten verschijnen onderaan."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3 Multiplayer – Beide Munitionsmodi lassen sich wieder ein- und ausschalten. Fünf leere Statistikzeilen wurden entfernt. Die Clan-Tag-Titel folgen der Menüsprache.",
+                                                 "en":  "BO3 Multiplayer – Both ammo modes now switch on and off correctly. Five blank stats rows were removed. Clan tag titles follow the menu language.",
+                                                 "es":  "Multijugador de BO3 – Se corrigió la activación y desactivación de ambos modos de munición. Se eliminaron cinco filas vacías de estadísticas. Los títulos de las etiquetas de clan siguen el idioma del menú.",
+                                                 "fr":  "Multijoueur BO3 – Les deux modes de munitions s’activent et se désactivent correctement. Cinq lignes vides des statistiques ont été supprimées. Les titres des tags de clan suivent la langue du menu.",
+                                                 "pt":  "Multijogador de BO3 – Os dois modos de munição podem ser ativados e desativados corretamente. Cinco linhas vazias das estatísticas foram removidas. Os títulos das tags de clã seguem o idioma do menu.",
+                                                 "it":  "Multigiocatore BO3 – Entrambe le modalità munizioni si attivano e disattivano correttamente. Rimosse cinque righe vuote dalle statistiche. I titoli dei tag clan seguono la lingua del menu.",
+                                                 "ru":  "BO3, сетевая игра – Исправлено переключение обоих режимов боеприпасов. Убраны пять пустых строк в статистике. Заголовки меток клана отображаются на языке меню.",
+                                                 "tr":  "BO3 Çok Oyunculu – Her iki mühimmat modu da düzgün şekilde açılıp kapanıyor. İstatistiklerden beş boş satır kaldırıldı. Klan etiketi başlıkları menü diline göre değişiyor.",
+                                                 "pl":  "BO3, tryb wieloosobowy – Poprawiono włączanie i wyłączanie obu trybów amunicji. Usunięto pięć pustych wierszy statystyk. Nagłówki tagów klanowych zmieniają się wraz z językiem menu.",
+                                                 "ja":  "BO3 マルチプレイヤー – 2つの弾薬モードの切り替えを修正しました。統計の空白行を5行削除し、クランタグの見出しがメニューの言語に連動するようになりました。",
+                                                 "zh":  "BO3 多人模式 – 修复了两种弹药模式的开关问题。移除了统计菜单中的五个空行。战队标签标题随菜单语言切换。",
+                                                 "ko":  "BO3 멀티플레이어 – 두 가지 탄약 모드의 켜기와 끄기 문제를 수정했습니다. 통계에서 빈 줄 다섯 개를 제거했습니다. 클랜 태그 제목이 메뉴 언어에 따라 바뀝니다.",
+                                                 "nl":  "BO3 Multiplayer – Beide munitiemodi schakelen weer goed in en uit. Vijf lege regels zijn uit de statistieken verwijderd. De titels van clantags volgen de menutaal."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Im BO3-Multiplayer wurden die Menüpunkte „Statistikschutz aus“ und „Medien stehlen“ entfernt.",
+                                                 "en":  "Removed the Disable Stat Protection and Steal Media options from BO3 Multiplayer.",
+                                                 "es":  "Se eliminaron las opciones para desactivar la protección de estadísticas y robar contenido multimedia del multijugador de BO3.",
+                                                 "fr":  "Les options de désactivation de la protection des statistiques et de vol de médias ont été retirées du multijoueur de BO3.",
+                                                 "pt":  "As opções de desativar a proteção das estatísticas e roubar mídia foram removidas do multijogador de BO3.",
+                                                 "it":  "Dal multigiocatore di BO3 sono state rimosse le opzioni per disattivare la protezione delle statistiche e rubare contenuti multimediali.",
+                                                 "ru":  "Из сетевого режима BO3 удалены пункты отключения защиты статистики и кражи медиаматериалов.",
+                                                 "tr":  "BO3 Çok Oyunculu menüsünden istatistik korumasını kapatma ve medya çalma seçenekleri kaldırıldı.",
+                                                 "pl":  "Z menu trybu wieloosobowego BO3 usunięto opcje wyłączania ochrony statystyk i kradzieży multimediów.",
+                                                 "ja":  "BO3 マルチプレイヤーから「統計保護の無効化」と「メディアの盗用」を削除しました。",
+                                                 "zh":  "BO3 多人模式已移除“关闭统计保护”和“窃取媒体”选项。",
+                                                 "ko":  "BO3 멀티플레이어에서 통계 보호 해제와 미디어 도용 메뉴 항목을 삭제했습니다.",
+                                                 "nl":  "De opties om statistiekbeveiliging uit te schakelen en media te stelen zijn uit BO3 Multiplayer verwijderd."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3 Zombies – Fehlversuche beim Wespen-Spawn sind begrenzt. Der Festungsbau lässt sich abbrechen. Bleibt ein Ereignis beim Easter Egg in Shadows of Evil aus, gibt das Menü die Bedienung nach einer Wartezeit wieder frei.",
+                                                 "en":  "BO3 Zombies – Wasp spawn retries are limited. Fortress construction can be cancelled. The Shadows of Evil Easter egg now releases menu controls after a timeout if an event never occurs.",
+                                                 "es":  "Zombis de BO3 – Se limitan los reintentos de aparición de avispas. Se puede cancelar la construcción de la fortaleza. Si falta un evento del Easter egg en Shadows of Evil, el menú se desbloquea tras un tiempo de espera.",
+                                                 "fr":  "Zombies BO3 – Les tentatives d’apparition des guêpes sont limitées. La construction de la forteresse peut être annulée. Si un événement du secret de Shadows of Evil ne se produit pas, le menu se déverrouille après un délai.",
+                                                 "pt":  "Zumbis de BO3 – As tentativas de gerar vespas são limitadas. A construção da fortaleza pode ser cancelada. Se um evento do Easter egg de Shadows of Evil não ocorrer, o menu será liberado após um tempo de espera.",
+                                                 "it":  "Zombi BO3 – Tentativi di generazione delle vespe limitati. La costruzione della fortezza si può annullare. Se un evento dell’Easter egg di Shadows of Evil non si verifica, il menu si sblocca dopo un tempo di attesa.",
+                                                 "ru":  "Зомби BO3 – Количество попыток появления ос ограничено. Строительство крепости можно отменить. Если событие пасхалки в Shadows of Evil не происходит, меню разблокируется после ожидания.",
+                                                 "tr":  "BO3 Zombi – Yaban arısı oluşturma denemeleri sınırlandı. Kale yapımı iptal edilebilir. Shadows of Evil gizli görevinde bir olay gerçekleşmezse bekleme süresinin sonunda menü kilidi açılır.",
+                                                 "pl":  "BO3 Zombie – Ograniczono liczbę prób przywołania os. Budowę fortecy można anulować. Jeśli zdarzenie podczas Easter egga w Shadows of Evil nie nastąpi, menu odblokuje się po upływie limitu czasu.",
+                                                 "ja":  "BO3 ゾンビ – ハチの出現再試行に上限を設け、要塞の建設をキャンセルできるようにしました。Shadows of Evil のイースターエッグでイベントが発生しない場合、一定時間後にメニューの操作が可能になります。",
+                                                 "zh":  "BO3 僵尸模式 – 限制了生成黄蜂的重试次数，可以取消堡垒建造。若 Shadows of Evil 彩蛋事件未触发，等待超时后菜单将解锁。",
+                                                 "ko":  "BO3 좀비 – 말벌 생성 재시도 횟수를 제한했습니다. 요새 건설을 취소할 수 있습니다. Shadows of Evil 이스터 에그 이벤트가 발생하지 않으면 일정 시간 후 메뉴 잠금이 해제됩니다.",
+                                                 "nl":  "BO3 Zombies – Het aantal pogingen om wespen te laten verschijnen is beperkt. De bouw van de vesting kan worden afgebroken. Als een gebeurtenis bij het Easter egg in Shadows of Evil uitblijft, wordt het menu na een wachttijd ontgrendeld."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "BO3 – Der Meldungsverlauf hat sechs feste Zeilen. Zombie „Unlock All“ zählt auch bearbeitete Waffenzeilen. Krypto-Teilbeträge erscheinen im Multiplayer unten links.",
+                                                 "en":  "BO3 – The notification feed uses six fixed rows. Zombie Unlock All now counts processed weapon rows. Multiplayer Crypto increments appear at the bottom left.",
+                                                 "es":  "BO3 – El historial de avisos usa seis filas fijas. Desbloquear todo en Zombis cuenta también las filas de armas procesadas. Las cantidades parciales de Crypto aparecen abajo a la izquierda en multijugador.",
+                                                 "fr":  "BO3 – Les notifications utilisent six lignes fixes. Tout débloquer dans Zombies compte aussi les lignes d’armes traitées. Les montants partiels de Crypto apparaissent en bas à gauche en multijoueur.",
+                                                 "pt":  "BO3 – As notificações usam seis linhas fixas. Desbloquear tudo em Zumbis também conta as linhas de armas processadas. As parcelas de Crypto aparecem no canto inferior esquerdo no multijogador.",
+                                                 "it":  "BO3 – Le notifiche occupano sei righe fisse. Sblocca tutto in Zombi conta anche le righe delle armi elaborate. Gli importi parziali di Crypto appaiono in basso a sinistra in multigiocatore.",
+                                                 "ru":  "BO3 – Для уведомлений выделено шесть строк. В режиме зомби счётчик разблокировки учитывает обработанные строки оружия. В сетевой игре суммы Crypto за каждый шаг видны слева внизу.",
+                                                 "tr":  "BO3 – Bildirimler altı sabit satırda gösterilir. Zombi modunda Tümünün Kilidini Aç artık işlenen silah satırlarını da sayar. Çok oyunculu modda her Crypto artışı sol altta gösterilir.",
+                                                 "pl":  "BO3 – Powiadomienia zajmują sześć stałych wierszy. Odblokuj wszystko w Zombie uwzględnia też przetworzone wiersze broni. W trybie wieloosobowym przyrosty Crypto widać w lewym dolnym rogu.",
+                                                 "ja":  "BO3 – 通知は固定の6行に表示されます。ゾンビの全解除では処理した武器の行も数えます。マルチプレイヤーでは各回のCrypto増加分を左下に表示します。",
+                                                 "zh":  "BO3 – 通知改用六个固定行。僵尸模式的全部解锁也会统计已处理的武器行。多人模式每次增加的 Crypto 数量显示在左下角。",
+                                                 "ko":  "BO3 – 알림은 고정된 여섯 줄로 표시됩니다. 좀비 모드의 모두 잠금 해제는 처리된 무기 행도 집계합니다. 멀티플레이어의 Crypto 증가량은 왼쪽 아래에 표시됩니다.",
+                                                 "nl":  "BO3 – Meldingen hebben zes vaste regels. Alles ontgrendelen in Zombies telt ook verwerkte wapenregels. In Multiplayer staat elke Crypto-toename linksonder."
+                                             }
+                                }
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.022",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Doppelte Menüeinträge in BO3 Zombies und Multiplayer entfernt. Beim Stilwechsel steht der Name jetzt unten links.",
+                                                                     "en":  "Removed duplicate menu entries in BO3 Zombies and Multiplayer. The selected style name now appears at the bottom left.",
+                                                                     "es":  "Se eliminaron las opciones duplicadas en BO3 Zombis y Multijugador. El nombre del estilo elegido ahora aparece abajo a la izquierda.",
+                                                                     "fr":  "Les doublons ont été supprimés des menus Zombies et Multijoueur de BO3. Le nom du style choisi apparaît en bas à gauche.",
+                                                                     "pt":  "Removemos as opções duplicadas dos menus de Zumbis e Multijogador do BO3. O nome do estilo escolhido aparece no canto inferior esquerdo.",
+                                                                     "it":  "Rimosse le voci duplicate dai menu Zombi e Multigiocatore di BO3. Il nome dello stile scelto appare in basso a sinistra.",
+                                                                     "ru":  "Убраны повторяющиеся пункты меню в режимах «Зомби» и «Сетевая игра» BO3. Название выбранного стиля теперь видно слева внизу.",
+                                                                     "tr":  "BO3 Zombiler ve Çok Oyunculu menülerindeki yinelenen seçenekler kaldırıldı. Seçilen stilin adı artık sol altta görünüyor.",
+                                                                     "pl":  "Usunięto powtarzające się opcje w menu Zombie i trybu wieloosobowego BO3. Nazwa wybranego stylu pojawia się w lewym dolnym rogu.",
+                                                                     "ja":  "BO3のゾンビとマルチプレイヤーでメニュー項目の重複を解消しました。選んだスタイル名が左下に表示されます。",
+                                                                     "zh":  "已移除 BO3 僵尸模式和多人模式菜单中的重复选项。所选样式的名称现在显示在左下角。",
+                                                                     "ko":  "BO3 좀비와 멀티플레이어 메뉴에서 중복 항목을 제거했습니다. 선택한 스타일 이름이 왼쪽 하단에 표시됩니다.",
+                                                                     "nl":  "Dubbele menuopties in BO3 Zombies en Multiplayer zijn verwijderd. De naam van de gekozen stijl verschijnt nu linksonder."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 Zombies und Multiplayer zeigen Fortschritt und Zielmenge in der gewählten Menüsprache. Unvollständige Durchläufe werden gekennzeichnet.",
+                                                                     "en":  "BO3 Zombies and Multiplayer show progress and targets in the selected menu language. Incomplete runs are flagged.",
+                                                                     "es":  "BO3 Zombis y Multijugador muestran el progreso y el objetivo en el idioma del menú. Se indican los procesos incompletos.",
+                                                                     "fr":  "Dans BO3 Zombies et Multijoueur, la progression et l’objectif s’affichent dans la langue du menu. Les opérations incomplètes sont signalées.",
+                                                                     "pt":  "Zumbis e Multijogador do BO3 mostram o progresso e a meta no idioma do menu. Operações incompletas são sinalizadas.",
+                                                                     "it":  "In BO3 Zombi e Multigiocatore, avanzamento e obiettivo appaiono nella lingua del menu. Le operazioni incomplete vengono segnalate.",
+                                                                     "ru":  "В режимах «Зомби» и «Сетевая игра» BO3 прогресс и цель отображаются на языке меню. Незавершённые операции отмечаются отдельно.",
+                                                                     "tr":  "BO3 Zombiler ve Çok Oyunculu modlarında ilerleme ve hedef menü dilinde gösterilir. Eksik işlemler belirtilir.",
+                                                                     "pl":  "W trybach Zombie i wieloosobowym BO3 postęp i cel są wyświetlane w języku menu. Nieukończone operacje są oznaczone.",
+                                                                     "ja":  "BO3のゾンビとマルチプレイヤーで進捗と目標がメニューの言語で表示されます。未完了の処理にはその旨が表示されます。",
+                                                                     "zh":  "BO3 僵尸模式和多人模式会以菜单语言显示进度和目标，并标出未完成的操作。",
+                                                                     "ko":  "BO3 좀비와 멀티플레이어에서 진행 상황과 목표가 메뉴 언어로 표시됩니다. 완료되지 않은 작업은 별도로 표시됩니다.",
+                                                                     "nl":  "BO3 Zombies en Multiplayer tonen de voortgang en het doel in de gekozen menutaal. Onvoltooide acties worden gemarkeerd."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 Multiplayer verwendet für Platinum dieselbe Liste wie für die PS4- und PS5-Erfolge. Die kombinierte Waffenliste enthält die drei Spezialwaffen. Die letzte gültige Tabellenzeile wird mitgezählt.",
+                                                                     "en":  "BO3 Multiplayer now uses the same list for Platinum and PS4/PS5 achievements. The combined weapon list includes all three special weapons. The last valid table row is counted.",
+                                                                     "es":  "En BO3 Multijugador, Platino utiliza la misma lista que los logros de PS4 y PS5. La lista combinada incluye las tres armas especiales. Se cuenta la última fila válida.",
+                                                                     "fr":  "Dans BO3 Multijoueur, Platine utilise la même liste que les succès PS4 et PS5. La liste combinée inclut les trois armes spéciales. La dernière ligne valide est prise en compte.",
+                                                                     "pt":  "No Multijogador do BO3, Platina usa a mesma lista das conquistas de PS4 e PS5. A lista combinada inclui as três armas especiais. A última linha válida é contada.",
+                                                                     "it":  "Nel Multigiocatore di BO3, Platino usa la stessa lista degli obiettivi PS4 e PS5. La lista combinata include le tre armi speciali. Viene conteggiata l’ultima riga valida.",
+                                                                     "ru":  "В сетевом режиме BO3 для платины и достижений PS4 и PS5 используется один список. В общий список включены три специальных оружия. Последняя корректная строка учитывается.",
+                                                                     "tr":  "BO3 Çok Oyunculu modunda Platin ve PS4/PS5 başarımları aynı listeyi kullanıyor. Birleşik listede üç özel silah da bulunuyor. Son geçerli satır sayılıyor.",
+                                                                     "pl":  "W trybie wieloosobowym BO3 platyna korzysta z tej samej listy co osiągnięcia PS4 i PS5. Połączona lista zawiera trzy bronie specjalne. Ostatni poprawny wiersz jest uwzględniany.",
+                                                                     "ja":  "BO3マルチプレイヤーでプラチナとPS4・PS5の実績リストを統一しました。統合リストには特殊武器3種を含め、有効な最終行も集計します。",
+                                                                     "zh":  "BO3 多人模式的白金和 PS4、PS5 成就现共用一份列表。合并列表包含三种特殊武器，并会计入最后一条有效记录。",
+                                                                     "ko":  "BO3 멀티플레이어에서 플래티넘과 PS4 및 PS5 도전 과제 목록을 통일했습니다. 통합 목록에 특수 무기 3종을 포함하고 마지막 유효 행도 집계합니다.",
+                                                                     "nl":  "BO3 Multiplayer gebruikt dezelfde lijst voor Platinum en PS4- en PS5-prestaties. De gecombineerde lijst bevat alle drie de speciale wapens. De laatste geldige rij telt mee."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 Zombies und Multiplayer verteilen die 98 Trophäen und Erfolge einschließlich Platinum auf rund 90 Sekunden pro Spieler.",
+                                                                     "en":  "BO3 Zombies and Multiplayer now spread the 98 trophies and achievements, including Platinum, over about 90 seconds per player.",
+                                                                     "es":  "En BO3 Zombis y Multijugador, los 98 trofeos y logros, incluido Platino, se reparten en unos 90 segundos por jugador.",
+                                                                     "fr":  "Dans BO3 Zombies et Multijoueur, les 98 trophées et succès, dont Platine, sont répartis sur environ 90 secondes par joueur.",
+                                                                     "pt":  "Em Zumbis e Multijogador do BO3, os 98 troféus e conquistas, incluindo Platina, são distribuídos ao longo de cerca de 90 segundos por jogador.",
+                                                                     "it":  "In BO3 Zombi e Multigiocatore i 98 trofei e obiettivi, incluso Platino, sono distribuiti su circa 90 secondi per giocatore.",
+                                                                     "ru":  "В режимах «Зомби» и «Сетевая игра» BO3 выдача 98 трофеев и достижений, включая платину, теперь занимает около 90 секунд на игрока.",
+                                                                     "tr":  "BO3 Zombiler ve Çok Oyunculu modlarında Platin dahil 98 kupa ve başarım artık oyuncu başına yaklaşık 90 saniyeye yayılıyor.",
+                                                                     "pl":  "W trybie Zombie i wieloosobowym BO3 przyznawanie 98 trofeów i osiągnięć, w tym platyny, trwa teraz około 90 sekund na gracza.",
+                                                                     "ja":  "BO3のゾンビとマルチプレイヤーで、プラチナを含む98個のトロフィーと実績の処理をプレイヤーごとに約90秒かけて行うようにしました。",
+                                                                     "zh":  "BO3 僵尸模式和多人模式中，包括白金在内的 98 项奖杯与成就现按每位玩家约 90 秒的节奏处理。",
+                                                                     "ko":  "BO3 좀비와 멀티플레이어에서 플래티넘을 포함한 트로피와 도전 과제 98개를 플레이어당 약 90초에 걸쳐 처리합니다.",
+                                                                     "nl":  "BO3 Zombies en Multiplayer spreiden de 98 trofeeën en prestaties, inclusief Platinum, over ongeveer 90 seconden per speler."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 zeigt gleichzeitige Fortschritte in getrennten Zeilen. Bei MAGMAR Old School stehen sie links.",
+                                                                     "en":  "BO3 now shows simultaneous progress in separate rows. MAGMAR Old School places them on the left.",
+                                                                     "es":  "BO3 muestra los progresos simultáneos en líneas separadas. En MAGMAR Old School aparecen a la izquierda.",
+                                                                     "fr":  "BO3 affiche les progressions simultanées sur des lignes distinctes, à gauche dans MAGMAR Old School.",
+                                                                     "pt":  "O BO3 mostra o progresso de cada ação em uma linha separada. No MAGMAR Old School, as linhas ficam à esquerda.",
+                                                                     "it":  "BO3 mostra gli avanzamenti simultanei su righe separate. In MAGMAR Old School appaiono a sinistra.",
+                                                                     "ru":  "BO3 показывает прогресс одновременных действий в отдельных строках. В MAGMAR Old School они расположены слева.",
+                                                                     "tr":  "BO3, eş zamanlı işlemlerin ilerlemesini ayrı satırlarda gösterir. MAGMAR Old School’da satırlar soldadır.",
+                                                                     "pl":  "BO3 pokazuje postęp równoczesnych działań w osobnych wierszach. W MAGMAR Old School znajdują się one po lewej.",
+                                                                     "ja":  "BO3で複数の進捗を別々の行に表示します。MAGMAR Old Schoolでは左側に表示されます。",
+                                                                     "zh":  "BO3 会分行显示同时进行的任务进度。在 MAGMAR Old School 样式下，进度显示在左侧。",
+                                                                     "ko":  "BO3에서 동시에 진행되는 작업의 진행 상황을 각각 다른 줄에 표시합니다. MAGMAR Old School에서는 왼쪽에 표시됩니다.",
+                                                                     "nl":  "BO3 toont de voortgang van gelijktijdige acties op aparte regels. In MAGMAR Old School staan ze links."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 Zombies und Multiplayer haben dieselben Hauptkategorien. Für die Menüs stehen Englisch, Deutsch, Spanisch und Französisch zur Wahl. Einige Meldungen bleiben auf Englisch.",
+                                                                     "en":  "BO3 Zombies and Multiplayer now share the same main categories. Choose English, German, Spanish or French for menu labels. Some messages remain in English.",
+                                                                     "es":  "BO3 Zombis y Multijugador tienen las mismas categorías principales. Puedes elegir inglés, alemán, español o francés para los menús. Algunos mensajes siguen en inglés.",
+                                                                     "fr":  "Les menus Zombies et Multijoueur de BO3 ont les mêmes catégories principales. Les libellés sont disponibles en anglais, allemand, espagnol et français. Certains messages restent en anglais.",
+                                                                     "pt":  "Os menus de Zumbis e Multijogador do BO3 agora têm as mesmas categorias principais. Escolha inglês, alemão, espanhol ou francês para os menus. Algumas mensagens continuam em inglês.",
+                                                                     "it":  "I menu Zombi e Multigiocatore di BO3 hanno le stesse categorie principali. Puoi scegliere inglese, tedesco, spagnolo o francese. Alcuni messaggi restano in inglese.",
+                                                                     "ru":  "Главные разделы меню в режимах «Зомби» и «Сетевая игра» BO3 теперь совпадают. Для меню доступны английский, немецкий, испанский и французский языки. Часть сообщений остаётся на английском.",
+                                                                     "tr":  "BO3 Zombiler ve Çok Oyunculu menülerinin ana kategorileri artık aynı. Menüler için İngilizce, Almanca, İspanyolca veya Fransızca seçebilirsiniz. Bazı mesajlar İngilizce kalır.",
+                                                                     "pl":  "Menu Zombie i trybu wieloosobowego BO3 mają teraz te same główne kategorie. Dostępne języki menu to angielski, niemiecki, hiszpański i francuski. Niektóre komunikaty pozostają po angielsku.",
+                                                                     "ja":  "BO3のゾンビとマルチプレイヤーでメニューの主要カテゴリを統一しました。表示言語は英語、ドイツ語、スペイン語、フランス語から選べます。一部のメッセージは英語のままです。",
+                                                                     "zh":  "BO3 僵尸模式和多人模式的菜单主分类现已统一。菜单可选择英语、德语、西班牙语或法语，部分提示仍以英语显示。",
+                                                                     "ko":  "BO3 좀비와 멀티플레이어의 메뉴 주요 분류를 통일했습니다. 메뉴 언어는 영어, 독일어, 스페인어, 프랑스어 중에서 선택할 수 있습니다. 일부 메시지는 영어로 표시됩니다.",
+                                                                     "nl":  "BO3 Zombies en Multiplayer hebben nu dezelfde hoofdcategorieën. Kies Engels, Duits, Spaans of Frans voor de menu’s. Sommige meldingen blijven in het Engels."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Die Zahleneingabe ist größer. Fortschritt und Meldungen lassen sich auf Englisch, Deutsch, Französisch und Spanisch anzeigen.",
+                                                                     "en":  "The number pad is larger. Progress and messages are available in English, German, French and Spanish.",
+                                                                     "es":  "El teclado numérico es más grande. El progreso y los avisos están disponibles en inglés, alemán, francés y español.",
+                                                                     "fr":  "Le pavé numérique est agrandi. La progression et les messages sont disponibles en anglais, allemand, français et espagnol.",
+                                                                     "pt":  "O teclado numérico ficou maior. O progresso e os avisos estão disponíveis em inglês, alemão, francês e espanhol.",
+                                                                     "it":  "Il tastierino numerico è più grande. Avanzamento e messaggi sono disponibili in inglese, tedesco, francese e spagnolo.",
+                                                                     "ru":  "Цифровая клавиатура стала крупнее. Прогресс и сообщения доступны на английском, немецком, французском и испанском языках.",
+                                                                     "tr":  "Sayı tuşları büyütüldü. İlerleme ve mesajlar İngilizce, Almanca, Fransızca ve İspanyolca görüntülenebilir.",
+                                                                     "pl":  "Powiększono klawiaturę numeryczną. Postęp i komunikaty są dostępne po angielsku, niemiecku, francusku i hiszpańsku.",
+                                                                     "ja":  "数字入力欄を拡大しました。進捗とメッセージは英語、ドイツ語、フランス語、スペイン語に対応しています。",
+                                                                     "zh":  "数字输入区已放大。进度和提示支持英语、德语、法语和西班牙语。",
+                                                                     "ko":  "숫자 입력창을 확대했습니다. 진행 상황과 메시지는 영어, 독일어, 프랑스어, 스페인어로 표시됩니다.",
+                                                                     "nl":  "Het numerieke toetsenblok is groter. Voortgang en meldingen zijn beschikbaar in het Engels, Duits, Frans en Spaans."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Mit „Saison rueckgaengig“ kannst du deine eigenen Season-Vet-Änderungen in derselben Sitzung zurücknehmen, sofern die gesicherten Daten noch passen.",
+                                                                     "en":  "Undo Season Vet restores your own previous values in the same session if the saved data still matches.",
+                                                                     "es":  "Deshacer veterano restaura tus valores anteriores en la misma sesión si los datos guardados aún coinciden.",
+                                                                     "fr":  "Annuler vétéran restaure tes valeurs précédentes dans la même session si les données sauvegardées correspondent toujours.",
+                                                                     "pt":  "Desfazer veterano restaura seus valores anteriores na mesma sessão se os dados salvos ainda corresponderem.",
+                                                                     "it":  "Annulla veterano ripristina i tuoi valori precedenti nella stessa sessione se i dati salvati corrispondono ancora.",
+                                                                     "ru":  "Отмена Season Vet восстанавливает ваши прежние значения в том же сеансе, если сохранённые данные всё ещё соответствуют текущим.",
+                                                                     "tr":  "Season Vet işlemini geri alma seçeneği, kayıtlı veriler hâlâ eşleşiyorsa aynı oturumdaki eski değerlerinizi geri yükler.",
+                                                                     "pl":  "Cofnięcie Season Vet przywraca Twoje poprzednie wartości w tej samej sesji, jeśli zapisane dane wciąż pasują.",
+                                                                     "ja":  "Season Vetの取り消しでは、保存データがまだ一致する場合に限り、同じセッション内で自分の元の値を復元できます。",
+                                                                     "zh":  "若保存的数据仍然匹配，可在同一会话中撤销自己的 Season Vet 更改，恢复之前的数值。",
+                                                                     "ko":  "저장된 데이터가 일치하면 같은 세션에서 자신의 Season Vet 변경을 취소하고 이전 값으로 복원할 수 있습니다.",
+                                                                     "nl":  "Met Undo Season Vet herstel je je eigen eerdere waarden in dezelfde sessie als de opgeslagen gegevens nog overeenkomen."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Statistik-Seite (BO2): Importierte Stats-Codes kannst du jetzt speichern, in der Liste direkt umbenennen und per Klick wieder laden. Ein neues Feld nimmt einen eingefügten Code direkt an, und ein Knopf löscht alle gespeicherten Codes.",
+                                                                     "en":  "Statistics page (BO2): you can now save imported stat codes, rename them directly in the list and reload them with one click. A new field takes a pasted code directly, and a button clears all saved codes.",
+                                                                     "es":  "Página de estadísticas (BO2): ahora puedes guardar los códigos de estadísticas importados, renombrarlos directamente en la lista y volver a cargarlos con un clic. Un nuevo campo acepta un código pegado y un botón borra todos los códigos guardados.",
+                                                                     "fr":  "Page Statistiques (BO2) : vous pouvez désormais enregistrer les codes de stats importés, les renommer directement dans la liste et les recharger d\u0027un clic. Un nouveau champ accepte un code collé, et un bouton efface tous les codes enregistrés.",
+                                                                     "pt":  "Página de estatísticas (BO2): agora você pode salvar os códigos de estatísticas importados, renomeá-los diretamente na lista e recarregá-los com um clique. Um novo campo aceita um código colado e um botão apaga todos os códigos salvos.",
+                                                                     "it":  "Pagina Statistiche (BO2): ora puoi salvare i codici di statistiche importati, rinominarli direttamente nella lista e ricaricarli con un clic. Un nuovo campo accetta un codice incollato e un pulsante cancella tutti i codici salvati.",
+                                                                     "ru":  "Страница статистики (BO2): теперь можно сохранять импортированные коды статистики, переименовывать их прямо в списке и загружать снова одним нажатием. Новое поле принимает вставленный код, а кнопка удаляет все сохранённые коды.",
+                                                                     "tr":  "İstatistik sayfası (BO2): içe aktarılan istatistik kodlarını artık kaydedebilir, listede doğrudan yeniden adlandırabilir ve tek tıkla yeniden yükleyebilirsin. Yeni bir alan yapıştırılan kodu doğrudan alır, bir düğme ise tüm kayıtlı kodları siler.",
+                                                                     "pl":  "Strona statystyk (BO2): możesz teraz zapisywać zaimportowane kody statystyk, zmieniać ich nazwy bezpośrednio na liście i wczytywać je ponownie jednym kliknięciem. Nowe pole przyjmuje wklejony kod, a przycisk usuwa wszystkie zapisane kody.",
+                                                                     "ja":  "統計ページ（BO2）：インポートした統計コードを保存し、リスト内で直接名前を変更して、ワンクリックで再読み込みできるようになりました。新しい入力欄に貼り付けたコードをそのまま読み込め、ボタンで保存済みのコードをすべて削除できます。",
+                                                                     "zh":  "统计页面（BO2）：现在可以保存导入的统计代码，在列表中直接重命名，并一键重新加载。新的输入框可直接接受粘贴的代码，一个按钮可清除所有已保存的代码。",
+                                                                     "ko":  "통계 페이지(BO2): 이제 가져온 통계 코드를 저장하고 목록에서 바로 이름을 변경하며 클릭 한 번으로 다시 불러올 수 있습니다. 새 입력창에 붙여넣은 코드를 바로 불러오고, 버튼으로 저장된 코드를 모두 삭제할 수 있습니다.",
+                                                                     "nl":  "Statistiekenpagina (BO2): je kunt geïmporteerde stat-codes nu opslaan, direct in de lijst hernoemen en met één klik opnieuw laden. Een nieuw veld neemt een geplakte code direct over, en een knop wist alle opgeslagen codes."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Dark Matter \u0026 Max Weapons führt beide Einzelaktionen nacheinander aus. Die 512 Waffenaufgaben bleiben separat verfügbar.",
+                                                                     "en":  "Dark Matter \u0026 Max Weapons runs both actions in sequence. The 512 weapon challenges remain available separately.",
+                                                                     "es":  "Dark Matter \u0026 Max Weapons ejecuta las dos acciones una tras otra. Los 512 desafíos de armas siguen disponibles por separado.",
+                                                                     "fr":  "Dark Matter \u0026 Max Weapons enchaîne les deux actions. Les 512 défis d’armes restent disponibles séparément.",
+                                                                     "pt":  "Dark Matter \u0026 Max Weapons executa as duas ações em sequência. Os 512 desafios de armas continuam disponíveis separadamente.",
+                                                                     "it":  "Dark Matter \u0026 Max Weapons esegue le due azioni in sequenza. Le 512 sfide delle armi restano disponibili separatamente.",
+                                                                     "ru":  "Dark Matter \u0026 Max Weapons выполняет два действия по очереди. Все 512 испытаний оружия по-прежнему доступны отдельно.",
+                                                                     "tr":  "Dark Matter \u0026 Max Weapons iki işlemi sırayla çalıştırır. 512 silah görevi ayrı olarak da kullanılabilir.",
+                                                                     "pl":  "Dark Matter \u0026 Max Weapons wykonuje obie czynności kolejno. 512 wyzwań broni jest nadal dostępnych osobno.",
+                                                                     "ja":  "Dark Matter \u0026 Max Weaponsは2つの操作を順番に実行します。512の武器チャレンジは引き続き個別メニューから利用できます。",
+                                                                     "zh":  "Dark Matter \u0026 Max Weapons 会依次执行两项操作。512 项武器挑战仍可单独选择。",
+                                                                     "ko":  "Dark Matter \u0026 Max Weapons는 두 작업을 순서대로 실행합니다. 무기 도전 과제 512개는 별도로 선택할 수 있습니다.",
+                                                                     "nl":  "Dark Matter \u0026 Max Weapons voert beide acties na elkaar uit. De 512 wapenuitdagingen blijven apart beschikbaar."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Die BO3-Menüs für Zombies und Multiplayer unterstützen jetzt auch Türkisch, Niederländisch, Portugiesisch und Italienisch.",
+                                                                     "en":  "The BO3 Zombies and Multiplayer menus now also support Turkish, Dutch, Portuguese and Italian.",
+                                                                     "es":  "Los menús de Zombis y Multijugador de BO3 ahora también están disponibles en turco, neerlandés, portugués e italiano.",
+                                                                     "fr":  "Les menus Zombies et Multijoueur de BO3 sont désormais aussi disponibles en turc, néerlandais, portugais et italien.",
+                                                                     "pt":  "Os menus de Zumbis e Multijogador de BO3 agora também estão disponíveis em turco, holandês, português e italiano.",
+                                                                     "it":  "I menu Zombi e Multigiocatore di BO3 ora sono disponibili anche in turco, olandese, portoghese e italiano.",
+                                                                     "ru":  "Меню BO3 для зомби и сетевой игры теперь также доступны на турецком, нидерландском, португальском и итальянском языках.",
+                                                                     "tr":  "BO3 Zombi ve Çok Oyunculu menüleri artık Türkçe, Felemenkçe, Portekizce ve İtalyancayı da destekliyor.",
+                                                                     "pl":  "Menu trybów Zombie i wieloosobowego w BO3 są teraz dostępne również po turecku, niderlandzku, portugalsku i włosku.",
+                                                                     "ja":  "BO3のゾンビとマルチプレイヤーのメニューにトルコ語、オランダ語、ポルトガル語、イタリア語を追加しました。",
+                                                                     "zh":  "BO3 僵尸和多人模式菜单新增土耳其语、荷兰语、葡萄牙语和意大利语。",
+                                                                     "ko":  "BO3 좀비와 멀티플레이어 메뉴에 터키어, 네덜란드어, 포르투갈어, 이탈리아어가 추가되었습니다.",
+                                                                     "nl":  "De BO3-menu’s voor Zombies en Multiplayer zijn nu ook beschikbaar in het Turks, Nederlands, Portugees en Italiaans."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Beim Sprachwechsel in BO3 Zombies und Multiplayer werden auch aktive Fortschrittsanzeigen und Kurzmeldungen aktualisiert. Weitere Untermenüs, Eingabehilfen und Fehlertexte sind in allen acht Menüsprachen verfügbar.",
+                                                                     "en":  "Switching languages in BO3 Zombies and Multiplayer now refreshes active progress indicators and short notifications. More submenus, input hints and error messages are available in all eight menu languages.",
+                                                                     "es":  "Al cambiar el idioma en Zombis y Multijugador de BO3 se actualizan los indicadores de progreso y los avisos activos. Más submenús, ayudas y errores están disponibles en los ocho idiomas.",
+                                                                     "fr":  "Dans les menus Zombies et Multijoueur de BO3, changer de langue actualise la progression et les notifications en cours. Davantage de sous-menus, d’aides et de messages d’erreur sont disponibles dans les huit langues.",
+                                                                     "pt":  "Ao mudar o idioma em Zumbis e Multijogador de BO3, o progresso e os avisos ativos são atualizados. Mais submenus, dicas e mensagens de erro estão disponíveis nos oito idiomas.",
+                                                                     "it":  "Cambiando lingua in Zombi e Multigiocatore di BO3 si aggiornano anche gli indicatori di avanzamento e gli avvisi attivi. Altri sottomenu, suggerimenti ed errori sono disponibili in tutte e otto le lingue.",
+                                                                     "ru":  "При смене языка в режимах зомби и сетевой игры BO3 обновляются индикаторы прогресса и активные уведомления. На все восемь языков переведены дополнительные подменю, подсказки и сообщения об ошибках.",
+                                                                     "tr":  "BO3 Zombi ve Çok Oyunculu menülerinde dil değişince ilerleme göstergeleri ve etkin bildirimler de güncellenir. Daha fazla alt menü, ipucu ve hata mesajı sekiz dilde sunulur.",
+                                                                     "pl":  "Zmiana języka w trybach Zombie i wieloosobowym BO3 odświeża wskaźniki postępu i aktywne powiadomienia. Kolejne podmenu, wskazówki i komunikaty o błędach są dostępne w ośmiu językach.",
+                                                                     "ja":  "BO3のゾンビとマルチプレイヤーで言語を切り替えると進捗表示と通知も更新されます。さらに多くのサブメニュー、操作ヒント、エラー表示が8言語に対応しました。",
+                                                                     "zh":  "在 BO3 僵尸和多人模式中切换语言时，进度和当前通知也会更新。更多子菜单、操作提示和错误消息现已支持全部八种语言。",
+                                                                     "ko":  "BO3 좀비와 멀티플레이어에서 언어를 바꾸면 진행 상황과 현재 알림도 갱신됩니다. 더 많은 하위 메뉴, 입력 도움말, 오류 메시지가 8개 언어로 제공됩니다.",
+                                                                     "nl":  "Bij een taalwissel in BO3 Zombies en Multiplayer worden de voortgang en actieve meldingen bijgewerkt. Meer submenu’s, invoertips en foutmeldingen zijn beschikbaar in alle acht talen."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "In BO3 Zombies und Multiplayer erscheinen Fortschritt und Kurzmeldungen jetzt in einem gemeinsamen Verlauf mit bis zu sechs größeren Zeilen. Die neueste Meldung steht unten.",
+                                                                     "en":  "BO3 Zombies and Multiplayer now show progress and notifications in one feed with up to six larger lines. New messages appear at the bottom.",
+                                                                     "es":  "En Zombis y Multijugador de BO3, el progreso y los avisos comparten un historial de hasta seis líneas más grandes. Los mensajes nuevos aparecen abajo.",
+                                                                     "fr":  "Dans Zombies et Multijoueur de BO3, la progression et les notifications partagent un historique de six lignes agrandies au maximum. Les nouveaux messages apparaissent en bas.",
+                                                                     "pt":  "Em Zumbis e Multijogador de BO3, o progresso e os avisos aparecem juntos em até seis linhas maiores. As novas mensagens aparecem embaixo.",
+                                                                     "it":  "In Zombi e Multigiocatore di BO3, progressi e notifiche condividono una cronologia di sei righe al massimo con testo più grande. I nuovi messaggi appaiono in basso.",
+                                                                     "ru":  "В режимах зомби и сетевой игры BO3 прогресс и уведомления выводятся в общей ленте из шести строк с увеличенным шрифтом. Новые сообщения появляются внизу.",
+                                                                     "tr":  "BO3 Zombi ve Çok Oyunculu modlarında ilerleme ve bildirimler artık daha büyük yazıyla en fazla altı satırda gösteriliyor. Yeni mesajlar altta görünür.",
+                                                                     "pl":  "W trybach Zombie i wieloosobowym BO3 postępy i powiadomienia są teraz wyświetlane razem w maksymalnie sześciu wierszach większą czcionką. Nowe wiadomości pojawiają się na dole.",
+                                                                     "ja":  "BO3のゾンビとマルチプレイヤーでは、進捗と通知が大きな文字で最大6行の履歴にまとめて表示されます。最新の通知は下に表示されます。",
+                                                                     "zh":  "BO3 僵尸和多人模式的进度和通知现在以更大字体合并显示，最多六行。最新消息显示在底部。",
+                                                                     "ko":  "BO3 좀비와 멀티플레이어에서 진행 상황과 알림을 더 큰 글씨로 최대 6줄까지 함께 표시합니다. 새 메시지는 아래에 표시됩니다.",
+                                                                     "nl":  "In BO3 Zombies en Multiplayer staan voortgang en meldingen samen in maximaal zes regels met grotere letters. Nieuwe berichten verschijnen onderaan."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 Multiplayer – Beide Munitionsmodi lassen sich wieder ein- und ausschalten. Fünf leere Statistikzeilen wurden entfernt. Die Clan-Tag-Titel folgen der Menüsprache.",
+                                                                     "en":  "BO3 Multiplayer – Both ammo modes now switch on and off correctly. Five blank stats rows were removed. Clan tag titles follow the menu language.",
+                                                                     "es":  "Multijugador de BO3 – Se corrigió la activación y desactivación de ambos modos de munición. Se eliminaron cinco filas vacías de estadísticas. Los títulos de las etiquetas de clan siguen el idioma del menú.",
+                                                                     "fr":  "Multijoueur BO3 – Les deux modes de munitions s’activent et se désactivent correctement. Cinq lignes vides des statistiques ont été supprimées. Les titres des tags de clan suivent la langue du menu.",
+                                                                     "pt":  "Multijogador de BO3 – Os dois modos de munição podem ser ativados e desativados corretamente. Cinco linhas vazias das estatísticas foram removidas. Os títulos das tags de clã seguem o idioma do menu.",
+                                                                     "it":  "Multigiocatore BO3 – Entrambe le modalità munizioni si attivano e disattivano correttamente. Rimosse cinque righe vuote dalle statistiche. I titoli dei tag clan seguono la lingua del menu.",
+                                                                     "ru":  "BO3, сетевая игра – Исправлено переключение обоих режимов боеприпасов. Убраны пять пустых строк в статистике. Заголовки меток клана отображаются на языке меню.",
+                                                                     "tr":  "BO3 Çok Oyunculu – Her iki mühimmat modu da düzgün şekilde açılıp kapanıyor. İstatistiklerden beş boş satır kaldırıldı. Klan etiketi başlıkları menü diline göre değişiyor.",
+                                                                     "pl":  "BO3, tryb wieloosobowy – Poprawiono włączanie i wyłączanie obu trybów amunicji. Usunięto pięć pustych wierszy statystyk. Nagłówki tagów klanowych zmieniają się wraz z językiem menu.",
+                                                                     "ja":  "BO3 マルチプレイヤー – 2つの弾薬モードの切り替えを修正しました。統計の空白行を5行削除し、クランタグの見出しがメニューの言語に連動するようになりました。",
+                                                                     "zh":  "BO3 多人模式 – 修复了两种弹药模式的开关问题。移除了统计菜单中的五个空行。战队标签标题随菜单语言切换。",
+                                                                     "ko":  "BO3 멀티플레이어 – 두 가지 탄약 모드의 켜기와 끄기 문제를 수정했습니다. 통계에서 빈 줄 다섯 개를 제거했습니다. 클랜 태그 제목이 메뉴 언어에 따라 바뀝니다.",
+                                                                     "nl":  "BO3 Multiplayer – Beide munitiemodi schakelen weer goed in en uit. Vijf lege regels zijn uit de statistieken verwijderd. De titels van clantags volgen de menutaal."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Im BO3-Multiplayer wurden die Menüpunkte „Statistikschutz aus“ und „Medien stehlen“ entfernt.",
+                                                                     "en":  "Removed the Disable Stat Protection and Steal Media options from BO3 Multiplayer.",
+                                                                     "es":  "Se eliminaron las opciones para desactivar la protección de estadísticas y robar contenido multimedia del multijugador de BO3.",
+                                                                     "fr":  "Les options de désactivation de la protection des statistiques et de vol de médias ont été retirées du multijoueur de BO3.",
+                                                                     "pt":  "As opções de desativar a proteção das estatísticas e roubar mídia foram removidas do multijogador de BO3.",
+                                                                     "it":  "Dal multigiocatore di BO3 sono state rimosse le opzioni per disattivare la protezione delle statistiche e rubare contenuti multimediali.",
+                                                                     "ru":  "Из сетевого режима BO3 удалены пункты отключения защиты статистики и кражи медиаматериалов.",
+                                                                     "tr":  "BO3 Çok Oyunculu menüsünden istatistik korumasını kapatma ve medya çalma seçenekleri kaldırıldı.",
+                                                                     "pl":  "Z menu trybu wieloosobowego BO3 usunięto opcje wyłączania ochrony statystyk i kradzieży multimediów.",
+                                                                     "ja":  "BO3 マルチプレイヤーから「統計保護の無効化」と「メディアの盗用」を削除しました。",
+                                                                     "zh":  "BO3 多人模式已移除“关闭统计保护”和“窃取媒体”选项。",
+                                                                     "ko":  "BO3 멀티플레이어에서 통계 보호 해제와 미디어 도용 메뉴 항목을 삭제했습니다.",
+                                                                     "nl":  "De opties om statistiekbeveiliging uit te schakelen en media te stelen zijn uit BO3 Multiplayer verwijderd."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 Zombies – Fehlversuche beim Wespen-Spawn sind begrenzt. Der Festungsbau lässt sich abbrechen. Bleibt ein Ereignis beim Easter Egg in Shadows of Evil aus, gibt das Menü die Bedienung nach einer Wartezeit wieder frei.",
+                                                                     "en":  "BO3 Zombies – Wasp spawn retries are limited. Fortress construction can be cancelled. The Shadows of Evil Easter egg now releases menu controls after a timeout if an event never occurs.",
+                                                                     "es":  "Zombis de BO3 – Se limitan los reintentos de aparición de avispas. Se puede cancelar la construcción de la fortaleza. Si falta un evento del Easter egg en Shadows of Evil, el menú se desbloquea tras un tiempo de espera.",
+                                                                     "fr":  "Zombies BO3 – Les tentatives d’apparition des guêpes sont limitées. La construction de la forteresse peut être annulée. Si un événement du secret de Shadows of Evil ne se produit pas, le menu se déverrouille après un délai.",
+                                                                     "pt":  "Zumbis de BO3 – As tentativas de gerar vespas são limitadas. A construção da fortaleza pode ser cancelada. Se um evento do Easter egg de Shadows of Evil não ocorrer, o menu será liberado após um tempo de espera.",
+                                                                     "it":  "Zombi BO3 – Tentativi di generazione delle vespe limitati. La costruzione della fortezza si può annullare. Se un evento dell’Easter egg di Shadows of Evil non si verifica, il menu si sblocca dopo un tempo di attesa.",
+                                                                     "ru":  "Зомби BO3 – Количество попыток появления ос ограничено. Строительство крепости можно отменить. Если событие пасхалки в Shadows of Evil не происходит, меню разблокируется после ожидания.",
+                                                                     "tr":  "BO3 Zombi – Yaban arısı oluşturma denemeleri sınırlandı. Kale yapımı iptal edilebilir. Shadows of Evil gizli görevinde bir olay gerçekleşmezse bekleme süresinin sonunda menü kilidi açılır.",
+                                                                     "pl":  "BO3 Zombie – Ograniczono liczbę prób przywołania os. Budowę fortecy można anulować. Jeśli zdarzenie podczas Easter egga w Shadows of Evil nie nastąpi, menu odblokuje się po upływie limitu czasu.",
+                                                                     "ja":  "BO3 ゾンビ – ハチの出現再試行に上限を設け、要塞の建設をキャンセルできるようにしました。Shadows of Evil のイースターエッグでイベントが発生しない場合、一定時間後にメニューの操作が可能になります。",
+                                                                     "zh":  "BO3 僵尸模式 – 限制了生成黄蜂的重试次数，可以取消堡垒建造。若 Shadows of Evil 彩蛋事件未触发，等待超时后菜单将解锁。",
+                                                                     "ko":  "BO3 좀비 – 말벌 생성 재시도 횟수를 제한했습니다. 요새 건설을 취소할 수 있습니다. Shadows of Evil 이스터 에그 이벤트가 발생하지 않으면 일정 시간 후 메뉴 잠금이 해제됩니다.",
+                                                                     "nl":  "BO3 Zombies – Het aantal pogingen om wespen te laten verschijnen is beperkt. De bouw van de vesting kan worden afgebroken. Als een gebeurtenis bij het Easter egg in Shadows of Evil uitblijft, wordt het menu na een wachttijd ontgrendeld."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 – Der Meldungsverlauf hat sechs feste Zeilen. Zombie „Unlock All“ zählt auch bearbeitete Waffenzeilen. Krypto-Teilbeträge erscheinen im Multiplayer unten links.",
+                                                                     "en":  "BO3 – The notification feed uses six fixed rows. Zombie Unlock All now counts processed weapon rows. Multiplayer Crypto increments appear at the bottom left.",
+                                                                     "es":  "BO3 – El historial de avisos usa seis filas fijas. Desbloquear todo en Zombis cuenta también las filas de armas procesadas. Las cantidades parciales de Crypto aparecen abajo a la izquierda en multijugador.",
+                                                                     "fr":  "BO3 – Les notifications utilisent six lignes fixes. Tout débloquer dans Zombies compte aussi les lignes d’armes traitées. Les montants partiels de Crypto apparaissent en bas à gauche en multijoueur.",
+                                                                     "pt":  "BO3 – As notificações usam seis linhas fixas. Desbloquear tudo em Zumbis também conta as linhas de armas processadas. As parcelas de Crypto aparecem no canto inferior esquerdo no multijogador.",
+                                                                     "it":  "BO3 – Le notifiche occupano sei righe fisse. Sblocca tutto in Zombi conta anche le righe delle armi elaborate. Gli importi parziali di Crypto appaiono in basso a sinistra in multigiocatore.",
+                                                                     "ru":  "BO3 – Для уведомлений выделено шесть строк. В режиме зомби счётчик разблокировки учитывает обработанные строки оружия. В сетевой игре суммы Crypto за каждый шаг видны слева внизу.",
+                                                                     "tr":  "BO3 – Bildirimler altı sabit satırda gösterilir. Zombi modunda Tümünün Kilidini Aç artık işlenen silah satırlarını da sayar. Çok oyunculu modda her Crypto artışı sol altta gösterilir.",
+                                                                     "pl":  "BO3 – Powiadomienia zajmują sześć stałych wierszy. Odblokuj wszystko w Zombie uwzględnia też przetworzone wiersze broni. W trybie wieloosobowym przyrosty Crypto widać w lewym dolnym rogu.",
+                                                                     "ja":  "BO3 – 通知は固定の6行に表示されます。ゾンビの全解除では処理した武器の行も数えます。マルチプレイヤーでは各回のCrypto増加分を左下に表示します。",
+                                                                     "zh":  "BO3 – 通知改用六个固定行。僵尸模式的全部解锁也会统计已处理的武器行。多人模式每次增加的 Crypto 数量显示在左下角。",
+                                                                     "ko":  "BO3 – 알림은 고정된 여섯 줄로 표시됩니다. 좀비 모드의 모두 잠금 해제는 처리된 무기 행도 집계합니다. 멀티플레이어의 Crypto 증가량은 왼쪽 아래에 표시됩니다.",
+                                                                     "nl":  "BO3 – Meldingen hebben zes vaste regels. Alles ontgrendelen in Zombies telt ook verwerkte wapenregels. In Multiplayer staat elke Crypto-toename linksonder."
+                                                                 }
+                                                    }
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.021",
                         "notes":  {
@@ -680,54 +1174,8 @@
                                                     }
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.017",
-                        "notes":  {
-                                      "fixed":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Der Standard-Debug für die PS4 ist jetzt ps4debug-NG v1.3.5.",
-                                                                     "en":  "The standard PS4 debug is now ps4debug-NG v1.3.5.",
-                                                                     "es":  "El depurador estándar de PS4 ahora es ps4debug-NG v1.3.5.",
-                                                                     "fr":  "Le débogage standard de la PS4 est maintenant ps4debug-NG v1.3.5.",
-                                                                     "pt":  "O debug padrão da PS4 agora é ps4debug-NG v1.3.5.",
-                                                                     "it":  "Il debug standard della PS4 ora è ps4debug-NG v1.3.5.",
-                                                                     "ru":  "Стандартная отладка для PS4 теперь ps4debug-NG v1.3.5.",
-                                                                     "tr":  "PS4 için standart hata ayıklama artık ps4debug-NG v1.3.5.",
-                                                                     "pl":  "Standardowy debug dla PS4 to teraz ps4debug-NG v1.3.5.",
-                                                                     "ja":  "PS4 の標準デバッグは ps4debug-NG v1.3.5 になりました。",
-                                                                     "zh":  "PS4 的标准调试现在是 ps4debug-NG v1.3.5。",
-                                                                     "ko":  "PS4 기본 디버그는 이제 ps4debug-NG v1.3.5입니다.",
-                                                                     "nl":  "De standaarddebug voor de PS4 is nu ps4debug-NG v1.3.5."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Nach ELF zeigt die Konsole MAGMAR RTM: ELF Injected und darunter den Dateinamen. Spoof schreibt den Text in das Feld Custom LUA und schickt ihn. LUA schickt den Text aus diesem Feld, wie im alten Tool.",
-                                                                     "en":  "After ELF, the console shows MAGMAR RTM: ELF Injected and the file name below it. Spoof writes the text into the Custom LUA field and sends it. LUA sends the text from this field, as in the old tool.",
-                                                                     "es":  "Después de ELF, la consola muestra MAGMAR RTM: ELF Injected y debajo el nombre del archivo. Spoof escribe el texto en el campo Custom LUA y lo envía. LUA envía el texto de este campo, como en la herramienta antigua.",
-                                                                     "fr":  "Après ELF, la console affiche MAGMAR RTM: ELF Injected et le nom du fichier en dessous. Spoof écrit le texte dans le champ Custom LUA et l’envoie. LUA envoie le texte de ce champ, comme dans l’ancien outil.",
-                                                                     "pt":  "Depois de ELF, a consola mostra MAGMAR RTM: ELF Injected e o nome do ficheiro por baixo. Spoof escreve o texto no campo Custom LUA e envia-o. LUA envia o texto deste campo, como na ferramenta antiga.",
-                                                                     "it":  "Dopo ELF, la console mostra MAGMAR RTM: ELF Injected e sotto il nome del file. Spoof scrive il testo nel campo Custom LUA e lo invia. LUA invia il testo di questo campo, come nel vecchio strumento.",
-                                                                     "ru":  "После ELF консоль показывает MAGMAR RTM: ELF Injected и ниже имя файла. Spoof записывает текст в поле Custom LUA и отправляет его. LUA отправляет текст из этого поля, как в старом инструменте.",
-                                                                     "tr":  "ELF sonrasında konsol MAGMAR RTM: ELF Injected ve altında dosya adını gösterir. Spoof metni Custom LUA alanına yazar ve gönderir. LUA bu alandaki metni eski araçtaki gibi gönderir.",
-                                                                     "pl":  "Po ELF konsola pokazuje MAGMAR RTM: ELF Injected i poniżej nazwę pliku. Spoof wpisuje tekst w pole Custom LUA i go wysyła. LUA wysyła tekst z tego pola, tak jak w starym narzędziu.",
-                                                                     "ja":  "ELF のあと、コンソールに MAGMAR RTM: ELF Injected と、その下にファイル名が表示されます。Spoof はテキストを Custom LUA 欄に書いて送信します。LUA は古いツールと同じく、この欄のテキストを送ります。",
-                                                                     "zh":  "ELF 之后，主机显示 MAGMAR RTM: ELF Injected，并在下方显示文件名。Spoof 会把文本写入 Custom LUA 栏并发送。LUA 会像旧工具一样发送该栏中的文本。",
-                                                                     "ko":  "ELF 이후 콘솔에 MAGMAR RTM: ELF Injected와 그 아래 파일 이름이 표시됩니다. Spoof는 텍스트를 Custom LUA 칸에 쓰고 보냅니다. LUA는 이전 도구처럼 이 칸의 텍스트를 보냅니다.",
-                                                                     "nl":  "Na ELF toont de console MAGMAR RTM: ELF Injected en daaronder de bestandsnaam. Spoof schrijft de tekst in het veld Custom LUA en verstuurt die. LUA verstuurt de tekst uit dit veld, zoals in het oude tool."
-                                                                 }
-                                                    }
-                                                ],
-                                      "added":  [
-
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  16877747
+    "size":  16859016
 }
