@@ -1,5 +1,5 @@
 {
-    "version":  "1.025",
+    "version":  "1.026",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -677,5 +677,5 @@
                     }
                 ],
     "package":  "update.zip",
-    "size":  16904361
+    "size":  16903363
 }
