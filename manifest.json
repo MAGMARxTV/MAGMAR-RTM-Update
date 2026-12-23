@@ -1,5 +1,5 @@
 {
-    "version":  "1.026",
+    "version":  "1.027",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -7,13 +7,164 @@
                 ],
     "notes":  {
                   "fixed":  [
-
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Übersetzung – Zwei seltene Fehlermeldungen (Klassen) werden jetzt auch auf Portugiesisch und Italienisch in der richtigen Sprache angezeigt (waren vorher Französisch).",
+                                                 "en":  "Translation – Two rare error messages (classes) now also show in the correct language in Portuguese and Italian (were French before).",
+                                                 "es":  "Traducción – Dos mensajes de error poco frecuentes (clases) ahora también aparecen en el idioma correcto en portugués e italiano (antes estaban en francés).",
+                                                 "fr":  "Traduction – Deux messages d\u0027erreur rares (classes) s\u0027affichent maintenant aussi dans la bonne langue en portugais et en italien (ils étaient en français).",
+                                                 "pt":  "Tradução – Duas mensagens de erro raras (classes) agora também aparecem no idioma correto em português e italiano (antes estavam em francês).",
+                                                 "it":  "Traduzione – Due messaggi di errore rari (classi) ora compaiono nella lingua corretta anche in portoghese e italiano (prima erano in francese).",
+                                                 "ru":  "Перевод – Два редких сообщения об ошибке (классы) теперь отображаются на правильном языке и на португальском, и на итальянском (раньше были на французском).",
+                                                 "tr":  "Çeviri – İki nadir hata mesajı (sınıflar) artık Portekizce ve İtalyanca\u0027da da doğru dilde görünüyor (önceden Fransızcaydı).",
+                                                 "pl":  "Tłumaczenie – Dwa rzadkie komunikaty o błędzie (klasy) są teraz wyświetlane w poprawnym języku także po portugalsku i włosku (wcześniej były po francusku).",
+                                                 "ja":  "翻訳 – まれなエラーメッセージ2件（クラス）が、ポルトガル語とイタリア語でも正しい言語で表示されるようになりました（以前はフランス語でした）。",
+                                                 "zh":  "翻译 – 两条少见的错误消息（职业）现在在葡萄牙语和意大利语中也会以正确语言显示（之前是法语）。",
+                                                 "ko":  "번역 – 드문 오류 메시지 2개(클래스)가 이제 포르투갈어와 이탈리아어에서도 올바른 언어로 표시됩니다(이전에는 프랑스어였습니다).",
+                                                 "nl":  "Vertaling – Twee zeldzame foutmeldingen (klassen) worden nu ook in het Portugees en Italiaans in de juiste taal getoond (waren eerder Frans)."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Waffen-K/D – „Tode beim Einsatz“ wird jetzt automatisch aus „Tode“ übernommen (beim Import und beim Eintippen, nur wenn leer), damit die Waffen-K/D stimmt.",
+                                                 "en":  "Weapon K/D – ‘Deaths while using’ is now filled automatically from ‘Deaths’ (on import and while typing, only when empty) so the weapon K/D is correct.",
+                                                 "es":  "K/D de arma – «Muertes al usarla» ahora se rellena automáticamente desde «Muertes» (al importar y al escribir, solo si está vacío) para que la K/D del arma sea correcta.",
+                                                 "fr":  "K/D d\u0027arme – « Morts en l\u0027utilisant » est maintenant repris automatiquement de « Morts » (à l\u0027import et à la saisie, seulement si vide) pour que la K/D de l\u0027arme soit correcte.",
+                                                 "pt":  "K/D de arma – «Mortes ao usá-la» agora é preenchido automaticamente a partir de «Mortes» (na importação e ao digitar, só quando vazio) para que a K/D da arma fique correta.",
+                                                 "it":  "K/D arma – «Morti durante l\u0027uso» ora viene compilato automaticamente da «Morti» (all\u0027importazione e mentre digiti, solo se vuoto) così la K/D dell\u0027arma è corretta.",
+                                                 "ru":  "K/D оружия – «Смерти при использовании» теперь заполняется автоматически из «Смертей» (при импорте и при вводе, только если пусто), чтобы K/D оружия была правильной.",
+                                                 "tr":  "Silah K/D – «Kullanırken ölümler» artık «Ölümler»den otomatik doldurulur (içe aktarmada ve yazarken, yalnızca boşsa), böylece silah K/D\u0027si doğru olur.",
+                                                 "pl":  "K/D broni – „Zgony podczas użycia” są teraz automatycznie uzupełniane z „Zgonów” (przy imporcie i podczas wpisywania, tylko gdy puste), aby K/D broni było poprawne.",
+                                                 "ja":  "武器K/D –「使用中の死亡」が「死亡」から自動的に入力されるようになりました（インポート時と入力時、空のときのみ）。これで武器のK/Dが正しくなります。",
+                                                 "zh":  "武器 K/D –「使用时死亡」现在会自动从「死亡」填入（导入时和输入时，仅在为空时），让武器 K/D 正确。",
+                                                 "ko":  "무기 K/D – ‘사용 중 사망’이 이제 ‘사망’에서 자동으로 채워집니다(가져오기 및 입력 시, 비어 있을 때만). 그래서 무기 K/D가 정확해집니다.",
+                                                 "nl":  "Wapen-K/D – ‘Doden tijdens gebruik’ wordt nu automatisch uit ‘Doden’ ingevuld (bij import en tijdens typen, alleen als leeg) zodat de wapen-K/D klopt."
+                                             }
+                                }
                             ],
                   "added":  [
-
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Info-Hinweise – Neben jedem Fenstertitel gibt es jetzt ein ⓘ. Fährst du mit der Maus darüber, wird kurz erklärt, was das Fenster macht und was zu tun ist. Beim Fenster ELF/LUA/Logs/Spoof steht zusätzlich eine kurze Anleitung zum Beitreten.",
+                                                 "en":  "Info hints – Every window title now has an ⓘ next to it. Hover over it for a short explanation of what the window does and what to do. The ELF/LUA/Logs/Spoof window also shows a short step-by-step for joining.",
+                                                 "es":  "Avisos de información – Cada título de ventana tiene ahora una ⓘ al lado. Pasa el ratón por encima para ver una breve explicación de qué hace la ventana y qué hacer. La ventana ELF/LUA/Logs/Spoof incluye además una guía rápida para unirse.",
+                                                 "fr":  "Infos-bulles – Chaque titre de fenêtre a maintenant un ⓘ à côté. Survole-le pour une courte explication de ce que fait la fenêtre et de ce qu\u0027il faut faire. La fenêtre ELF/LUA/Logs/Spoof affiche aussi un petit guide pour rejoindre.",
+                                                 "pt":  "Dicas de informação – Cada título de janela tem agora um ⓘ ao lado. Passa o rato por cima para uma breve explicação do que a janela faz e o que fazer. A janela ELF/LUA/Logs/Spoof mostra ainda um pequeno guia para entrar.",
+                                                 "it":  "Suggerimenti informativi – Ogni titolo di finestra ha ora una ⓘ accanto. Passaci sopra con il mouse per una breve spiegazione di cosa fa la finestra e cosa fare. La finestra ELF/LUA/Logs/Spoof mostra anche una piccola guida per entrare.",
+                                                 "ru":  "Подсказки – Рядом с каждым заголовком окна теперь есть ⓘ. Наведите на неё курсор, чтобы увидеть краткое пояснение, что делает окно и что нужно сделать. У окна ELF/LUA/Logs/Spoof также есть короткая инструкция по подключению.",
+                                                 "tr":  "Bilgi ipuçları – Her pencere başlığının yanında artık bir ⓘ var. Üzerine gelince pencerenin ne yaptığını ve ne yapman gerektiğini kısaca açıklar. ELF/LUA/Logs/Spoof penceresinde ayrıca katılmak için kısa bir rehber var.",
+                                                 "pl":  "Podpowiedzi – Przy każdym tytule okna jest teraz ⓘ. Najedź na nią, aby zobaczyć krótkie wyjaśnienie, co robi okno i co zrobić. Okno ELF/LUA/Logs/Spoof pokazuje też krótki przewodnik dołączania.",
+                                                 "ja":  "情報ヒント – 各ウィンドウのタイトルの横に ⓘ が付きました。マウスを乗せると、そのウィンドウの役割と操作が短く表示されます。ELF/LUA/Logs/Spoof のウィンドウには参加手順も表示されます。",
+                                                 "zh":  "信息提示 – 现在每个窗口标题旁都有一个 ⓘ。将鼠标悬停即可看到该窗口的用途和操作的简短说明。ELF/LUA/Logs/Spoof 窗口还会显示加入的简要步骤。",
+                                                 "ko":  "정보 도움말 – 이제 각 창 제목 옆에 ⓘ가 있습니다. 마우스를 올리면 해당 창의 기능과 할 일이 짧게 표시됩니다. ELF/LUA/Logs/Spoof 창에는 참여 방법 안내도 표시됩니다.",
+                                                 "nl":  "Info-tips – Naast elke venstertitel staat nu een ⓘ. Beweeg je muis erover voor een korte uitleg van wat het venster doet en wat je moet doen. Het venster ELF/LUA/Logs/Spoof toont ook een korte handleiding om mee te doen."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Fehler melden – Auf der Logs-Seite gibt es jetzt den Knopf „Fehler-Log kopieren“. Bei einem Fehler kopierst du damit die Fehler-Datei und kannst sie in einem Discord-Ticket einfügen. Das ⓘ daneben erklärt, wie es geht.",
+                                                 "en":  "Report errors – The Logs page now has a “Copy error log” button. On an error it copies the error file so you can paste it into a Discord ticket. The ⓘ next to it explains how.",
+                                                 "es":  "Reportar errores – La página de registros tiene ahora el botón «Copiar registro de errores». Ante un error copia el archivo de errores para que lo pegues en un ticket de Discord. La ⓘ al lado explica cómo.",
+                                                 "fr":  "Signaler les erreurs – La page Logs a maintenant un bouton « Copier le journal d\u0027erreurs ». En cas d\u0027erreur, il copie le fichier d\u0027erreurs pour que tu le colles dans un ticket Discord. Le ⓘ à côté explique comment.",
+                                                 "pt":  "Reportar erros – A página de registos tem agora o botão «Copiar registo de erros». Num erro copia o ficheiro de erros para o colares num ticket do Discord. O ⓘ ao lado explica como.",
+                                                 "it":  "Segnalare errori – La pagina Log ora ha il pulsante «Copia log errori». In caso di errore copia il file degli errori così lo incolli in un ticket su Discord. La ⓘ accanto spiega come.",
+                                                 "ru":  "Сообщить об ошибке – На странице логов теперь есть кнопка «Копировать журнал ошибок». При ошибке она копирует файл ошибок, чтобы вставить его в тикет в Discord. Значок ⓘ рядом поясняет, как.",
+                                                 "tr":  "Hata bildir – Loglar sayfasında artık «Hata günlüğünü kopyala» düğmesi var. Bir hatada hata dosyasını kopyalar, Discord ticket\u0027ına yapıştırabilirsin. Yanındaki ⓘ nasıl yapılacağını anlatır.",
+                                                 "pl":  "Zgłaszanie błędów – Na stronie logów jest teraz przycisk „Kopiuj dziennik błędów“. Przy błędzie kopiuje plik z błędami, aby wkleić go do zgłoszenia na Discordzie. ⓘ obok wyjaśnia, jak.",
+                                                 "ja":  "エラー報告 – ログページに「エラーログをコピー」ボタンが追加されました。エラー時にエラーファイルをコピーし、Discord のチケットに貼り付けられます。隣の ⓘ が手順を説明します。",
+                                                 "zh":  "报告错误 – 日志页面现在有「复制错误日志」按钮。出错时它会复制错误文件，便于你粘贴到 Discord 工单中。旁边的 ⓘ 会说明如何操作。",
+                                                 "ko":  "오류 신고 – 로그 페이지에 ‘오류 로그 복사’ 버튼이 추가되었습니다. 오류가 나면 오류 파일을 복사해 Discord 티켓에 붙여넣을 수 있습니다. 옆의 ⓘ가 방법을 설명합니다.",
+                                                 "nl":  "Fouten melden – De Logs-pagina heeft nu de knop ‘Foutenlog kopiëren’. Bij een fout kopieert die het foutbestand zodat je het in een Discord-ticket kunt plakken. De ⓘ ernaast legt uit hoe."
+                                             }
+                                }
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.027",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Übersetzung – Zwei seltene Fehlermeldungen (Klassen) werden jetzt auch auf Portugiesisch und Italienisch in der richtigen Sprache angezeigt (waren vorher Französisch).",
+                                                                     "en":  "Translation – Two rare error messages (classes) now also show in the correct language in Portuguese and Italian (were French before).",
+                                                                     "es":  "Traducción – Dos mensajes de error poco frecuentes (clases) ahora también aparecen en el idioma correcto en portugués e italiano (antes estaban en francés).",
+                                                                     "fr":  "Traduction – Deux messages d\u0027erreur rares (classes) s\u0027affichent maintenant aussi dans la bonne langue en portugais et en italien (ils étaient en français).",
+                                                                     "pt":  "Tradução – Duas mensagens de erro raras (classes) agora também aparecem no idioma correto em português e italiano (antes estavam em francês).",
+                                                                     "it":  "Traduzione – Due messaggi di errore rari (classi) ora compaiono nella lingua corretta anche in portoghese e italiano (prima erano in francese).",
+                                                                     "ru":  "Перевод – Два редких сообщения об ошибке (классы) теперь отображаются на правильном языке и на португальском, и на итальянском (раньше были на французском).",
+                                                                     "tr":  "Çeviri – İki nadir hata mesajı (sınıflar) artık Portekizce ve İtalyanca\u0027da da doğru dilde görünüyor (önceden Fransızcaydı).",
+                                                                     "pl":  "Tłumaczenie – Dwa rzadkie komunikaty o błędzie (klasy) są teraz wyświetlane w poprawnym języku także po portugalsku i włosku (wcześniej były po francusku).",
+                                                                     "ja":  "翻訳 – まれなエラーメッセージ2件（クラス）が、ポルトガル語とイタリア語でも正しい言語で表示されるようになりました（以前はフランス語でした）。",
+                                                                     "zh":  "翻译 – 两条少见的错误消息（职业）现在在葡萄牙语和意大利语中也会以正确语言显示（之前是法语）。",
+                                                                     "ko":  "번역 – 드문 오류 메시지 2개(클래스)가 이제 포르투갈어와 이탈리아어에서도 올바른 언어로 표시됩니다(이전에는 프랑스어였습니다).",
+                                                                     "nl":  "Vertaling – Twee zeldzame foutmeldingen (klassen) worden nu ook in het Portugees en Italiaans in de juiste taal getoond (waren eerder Frans)."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Waffen-K/D – „Tode beim Einsatz“ wird jetzt automatisch aus „Tode“ übernommen (beim Import und beim Eintippen, nur wenn leer), damit die Waffen-K/D stimmt.",
+                                                                     "en":  "Weapon K/D – ‘Deaths while using’ is now filled automatically from ‘Deaths’ (on import and while typing, only when empty) so the weapon K/D is correct.",
+                                                                     "es":  "K/D de arma – «Muertes al usarla» ahora se rellena automáticamente desde «Muertes» (al importar y al escribir, solo si está vacío) para que la K/D del arma sea correcta.",
+                                                                     "fr":  "K/D d\u0027arme – « Morts en l\u0027utilisant » est maintenant repris automatiquement de « Morts » (à l\u0027import et à la saisie, seulement si vide) pour que la K/D de l\u0027arme soit correcte.",
+                                                                     "pt":  "K/D de arma – «Mortes ao usá-la» agora é preenchido automaticamente a partir de «Mortes» (na importação e ao digitar, só quando vazio) para que a K/D da arma fique correta.",
+                                                                     "it":  "K/D arma – «Morti durante l\u0027uso» ora viene compilato automaticamente da «Morti» (all\u0027importazione e mentre digiti, solo se vuoto) così la K/D dell\u0027arma è corretta.",
+                                                                     "ru":  "K/D оружия – «Смерти при использовании» теперь заполняется автоматически из «Смертей» (при импорте и при вводе, только если пусто), чтобы K/D оружия была правильной.",
+                                                                     "tr":  "Silah K/D – «Kullanırken ölümler» artık «Ölümler»den otomatik doldurulur (içe aktarmada ve yazarken, yalnızca boşsa), böylece silah K/D\u0027si doğru olur.",
+                                                                     "pl":  "K/D broni – „Zgony podczas użycia” są teraz automatycznie uzupełniane z „Zgonów” (przy imporcie i podczas wpisywania, tylko gdy puste), aby K/D broni było poprawne.",
+                                                                     "ja":  "武器K/D –「使用中の死亡」が「死亡」から自動的に入力されるようになりました（インポート時と入力時、空のときのみ）。これで武器のK/Dが正しくなります。",
+                                                                     "zh":  "武器 K/D –「使用时死亡」现在会自动从「死亡」填入（导入时和输入时，仅在为空时），让武器 K/D 正确。",
+                                                                     "ko":  "무기 K/D – ‘사용 중 사망’이 이제 ‘사망’에서 자동으로 채워집니다(가져오기 및 입력 시, 비어 있을 때만). 그래서 무기 K/D가 정확해집니다.",
+                                                                     "nl":  "Wapen-K/D – ‘Doden tijdens gebruik’ wordt nu automatisch uit ‘Doden’ ingevuld (bij import en tijdens typen, alleen als leeg) zodat de wapen-K/D klopt."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Info-Hinweise – Neben jedem Fenstertitel gibt es jetzt ein ⓘ. Fährst du mit der Maus darüber, wird kurz erklärt, was das Fenster macht und was zu tun ist. Beim Fenster ELF/LUA/Logs/Spoof steht zusätzlich eine kurze Anleitung zum Beitreten.",
+                                                                     "en":  "Info hints – Every window title now has an ⓘ next to it. Hover over it for a short explanation of what the window does and what to do. The ELF/LUA/Logs/Spoof window also shows a short step-by-step for joining.",
+                                                                     "es":  "Avisos de información – Cada título de ventana tiene ahora una ⓘ al lado. Pasa el ratón por encima para ver una breve explicación de qué hace la ventana y qué hacer. La ventana ELF/LUA/Logs/Spoof incluye además una guía rápida para unirse.",
+                                                                     "fr":  "Infos-bulles – Chaque titre de fenêtre a maintenant un ⓘ à côté. Survole-le pour une courte explication de ce que fait la fenêtre et de ce qu\u0027il faut faire. La fenêtre ELF/LUA/Logs/Spoof affiche aussi un petit guide pour rejoindre.",
+                                                                     "pt":  "Dicas de informação – Cada título de janela tem agora um ⓘ ao lado. Passa o rato por cima para uma breve explicação do que a janela faz e o que fazer. A janela ELF/LUA/Logs/Spoof mostra ainda um pequeno guia para entrar.",
+                                                                     "it":  "Suggerimenti informativi – Ogni titolo di finestra ha ora una ⓘ accanto. Passaci sopra con il mouse per una breve spiegazione di cosa fa la finestra e cosa fare. La finestra ELF/LUA/Logs/Spoof mostra anche una piccola guida per entrare.",
+                                                                     "ru":  "Подсказки – Рядом с каждым заголовком окна теперь есть ⓘ. Наведите на неё курсор, чтобы увидеть краткое пояснение, что делает окно и что нужно сделать. У окна ELF/LUA/Logs/Spoof также есть короткая инструкция по подключению.",
+                                                                     "tr":  "Bilgi ipuçları – Her pencere başlığının yanında artık bir ⓘ var. Üzerine gelince pencerenin ne yaptığını ve ne yapman gerektiğini kısaca açıklar. ELF/LUA/Logs/Spoof penceresinde ayrıca katılmak için kısa bir rehber var.",
+                                                                     "pl":  "Podpowiedzi – Przy każdym tytule okna jest teraz ⓘ. Najedź na nią, aby zobaczyć krótkie wyjaśnienie, co robi okno i co zrobić. Okno ELF/LUA/Logs/Spoof pokazuje też krótki przewodnik dołączania.",
+                                                                     "ja":  "情報ヒント – 各ウィンドウのタイトルの横に ⓘ が付きました。マウスを乗せると、そのウィンドウの役割と操作が短く表示されます。ELF/LUA/Logs/Spoof のウィンドウには参加手順も表示されます。",
+                                                                     "zh":  "信息提示 – 现在每个窗口标题旁都有一个 ⓘ。将鼠标悬停即可看到该窗口的用途和操作的简短说明。ELF/LUA/Logs/Spoof 窗口还会显示加入的简要步骤。",
+                                                                     "ko":  "정보 도움말 – 이제 각 창 제목 옆에 ⓘ가 있습니다. 마우스를 올리면 해당 창의 기능과 할 일이 짧게 표시됩니다. ELF/LUA/Logs/Spoof 창에는 참여 방법 안내도 표시됩니다.",
+                                                                     "nl":  "Info-tips – Naast elke venstertitel staat nu een ⓘ. Beweeg je muis erover voor een korte uitleg van wat het venster doet en wat je moet doen. Het venster ELF/LUA/Logs/Spoof toont ook een korte handleiding om mee te doen."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Fehler melden – Auf der Logs-Seite gibt es jetzt den Knopf „Fehler-Log kopieren“. Bei einem Fehler kopierst du damit die Fehler-Datei und kannst sie in einem Discord-Ticket einfügen. Das ⓘ daneben erklärt, wie es geht.",
+                                                                     "en":  "Report errors – The Logs page now has a “Copy error log” button. On an error it copies the error file so you can paste it into a Discord ticket. The ⓘ next to it explains how.",
+                                                                     "es":  "Reportar errores – La página de registros tiene ahora el botón «Copiar registro de errores». Ante un error copia el archivo de errores para que lo pegues en un ticket de Discord. La ⓘ al lado explica cómo.",
+                                                                     "fr":  "Signaler les erreurs – La page Logs a maintenant un bouton « Copier le journal d\u0027erreurs ». En cas d\u0027erreur, il copie le fichier d\u0027erreurs pour que tu le colles dans un ticket Discord. Le ⓘ à côté explique comment.",
+                                                                     "pt":  "Reportar erros – A página de registos tem agora o botão «Copiar registo de erros». Num erro copia o ficheiro de erros para o colares num ticket do Discord. O ⓘ ao lado explica como.",
+                                                                     "it":  "Segnalare errori – La pagina Log ora ha il pulsante «Copia log errori». In caso di errore copia il file degli errori così lo incolli in un ticket su Discord. La ⓘ accanto spiega come.",
+                                                                     "ru":  "Сообщить об ошибке – На странице логов теперь есть кнопка «Копировать журнал ошибок». При ошибке она копирует файл ошибок, чтобы вставить его в тикет в Discord. Значок ⓘ рядом поясняет, как.",
+                                                                     "tr":  "Hata bildir – Loglar sayfasında artık «Hata günlüğünü kopyala» düğmesi var. Bir hatada hata dosyasını kopyalar, Discord ticket\u0027ına yapıştırabilirsin. Yanındaki ⓘ nasıl yapılacağını anlatır.",
+                                                                     "pl":  "Zgłaszanie błędów – Na stronie logów jest teraz przycisk „Kopiuj dziennik błędów“. Przy błędzie kopiuje plik z błędami, aby wkleić go do zgłoszenia na Discordzie. ⓘ obok wyjaśnia, jak.",
+                                                                     "ja":  "エラー報告 – ログページに「エラーログをコピー」ボタンが追加されました。エラー時にエラーファイルをコピーし、Discord のチケットに貼り付けられます。隣の ⓘ が手順を説明します。",
+                                                                     "zh":  "报告错误 – 日志页面现在有「复制错误日志」按钮。出错时它会复制错误文件，便于你粘贴到 Discord 工单中。旁边的 ⓘ 会说明如何操作。",
+                                                                     "ko":  "오류 신고 – 로그 페이지에 ‘오류 로그 복사’ 버튼이 추가되었습니다. 오류가 나면 오류 파일을 복사해 Discord 티켓에 붙여넣을 수 있습니다. 옆의 ⓘ가 방법을 설명합니다.",
+                                                                     "nl":  "Fouten melden – De Logs-pagina heeft nu de knop ‘Foutenlog kopiëren’. Bij een fout kopieert die het foutbestand zodat je het in een Discord-ticket kunt plakken. De ⓘ ernaast legt uit hoe."
+                                                                 }
+                                                    }
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.024",
                         "notes":  {
@@ -574,108 +725,8 @@
 
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.020",
-                        "notes":  {
-                                      "fixed":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3 Multiplayer – Oben siehst du bei „Give Crypto Keys!“ die Menge und die laufende Summe. Unten links steht pro Vergabe einmal „Give Crypto“ mit der Menge.",
-                                                                     "en":  "BO3 Multiplayer – “Give Crypto Keys!” shows the amount and running total at the top. “Give Crypto” and the amount appear once per grant at the bottom left.",
-                                                                     "es":  "BO3 Multijugador – «Give Crypto Keys!» muestra la cantidad y el total acumulado arriba. Abajo a la izquierda aparece «Give Crypto» con la cantidad una vez por entrega.",
-                                                                     "fr":  "BO3 Multijoueur – « Give Crypto Keys! » affiche la quantité et le total cumulé en haut. « Give Crypto » et la quantité apparaissent une fois par attribution en bas à gauche.",
-                                                                     "pt":  "BO3 Multijogador – “Give Crypto Keys!” mostra a quantidade e o total acumulado no topo. “Give Crypto” e a quantidade aparecem uma vez por entrega no canto inferior esquerdo.",
-                                                                     "it":  "BO3 Multigiocatore – “Give Crypto Keys!” mostra in alto la quantità e il totale progressivo. In basso a sinistra appare “Give Crypto” con la quantità una volta per assegnazione.",
-                                                                     "ru":  "BO3 Мультиплеер — «Give Crypto Keys!» показывает количество и текущую сумму вверху. При каждой выдаче внизу слева один раз появляется «Give Crypto» с количеством.",
-                                                                     "tr":  "BO3 Çok Oyunculu – “Give Crypto Keys!” üstte miktarı ve toplamı gösterir. Her işlemde sol altta bir kez “Give Crypto” ve miktar görünür.",
-                                                                     "pl":  "BO3 Tryb wieloosobowy – „Give Crypto Keys!” pokazuje u góry liczbę kluczy i bieżącą sumę. Przy każdej transzy w lewym dolnym rogu pojawia się raz „Give Crypto” z liczbą kluczy.",
-                                                                     "ja":  "BO3 マルチプレイヤー – 「Give Crypto Keys!」で上部に今回の数量と累計を表示します。左下には付与ごとに「Give Crypto」と数量が1回表示されます。",
-                                                                     "zh":  "BO3 多人模式 – “Give Crypto Keys!” 在上方显示本次数量和累计总数。每次发放时，左下角显示一次“Give Crypto”和本次数量。",
-                                                                     "ko":  "BO3 멀티플레이어 – “Give Crypto Keys!” 사용 시 상단에 지급량과 누적 합계가 표시됩니다. 지급할 때마다 왼쪽 아래에 “Give Crypto”와 지급량이 한 번 표시됩니다.",
-                                                                     "nl":  "BO3 Multiplayer – ‘Give Crypto Keys!’ toont bovenaan het aantal en het lopende totaal. Linksonder verschijnt per toekenning één keer ‘Give Crypto’ met het aantal."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3 Zombies – Die Musik findest du unter „Sound Tracks“. Der doppelte Eintrag in „Basic Options“ entfällt. Die Titellisten werden erst beim Öffnen einer der vier Musikseiten geladen.",
-                                                                     "en":  "BO3 Zombies – Find music under “Sound Tracks”. The duplicate entry in “Basic Options” is gone. Track lists load only when you open one of the four music pages.",
-                                                                     "es":  "BO3 Zombis – La música está en «Sound Tracks». Se eliminó el acceso duplicado de «Basic Options». Las listas solo se cargan al abrir una de las cuatro páginas de música.",
-                                                                     "fr":  "BO3 Zombies – Retrouvez la musique dans « Sound Tracks ». Le doublon dans « Basic Options » a été retiré. Les listes ne se chargent qu’à l’ouverture de l’une des quatre pages musicales.",
-                                                                     "pt":  "BO3 Zumbis – A música fica em “Sound Tracks”. A opção duplicada em “Basic Options” foi removida. As listas só são carregadas ao abrir uma das quatro páginas de música.",
-                                                                     "it":  "BO3 Zombi – Trovi la musica in “Sound Tracks”. La voce duplicata in “Basic Options” è stata rimossa. Le liste si caricano solo quando apri una delle quattro pagine musicali.",
-                                                                     "ru":  "BO3 Зомби — Музыка доступна в «Sound Tracks». Дубликат в «Basic Options» удалён. Списки треков загружаются только при открытии одной из четырёх музыкальных страниц.",
-                                                                     "tr":  "BO3 Zombiler – Müzik “Sound Tracks” menüsünde. “Basic Options” içindeki yinelenen seçenek kaldırıldı. Parça listeleri yalnızca dört müzik sayfasından birini açtığında yüklenir.",
-                                                                     "pl":  "BO3 Zombie – Muzykę znajdziesz w „Sound Tracks”. Usunięto powtórzoną pozycję z „Basic Options”. Listy utworów wczytują się dopiero po otwarciu jednej z czterech stron z muzyką.",
-                                                                     "ja":  "BO3 ゾンビ – 音楽は「Sound Tracks」にまとめ、「Basic Options」の重複項目を削除しました。曲一覧は4つの音楽ページのいずれかを開いたときだけ読み込まれます。",
-                                                                     "zh":  "BO3 僵尸模式 – 音乐集中在“Sound Tracks”中，已移除“Basic Options”中的重复入口。只有打开四个音乐页面之一时才会加载曲目列表。",
-                                                                     "ko":  "BO3 좀비 – 음악은 “Sound Tracks”에서 찾을 수 있습니다. “Basic Options”의 중복 항목을 삭제했습니다. 음악 페이지 네 곳 중 하나를 열 때만 곡 목록을 불러옵니다.",
-                                                                     "nl":  "BO3 Zombies – Je vindt muziek onder ‘Sound Tracks’. De dubbele optie in ‘Basic Options’ is verwijderd. De lijsten laden pas als je een van de vier muziekpagina’s opent."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3 Zombies und Multiplayer – Beide Menüs sind schmaler. Der Titel sitzt mittig im kleineren Farbbalken. Die Socials sind links und rechts bündig ausgerichtet.",
-                                                                     "en":  "BO3 Zombies and Multiplayer – Both menus are narrower, with a centered title in a smaller header and social handles aligned on both sides.",
-                                                                     "es":  "BO3 Zombis y Multijugador – Los menús son más estrechos, con el título centrado en una cabecera más baja y las redes sociales alineadas a ambos lados.",
-                                                                     "fr":  "BO3 Zombies et Multijoueur – Menus plus étroits, titre centré dans un bandeau réduit et comptes sociaux alignés de chaque côté.",
-                                                                     "pt":  "BO3 Zumbis e Multijogador – Menus mais estreitos, título centralizado em uma faixa menor e redes sociais alinhadas dos dois lados.",
-                                                                     "it":  "BO3 Zombi e Multigiocatore – Menu più stretti, titolo centrato in una barra più bassa e profili social allineati sui due lati.",
-                                                                     "ru":  "BO3 Зомби и Мультиплеер — Меню стали уже, заголовок расположен по центру уменьшенной полосы, названия соцсетей выровнены по краям.",
-                                                                     "tr":  "BO3 Zombiler ve Çok Oyunculu – Menüler daraltıldı. Başlık küçültülen şeridin ortasında, sosyal medya hesapları iki yana hizalı.",
-                                                                     "pl":  "BO3 Zombie i tryb wieloosobowy – Węższe menu, wyśrodkowany tytuł na niższym pasku i nazwy profili wyrównane po obu stronach.",
-                                                                     "ja":  "BO3 ゾンビ・マルチプレイヤー – メニュー幅とヘッダーの高さを縮小し、タイトルを中央に、SNSアカウントを左右に揃えました。",
-                                                                     "zh":  "BO3 僵尸和多人模式 – 菜单更窄，顶部色条更低，标题居中，社交账号分别向左右两侧对齐。",
-                                                                     "ko":  "BO3 좀비 및 멀티플레이어 – 메뉴 너비와 상단 막대 높이를 줄이고 제목을 가운데에, 소셜 계정을 양쪽 끝에 정렬했습니다.",
-                                                                     "nl":  "BO3 Zombies en Multiplayer – Smallere menu’s, een gecentreerde titel in een lagere kleurbalk en sociale accounts uitgelijnd aan beide kanten."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3 Zombies – Audio-Zitate, Musik, Farben und Spieleroptionen erscheinen nur noch in ihren eigenen Untermenüs.",
-                                                                     "en":  "BO3 Zombies – Audio quotes, music, colors and player options now appear only in their own submenus.",
-                                                                     "es":  "BO3 Zombis – Las frases de audio, la música, los colores y las opciones de jugadores solo aparecen en sus propios submenús.",
-                                                                     "fr":  "BO3 Zombies – Les répliques audio, la musique, les couleurs et les options des joueurs restent dans leurs sous-menus respectifs.",
-                                                                     "pt":  "BO3 Zumbis – Falas, músicas, cores e opções dos jogadores aparecem apenas nos seus respectivos submenus.",
-                                                                     "it":  "BO3 Zombi – Battute audio, musica, colori e opzioni dei giocatori compaiono solo nei rispettivi sottomenu.",
-                                                                     "ru":  "BO3 Зомби — Реплики, музыка, цвета и параметры игроков теперь отображаются только в своих подменю.",
-                                                                     "tr":  "BO3 Zombiler – Sesli replikler, müzik, renkler ve oyuncu seçenekleri yalnızca kendi alt menülerinde görünür.",
-                                                                     "pl":  "BO3 Zombie – Kwestie głosowe, muzyka, kolory i opcje graczy pojawiają się tylko we właściwych podmenu.",
-                                                                     "ja":  "BO3 ゾンビ – セリフ、音楽、色、プレイヤー設定がそれぞれ専用のサブメニューだけに表示されます。",
-                                                                     "zh":  "BO3 僵尸模式 – 语音台词、音乐、颜色和玩家选项仅在各自的子菜单中显示。",
-                                                                     "ko":  "BO3 좀비 – 음성 대사, 음악, 색상, 플레이어 옵션이 각각 해당 하위 메뉴에만 표시됩니다.",
-                                                                     "nl":  "BO3 Zombies – Spraakfragmenten, muziek, kleuren en spelersopties verschijnen alleen in hun eigen submenu’s."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3 Multiplayer – „Statistics“ steht unter „Service“, „God Mode“ und „Bind Noclip“ unter „Fun“. Die Zeitsteuerung findest du unter „Lobby“ und „End Game“ unter „Server Setting“.",
-                                                                     "en":  "BO3 Multiplayer – Find “Statistics” under “Service”, “God Mode” and “Bind Noclip” under “Fun”, time controls under “Lobby” and “End Game” under “Server Setting”.",
-                                                                     "es":  "BO3 Multijugador – «Statistics» está en «Service», «God Mode» y «Bind Noclip» en «Fun», los controles de tiempo en «Lobby» y «End Game» en «Server Setting».",
-                                                                     "fr":  "BO3 Multijoueur – Retrouvez « Statistics » dans « Service », « God Mode » et « Bind Noclip » dans « Fun », les réglages du temps dans « Lobby » et « End Game » dans « Server Setting ».",
-                                                                     "pt":  "BO3 Multijogador – “Statistics” fica em “Service”, “God Mode” e “Bind Noclip” em “Fun”, os controles de tempo em “Lobby” e “End Game” em “Server Setting”.",
-                                                                     "it":  "BO3 Multigiocatore – “Statistics” si trova in “Service”, “God Mode” e “Bind Noclip” in “Fun”, i controlli del tempo in “Lobby” e “End Game” in “Server Setting”.",
-                                                                     "ru":  "BO3 Мультиплеер — «Statistics» находится в «Service», «God Mode» и «Bind Noclip» в «Fun», управление временем в «Lobby», а «End Game» в «Server Setting».",
-                                                                     "tr":  "BO3 Çok Oyunculu – “Statistics” artık “Service” içinde, “God Mode” ve “Bind Noclip” “Fun” içinde, zaman ayarları “Lobby” içinde ve “End Game” “Server Setting” içinde.",
-                                                                     "pl":  "BO3 Tryb wieloosobowy – „Statistics” jest w „Service”, „God Mode” i „Bind Noclip” w „Fun”, sterowanie czasem w „Lobby”, a „End Game” w „Server Setting”.",
-                                                                     "ja":  "BO3 マルチプレイヤー – 「Statistics」は「Service」、「God Mode」と「Bind Noclip」は「Fun」、時間設定は「Lobby」、「End Game」は「Server Setting」にあります。",
-                                                                     "zh":  "BO3 多人模式 – “Statistics”位于“Service”，“God Mode”和“Bind Noclip”位于“Fun”，时间控制位于“Lobby”，“End Game”位于“Server Setting”。",
-                                                                     "ko":  "BO3 멀티플레이어 – “Statistics”는 “Service”, “God Mode”와 “Bind Noclip”은 “Fun”, 시간 설정은 “Lobby”, “End Game”은 “Server Setting”에 있습니다.",
-                                                                     "nl":  "BO3 Multiplayer – ‘Statistics’ staat onder ‘Service’, ‘God Mode’ en ‘Bind Noclip’ onder ‘Fun’, de tijdinstellingen onder ‘Lobby’ en ‘End Game’ onder ‘Server Setting’."
-                                                                 }
-                                                    }
-                                                ],
-                                      "added":  [
-
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  16903363
+    "size":  16907440
 }
