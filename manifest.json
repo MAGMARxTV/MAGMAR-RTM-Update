@@ -1,5 +1,5 @@
 {
-    "version":  "1.027",
+    "version":  "1.028",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -7,83 +7,58 @@
                 ],
     "notes":  {
                   "fixed":  [
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Übersetzung – Zwei seltene Fehlermeldungen (Klassen) werden jetzt auch auf Portugiesisch und Italienisch in der richtigen Sprache angezeigt (waren vorher Französisch).",
-                                                 "en":  "Translation – Two rare error messages (classes) now also show in the correct language in Portuguese and Italian (were French before).",
-                                                 "es":  "Traducción – Dos mensajes de error poco frecuentes (clases) ahora también aparecen en el idioma correcto en portugués e italiano (antes estaban en francés).",
-                                                 "fr":  "Traduction – Deux messages d\u0027erreur rares (classes) s\u0027affichent maintenant aussi dans la bonne langue en portugais et en italien (ils étaient en français).",
-                                                 "pt":  "Tradução – Duas mensagens de erro raras (classes) agora também aparecem no idioma correto em português e italiano (antes estavam em francês).",
-                                                 "it":  "Traduzione – Due messaggi di errore rari (classi) ora compaiono nella lingua corretta anche in portoghese e italiano (prima erano in francese).",
-                                                 "ru":  "Перевод – Два редких сообщения об ошибке (классы) теперь отображаются на правильном языке и на португальском, и на итальянском (раньше были на французском).",
-                                                 "tr":  "Çeviri – İki nadir hata mesajı (sınıflar) artık Portekizce ve İtalyanca\u0027da da doğru dilde görünüyor (önceden Fransızcaydı).",
-                                                 "pl":  "Tłumaczenie – Dwa rzadkie komunikaty o błędzie (klasy) są teraz wyświetlane w poprawnym języku także po portugalsku i włosku (wcześniej były po francusku).",
-                                                 "ja":  "翻訳 – まれなエラーメッセージ2件（クラス）が、ポルトガル語とイタリア語でも正しい言語で表示されるようになりました（以前はフランス語でした）。",
-                                                 "zh":  "翻译 – 两条少见的错误消息（职业）现在在葡萄牙语和意大利语中也会以正确语言显示（之前是法语）。",
-                                                 "ko":  "번역 – 드문 오류 메시지 2개(클래스)가 이제 포르투갈어와 이탈리아어에서도 올바른 언어로 표시됩니다(이전에는 프랑스어였습니다).",
-                                                 "nl":  "Vertaling – Twee zeldzame foutmeldingen (klassen) worden nu ook in het Portugees en Italiaans in de juiste taal getoond (waren eerder Frans)."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Waffen-K/D – „Tode beim Einsatz“ wird jetzt automatisch aus „Tode“ übernommen (beim Import und beim Eintippen, nur wenn leer), damit die Waffen-K/D stimmt.",
-                                                 "en":  "Weapon K/D – ‘Deaths while using’ is now filled automatically from ‘Deaths’ (on import and while typing, only when empty) so the weapon K/D is correct.",
-                                                 "es":  "K/D de arma – «Muertes al usarla» ahora se rellena automáticamente desde «Muertes» (al importar y al escribir, solo si está vacío) para que la K/D del arma sea correcta.",
-                                                 "fr":  "K/D d\u0027arme – « Morts en l\u0027utilisant » est maintenant repris automatiquement de « Morts » (à l\u0027import et à la saisie, seulement si vide) pour que la K/D de l\u0027arme soit correcte.",
-                                                 "pt":  "K/D de arma – «Mortes ao usá-la» agora é preenchido automaticamente a partir de «Mortes» (na importação e ao digitar, só quando vazio) para que a K/D da arma fique correta.",
-                                                 "it":  "K/D arma – «Morti durante l\u0027uso» ora viene compilato automaticamente da «Morti» (all\u0027importazione e mentre digiti, solo se vuoto) così la K/D dell\u0027arma è corretta.",
-                                                 "ru":  "K/D оружия – «Смерти при использовании» теперь заполняется автоматически из «Смертей» (при импорте и при вводе, только если пусто), чтобы K/D оружия была правильной.",
-                                                 "tr":  "Silah K/D – «Kullanırken ölümler» artık «Ölümler»den otomatik doldurulur (içe aktarmada ve yazarken, yalnızca boşsa), böylece silah K/D\u0027si doğru olur.",
-                                                 "pl":  "K/D broni – „Zgony podczas użycia” są teraz automatycznie uzupełniane z „Zgonów” (przy imporcie i podczas wpisywania, tylko gdy puste), aby K/D broni było poprawne.",
-                                                 "ja":  "武器K/D –「使用中の死亡」が「死亡」から自動的に入力されるようになりました（インポート時と入力時、空のときのみ）。これで武器のK/Dが正しくなります。",
-                                                 "zh":  "武器 K/D –「使用时死亡」现在会自动从「死亡」填入（导入时和输入时，仅在为空时），让武器 K/D 正确。",
-                                                 "ko":  "무기 K/D – ‘사용 중 사망’이 이제 ‘사망’에서 자동으로 채워집니다(가져오기 및 입력 시, 비어 있을 때만). 그래서 무기 K/D가 정확해집니다.",
-                                                 "nl":  "Wapen-K/D – ‘Doden tijdens gebruik’ wordt nu automatisch uit ‘Doden’ ingevuld (bij import en tijdens typen, alleen als leeg) zodat de wapen-K/D klopt."
-                                             }
-                                }
+
                             ],
                   "added":  [
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Info-Hinweise – Neben jedem Fenstertitel gibt es jetzt ein ⓘ. Fährst du mit der Maus darüber, wird kurz erklärt, was das Fenster macht und was zu tun ist. Beim Fenster ELF/LUA/Logs/Spoof steht zusätzlich eine kurze Anleitung zum Beitreten.",
-                                                 "en":  "Info hints – Every window title now has an ⓘ next to it. Hover over it for a short explanation of what the window does and what to do. The ELF/LUA/Logs/Spoof window also shows a short step-by-step for joining.",
-                                                 "es":  "Avisos de información – Cada título de ventana tiene ahora una ⓘ al lado. Pasa el ratón por encima para ver una breve explicación de qué hace la ventana y qué hacer. La ventana ELF/LUA/Logs/Spoof incluye además una guía rápida para unirse.",
-                                                 "fr":  "Infos-bulles – Chaque titre de fenêtre a maintenant un ⓘ à côté. Survole-le pour une courte explication de ce que fait la fenêtre et de ce qu\u0027il faut faire. La fenêtre ELF/LUA/Logs/Spoof affiche aussi un petit guide pour rejoindre.",
-                                                 "pt":  "Dicas de informação – Cada título de janela tem agora um ⓘ ao lado. Passa o rato por cima para uma breve explicação do que a janela faz e o que fazer. A janela ELF/LUA/Logs/Spoof mostra ainda um pequeno guia para entrar.",
-                                                 "it":  "Suggerimenti informativi – Ogni titolo di finestra ha ora una ⓘ accanto. Passaci sopra con il mouse per una breve spiegazione di cosa fa la finestra e cosa fare. La finestra ELF/LUA/Logs/Spoof mostra anche una piccola guida per entrare.",
-                                                 "ru":  "Подсказки – Рядом с каждым заголовком окна теперь есть ⓘ. Наведите на неё курсор, чтобы увидеть краткое пояснение, что делает окно и что нужно сделать. У окна ELF/LUA/Logs/Spoof также есть короткая инструкция по подключению.",
-                                                 "tr":  "Bilgi ipuçları – Her pencere başlığının yanında artık bir ⓘ var. Üzerine gelince pencerenin ne yaptığını ve ne yapman gerektiğini kısaca açıklar. ELF/LUA/Logs/Spoof penceresinde ayrıca katılmak için kısa bir rehber var.",
-                                                 "pl":  "Podpowiedzi – Przy każdym tytule okna jest teraz ⓘ. Najedź na nią, aby zobaczyć krótkie wyjaśnienie, co robi okno i co zrobić. Okno ELF/LUA/Logs/Spoof pokazuje też krótki przewodnik dołączania.",
-                                                 "ja":  "情報ヒント – 各ウィンドウのタイトルの横に ⓘ が付きました。マウスを乗せると、そのウィンドウの役割と操作が短く表示されます。ELF/LUA/Logs/Spoof のウィンドウには参加手順も表示されます。",
-                                                 "zh":  "信息提示 – 现在每个窗口标题旁都有一个 ⓘ。将鼠标悬停即可看到该窗口的用途和操作的简短说明。ELF/LUA/Logs/Spoof 窗口还会显示加入的简要步骤。",
-                                                 "ko":  "정보 도움말 – 이제 각 창 제목 옆에 ⓘ가 있습니다. 마우스를 올리면 해당 창의 기능과 할 일이 짧게 표시됩니다. ELF/LUA/Logs/Spoof 창에는 참여 방법 안내도 표시됩니다.",
-                                                 "nl":  "Info-tips – Naast elke venstertitel staat nu een ⓘ. Beweeg je muis erover voor een korte uitleg van wat het venster doet en wat je moet doen. Het venster ELF/LUA/Logs/Spoof toont ook een korte handleiding om mee te doen."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Fehler melden – Auf der Logs-Seite gibt es jetzt den Knopf „Fehler-Log kopieren“. Bei einem Fehler kopierst du damit die Fehler-Datei und kannst sie in einem Discord-Ticket einfügen. Das ⓘ daneben erklärt, wie es geht.",
-                                                 "en":  "Report errors – The Logs page now has a “Copy error log” button. On an error it copies the error file so you can paste it into a Discord ticket. The ⓘ next to it explains how.",
-                                                 "es":  "Reportar errores – La página de registros tiene ahora el botón «Copiar registro de errores». Ante un error copia el archivo de errores para que lo pegues en un ticket de Discord. La ⓘ al lado explica cómo.",
-                                                 "fr":  "Signaler les erreurs – La page Logs a maintenant un bouton « Copier le journal d\u0027erreurs ». En cas d\u0027erreur, il copie le fichier d\u0027erreurs pour que tu le colles dans un ticket Discord. Le ⓘ à côté explique comment.",
-                                                 "pt":  "Reportar erros – A página de registos tem agora o botão «Copiar registo de erros». Num erro copia o ficheiro de erros para o colares num ticket do Discord. O ⓘ ao lado explica como.",
-                                                 "it":  "Segnalare errori – La pagina Log ora ha il pulsante «Copia log errori». In caso di errore copia il file degli errori così lo incolli in un ticket su Discord. La ⓘ accanto spiega come.",
-                                                 "ru":  "Сообщить об ошибке – На странице логов теперь есть кнопка «Копировать журнал ошибок». При ошибке она копирует файл ошибок, чтобы вставить его в тикет в Discord. Значок ⓘ рядом поясняет, как.",
-                                                 "tr":  "Hata bildir – Loglar sayfasında artık «Hata günlüğünü kopyala» düğmesi var. Bir hatada hata dosyasını kopyalar, Discord ticket\u0027ına yapıştırabilirsin. Yanındaki ⓘ nasıl yapılacağını anlatır.",
-                                                 "pl":  "Zgłaszanie błędów – Na stronie logów jest teraz przycisk „Kopiuj dziennik błędów“. Przy błędzie kopiuje plik z błędami, aby wkleić go do zgłoszenia na Discordzie. ⓘ obok wyjaśnia, jak.",
-                                                 "ja":  "エラー報告 – ログページに「エラーログをコピー」ボタンが追加されました。エラー時にエラーファイルをコピーし、Discord のチケットに貼り付けられます。隣の ⓘ が手順を説明します。",
-                                                 "zh":  "报告错误 – 日志页面现在有「复制错误日志」按钮。出错时它会复制错误文件，便于你粘贴到 Discord 工单中。旁边的 ⓘ 会说明如何操作。",
-                                                 "ko":  "오류 신고 – 로그 페이지에 ‘오류 로그 복사’ 버튼이 추가되었습니다. 오류가 나면 오류 파일을 복사해 Discord 티켓에 붙여넣을 수 있습니다. 옆의 ⓘ가 방법을 설명합니다.",
-                                                 "nl":  "Fouten melden – De Logs-pagina heeft nu de knop ‘Foutenlog kopiëren’. Bij een fout kopieert die het foutbestand zodat je het in een Discord-ticket kunt plakken. De ⓘ ernaast legt uit hoe."
+                                                 "de":  "Neu: Das Tool warnt jetzt bei einem möglichen DDoS-Angriff auf dein Relay. Es öffnet sich ein Fenster mit einer genauen Anleitung, was du tun kannst (neuer playit-Tunnel oder neue IP-Adresse). Das Fenster bleibt offen, bis du es schließt. Der Angriff wird automatisch im Log und im Fehler-Log dokumentiert. Das Tool warnt nur, es stoppt den Angriff nicht.",
+                                                 "en":  "New: The tool now warns you about a possible DDoS attack on your relay. A window opens with clear steps on what you can do (new playit tunnel or new IP address). The window stays open until you close it. The attack is automatically recorded in the log and the error log. The tool only warns you, it does not stop the attack.",
+                                                 "es":  "Nuevo: la herramienta ahora avisa de un posible ataque DDoS a tu relay. Se abre una ventana con pasos claros sobre lo que puedes hacer (nuevo túnel de playit o nueva dirección IP). La ventana permanece abierta hasta que la cierres. El ataque se guarda automáticamente en el registro y en el registro de errores. La herramienta solo avisa, no detiene el ataque.",
+                                                 "fr":  "Nouveau : le tool vous avertit désormais d’une possible attaque DDoS contre votre relay. Une fenêtre s’ouvre avec des étapes claires sur ce que vous pouvez faire (nouveau tunnel playit ou nouvelle adresse IP). Elle reste ouverte jusqu’à ce que vous la fermiez. L’attaque est enregistrée automatiquement dans le journal et le journal d’erreurs. Le tool avertit seulement, il n’arrête pas l’attaque.",
+                                                 "pt":  "Novo: a ferramenta agora avisa sobre um possível ataque DDoS ao seu relay. Uma janela é aberta com passos claros sobre o que você pode fazer (novo túnel do playit ou novo endereço IP). A janela fica aberta até você fechá-la. O ataque é registrado automaticamente no log e no registro de erros. A ferramenta apenas avisa, não impede o ataque.",
+                                                 "it":  "Novità: il tool ora ti avvisa di un possibile attacco DDoS al tuo relay. Si apre una finestra con passaggi chiari su cosa puoi fare (nuovo tunnel playit o nuovo indirizzo IP). La finestra resta aperta finché non la chiudi. L’attacco viene salvato automaticamente nel log e nel log errori. Il tool avvisa soltanto, non ferma l’attacco.",
+                                                 "ru":  "Новое: программа теперь предупреждает о возможной DDoS-атаке на ваш relay. Открывается окно с понятными шагами, что можно сделать (новый туннель playit или новый IP-адрес). Окно остаётся открытым, пока вы его не закроете. Атака автоматически записывается в журнал и в журнал ошибок. Программа только предупреждает, но не останавливает атаку.",
+                                                 "tr":  "Yeni: Araç artık relay’inize yönelik olası bir DDoS saldırısında sizi uyarır. Neler yapabileceğinizi adım adım gösteren bir pencere açılır (yeni playit tüneli veya yeni IP adresi). Pencere siz kapatana kadar açık kalır. Saldırı otomatik olarak günlüğe ve hata günlüğüne kaydedilir. Araç yalnızca uyarır, saldırıyı durdurmaz.",
+                                                 "pl":  "Nowość: narzędzie ostrzega teraz o możliwym ataku DDoS na twój relay. Otwiera się okno z dokładnymi krokami, co możesz zrobić (nowy tunel playit lub nowy adres IP). Okno pozostaje otwarte, dopóki go nie zamkniesz. Atak jest automatycznie zapisywany w logu i w dzienniku błędów. Narzędzie tylko ostrzega, nie zatrzymuje ataku.",
+                                                 "ja":  "新機能：relay への DDoS 攻撃の可能性があるとき、ツールが警告するようになりました。対処方法（新しい playit トンネルまたは新しい IP アドレス）を手順で説明するウィンドウが開きます。ウィンドウは自分で閉じるまで開いたままです。攻撃はログとエラーログに自動で記録されます。ツールは警告するだけで、攻撃を止めることはできません。",
+                                                 "zh":  "新增：当你的 relay 可能遭到 DDoS 攻击时，工具现在会发出警告。会打开一个窗口，逐步说明你可以怎么做（新建 playit 隧道或更换 IP 地址）。窗口会一直打开，直到你将其关闭。攻击会自动记录到日志和错误日志中。工具只会发出警告，不会阻止攻击。",
+                                                 "ko":  "신규: 이제 relay에 대한 DDoS 공격이 의심되면 도구가 경고합니다. 할 수 있는 일(새 playit 터널 또는 새 IP 주소)을 단계별로 설명하는 창이 열립니다. 창은 직접 닫을 때까지 열려 있습니다. 공격은 로그와 오류 로그에 자동으로 기록됩니다. 도구는 경고만 하며 공격을 막지는 않습니다.",
+                                                 "nl":  "Nieuw: de tool waarschuwt je nu bij een mogelijke DDoS-aanval op je relay. Er opent een venster met duidelijke stappen over wat je kunt doen (nieuwe playit-tunnel of nieuw IP-adres). Het venster blijft open tot je het sluit. De aanval wordt automatisch vastgelegd in het log en het foutenlog. De tool waarschuwt alleen, hij stopt de aanval niet."
                                              }
                                 }
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.028",
+                        "notes":  {
+                                      "fixed":  [
+
+                                                ],
+                                      "added":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Neu: Das Tool warnt jetzt bei einem möglichen DDoS-Angriff auf dein Relay. Es öffnet sich ein Fenster mit einer genauen Anleitung, was du tun kannst (neuer playit-Tunnel oder neue IP-Adresse). Das Fenster bleibt offen, bis du es schließt. Der Angriff wird automatisch im Log und im Fehler-Log dokumentiert. Das Tool warnt nur, es stoppt den Angriff nicht.",
+                                                                     "en":  "New: The tool now warns you about a possible DDoS attack on your relay. A window opens with clear steps on what you can do (new playit tunnel or new IP address). The window stays open until you close it. The attack is automatically recorded in the log and the error log. The tool only warns you, it does not stop the attack.",
+                                                                     "es":  "Nuevo: la herramienta ahora avisa de un posible ataque DDoS a tu relay. Se abre una ventana con pasos claros sobre lo que puedes hacer (nuevo túnel de playit o nueva dirección IP). La ventana permanece abierta hasta que la cierres. El ataque se guarda automáticamente en el registro y en el registro de errores. La herramienta solo avisa, no detiene el ataque.",
+                                                                     "fr":  "Nouveau : le tool vous avertit désormais d’une possible attaque DDoS contre votre relay. Une fenêtre s’ouvre avec des étapes claires sur ce que vous pouvez faire (nouveau tunnel playit ou nouvelle adresse IP). Elle reste ouverte jusqu’à ce que vous la fermiez. L’attaque est enregistrée automatiquement dans le journal et le journal d’erreurs. Le tool avertit seulement, il n’arrête pas l’attaque.",
+                                                                     "pt":  "Novo: a ferramenta agora avisa sobre um possível ataque DDoS ao seu relay. Uma janela é aberta com passos claros sobre o que você pode fazer (novo túnel do playit ou novo endereço IP). A janela fica aberta até você fechá-la. O ataque é registrado automaticamente no log e no registro de erros. A ferramenta apenas avisa, não impede o ataque.",
+                                                                     "it":  "Novità: il tool ora ti avvisa di un possibile attacco DDoS al tuo relay. Si apre una finestra con passaggi chiari su cosa puoi fare (nuovo tunnel playit o nuovo indirizzo IP). La finestra resta aperta finché non la chiudi. L’attacco viene salvato automaticamente nel log e nel log errori. Il tool avvisa soltanto, non ferma l’attacco.",
+                                                                     "ru":  "Новое: программа теперь предупреждает о возможной DDoS-атаке на ваш relay. Открывается окно с понятными шагами, что можно сделать (новый туннель playit или новый IP-адрес). Окно остаётся открытым, пока вы его не закроете. Атака автоматически записывается в журнал и в журнал ошибок. Программа только предупреждает, но не останавливает атаку.",
+                                                                     "tr":  "Yeni: Araç artık relay’inize yönelik olası bir DDoS saldırısında sizi uyarır. Neler yapabileceğinizi adım adım gösteren bir pencere açılır (yeni playit tüneli veya yeni IP adresi). Pencere siz kapatana kadar açık kalır. Saldırı otomatik olarak günlüğe ve hata günlüğüne kaydedilir. Araç yalnızca uyarır, saldırıyı durdurmaz.",
+                                                                     "pl":  "Nowość: narzędzie ostrzega teraz o możliwym ataku DDoS na twój relay. Otwiera się okno z dokładnymi krokami, co możesz zrobić (nowy tunel playit lub nowy adres IP). Okno pozostaje otwarte, dopóki go nie zamkniesz. Atak jest automatycznie zapisywany w logu i w dzienniku błędów. Narzędzie tylko ostrzega, nie zatrzymuje ataku.",
+                                                                     "ja":  "新機能：relay への DDoS 攻撃の可能性があるとき、ツールが警告するようになりました。対処方法（新しい playit トンネルまたは新しい IP アドレス）を手順で説明するウィンドウが開きます。ウィンドウは自分で閉じるまで開いたままです。攻撃はログとエラーログに自動で記録されます。ツールは警告するだけで、攻撃を止めることはできません。",
+                                                                     "zh":  "新增：当你的 relay 可能遭到 DDoS 攻击时，工具现在会发出警告。会打开一个窗口，逐步说明你可以怎么做（新建 playit 隧道或更换 IP 地址）。窗口会一直打开，直到你将其关闭。攻击会自动记录到日志和错误日志中。工具只会发出警告，不会阻止攻击。",
+                                                                     "ko":  "신규: 이제 relay에 대한 DDoS 공격이 의심되면 도구가 경고합니다. 할 수 있는 일(새 playit 터널 또는 새 IP 주소)을 단계별로 설명하는 창이 열립니다. 창은 직접 닫을 때까지 열려 있습니다. 공격은 로그와 오류 로그에 자동으로 기록됩니다. 도구는 경고만 하며 공격을 막지는 않습니다.",
+                                                                     "nl":  "Nieuw: de tool waarschuwt je nu bij een mogelijke DDoS-aanval op je relay. Er opent een venster met duidelijke stappen over wat je kunt doen (nieuwe playit-tunnel of nieuw IP-adres). Het venster blijft open tot je het sluit. De aanval wordt automatisch vastgelegd in het log en het foutenlog. De tool waarschuwt alleen, hij stopt de aanval niet."
+                                                                 }
+                                                    }
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.027",
                         "notes":  {
@@ -589,144 +564,8 @@
                                                     }
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.021",
-                        "notes":  {
-                                      "fixed":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3 Zombies – Unter „Account Name Colour“ wird jede Farbe in ihrem Farbton angezeigt. Die Aufsatzliste verwendet die aktuelle Auswahl. Bei „Entity Distance“ funktionieren Erhöhen, Verringern und Zurücksetzen getrennt.",
-                                                                     "en":  "BO3 Zombies – “Account Name Colour” now shows each color in its own shade. The attachment list follows the current selection. “Entity Distance” has separate increase, decrease and reset actions.",
-                                                                     "es":  "BO3 Zombis – «Account Name Colour» muestra cada color en su tono. La lista de accesorios sigue la selección actual. «Entity Distance» permite aumentar, reducir y restablecer la distancia por separado.",
-                                                                     "fr":  "BO3 Zombies – « Account Name Colour » affiche chaque couleur dans sa teinte. La liste des accessoires suit la sélection. « Entity Distance » permet d’augmenter, de réduire ou de réinitialiser la distance séparément.",
-                                                                     "pt":  "BO3 Zumbis – “Account Name Colour” mostra cada cor no seu tom. A lista de acessórios acompanha a seleção atual. “Entity Distance” tem ações separadas para aumentar, diminuir e redefinir a distância.",
-                                                                     "it":  "BO3 Zombi – “Account Name Colour” mostra ogni colore nella sua tonalità. L’elenco degli accessori segue la selezione. “Entity Distance” offre comandi distinti per aumentare, ridurre e ripristinare la distanza.",
-                                                                     "ru":  "BO3 Зомби — Названия цветов в «Account Name Colour» окрашены в соответствующий цвет. Список модулей учитывает текущий выбор. В «Entity Distance» разделены увеличение, уменьшение и сброс расстояния.",
-                                                                     "tr":  "BO3 Zombiler – “Account Name Colour” renkleri kendi tonlarında gösterir. Eklenti listesi seçime göre güncellenir. “Entity Distance” için artırma, azaltma ve sıfırlama ayrıldı.",
-                                                                     "pl":  "BO3 Zombie – „Account Name Colour” pokazuje nazwy kolorów w ich odcieniach. Lista dodatków uwzględnia bieżący wybór. W „Entity Distance” oddzielono zwiększanie, zmniejszanie i resetowanie odległości.",
-                                                                     "ja":  "BO3 ゾンビ – 「Account Name Colour」の各色名を該当の色で表示します。アタッチメント一覧が現在の選択に対応し、「Entity Distance」の増加・減少・リセットを個別に操作できます。",
-                                                                     "zh":  "BO3 僵尸模式 – “Account Name Colour”中的颜色名称按对应颜色显示。配件列表与当前选择同步。“Entity Distance”可分别增加、减小和重置距离。",
-                                                                     "ko":  "BO3 좀비 – “Account Name Colour”의 색상 이름을 해당 색으로 표시합니다. 부착물 목록에 현재 선택을 반영합니다. “Entity Distance”의 증가, 감소, 초기화 동작을 분리했습니다.",
-                                                                     "nl":  "BO3 Zombies – ‘Account Name Colour’ toont elke kleurnaam in de bijbehorende kleur. De lijst met accessoires volgt de selectie. ‘Entity Distance’ heeft aparte opties voor vergroten, verkleinen en herstellen."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3 Zombies und Multiplayer – Die Meldungen für „Style“ und „Toggle Style“ erscheinen unten links.",
-                                                                     "en":  "BO3 Zombies and Multiplayer – “Style” and “Toggle Style” messages appear at the bottom left.",
-                                                                     "es":  "BO3 Zombis y Multijugador – Los avisos de «Style» y «Toggle Style» aparecen abajo a la izquierda.",
-                                                                     "fr":  "BO3 Zombies et Multijoueur – Les messages de « Style » et « Toggle Style » s’affichent en bas à gauche.",
-                                                                     "pt":  "BO3 Zumbis e Multijogador – Os avisos de “Style” e “Toggle Style” aparecem no canto inferior esquerdo.",
-                                                                     "it":  "BO3 Zombi e Multigiocatore – I messaggi di “Style” e “Toggle Style” appaiono in basso a sinistra.",
-                                                                     "ru":  "BO3 Зомби и Мультиплеер — Уведомления «Style» и «Toggle Style» появляются внизу слева.",
-                                                                     "tr":  "BO3 Zombiler ve Çok Oyunculu – “Style” ve “Toggle Style” bildirimleri sol altta gösterilir.",
-                                                                     "pl":  "BO3 Zombie i tryb wieloosobowy – Komunikaty „Style” i „Toggle Style” pojawiają się w lewym dolnym rogu.",
-                                                                     "ja":  "BO3 ゾンビ・マルチプレイヤー – 「Style」と「Toggle Style」の通知が左下に表示されます。",
-                                                                     "zh":  "BO3 僵尸和多人模式 – “Style”和“Toggle Style”的提示显示在左下角。",
-                                                                     "ko":  "BO3 좀비 및 멀티플레이어 – “Style”과 “Toggle Style” 알림이 왼쪽 아래에 표시됩니다.",
-                                                                     "nl":  "BO3 Zombies en Multiplayer – Meldingen voor ‘Style’ en ‘Toggle Style’ verschijnen linksonder."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3 Multiplayer – „BlackJack Contracts“ verwendet den eingegebenen Zielstand für den ausgewählten Spieler und prüft den Zähler nach dem Speichern. Clantag-Farben behalten die Spielerauswahl bei. Mehrere Menüaufrufe und die Zuordnung von „Season Vet“ und „Modded Medals“ wurden korrigiert.",
-                                                                     "en":  "BO3 Multiplayer – “BlackJack Contracts” uses the target total for the selected player and checks the count after saving. Clan tag colors retain the player selection. Several menu actions and player selection for “Season Vet” and “Modded Medals” were corrected.",
-                                                                     "es":  "BO3 Multijugador – «BlackJack Contracts» usa el total objetivo del jugador elegido y comprueba el contador tras guardar. Los colores del clan conservan el jugador elegido. Se corrigieron varias acciones y la selección de jugador en «Season Vet» y «Modded Medals».",
-                                                                     "fr":  "BO3 Multijoueur – « BlackJack Contracts » utilise le total visé pour le joueur choisi et vérifie le compteur après sauvegarde. Les couleurs de clan conservent le joueur choisi. Plusieurs actions et la sélection du joueur dans « Season Vet » et « Modded Medals » ont été corrigées.",
-                                                                     "pt":  "BO3 Multijogador – “BlackJack Contracts” usa o total desejado para o jogador selecionado e confere o contador após salvar. As cores da tag do clã mantêm a seleção do jogador. Corrigimos várias ações e a seleção em “Season Vet” e “Modded Medals”.",
-                                                                     "it":  "BO3 Multigiocatore – “BlackJack Contracts” usa il totale desiderato per il giocatore scelto e verifica il contatore dopo il salvataggio. I colori della tag del clan mantengono il giocatore scelto. Corrette varie azioni e la selezione in “Season Vet” e “Modded Medals”.",
-                                                                     "ru":  "BO3 Мультиплеер — «BlackJack Contracts» использует целевое количество для выбранного игрока и проверяет счётчик после сохранения. При выборе цвета клановой метки игрок сохраняется. Исправлены несколько действий и выбор игрока в «Season Vet» и «Modded Medals».",
-                                                                     "tr":  "BO3 Çok Oyunculu – “BlackJack Contracts” seçilen oyuncu için hedef toplamı kullanır ve kayıttan sonra sayacı kontrol eder. Klan etiketi renklerinde oyuncu seçimi korunur. Bazı menü işlemleri ile “Season Vet” ve “Modded Medals” için oyuncu seçimi düzeltildi.",
-                                                                     "pl":  "BO3 Tryb wieloosobowy – „BlackJack Contracts” używa docelowej liczby dla wybranego gracza i sprawdza licznik po zapisie. Wybór koloru tagu klanu zachowuje gracza. Poprawiono kilka akcji i wybór gracza w „Season Vet” i „Modded Medals”.",
-                                                                     "ja":  "BO3 マルチプレイヤー – 「BlackJack Contracts」は選択したプレイヤーの目標総数を使い、保存後に件数を確認します。クランタグの色を選ぶ際にプレイヤーの選択を維持します。複数のメニュー操作と「Season Vet」「Modded Medals」の対象選択を修正しました。",
-                                                                     "zh":  "BO3 多人模式 – “BlackJack Contracts”使用所选玩家的目标总数，并在保存后检查计数。选择战队标签颜色时保留所选玩家。修正了多项菜单操作以及“Season Vet”和“Modded Medals”的玩家选择。",
-                                                                     "ko":  "BO3 멀티플레이어 – “BlackJack Contracts”는 선택한 플레이어의 목표 총량을 사용하고 저장 후 수량을 확인합니다. 클랜 태그 색상을 선택할 때 플레이어 선택이 유지됩니다. 여러 메뉴 동작과 “Season Vet”, “Modded Medals”의 대상 선택을 수정했습니다.",
-                                                                     "nl":  "BO3 Multiplayer – ‘BlackJack Contracts’ gebruikt het gewenste totaal voor de gekozen speler en controleert de teller na het opslaan. Bij het kiezen van clantagkleuren blijft de speler geselecteerd. Diverse menuacties en de spelerkeuze voor ‘Season Vet’ en ‘Modded Medals’ zijn gecorrigeerd."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3 Zombies und Multiplayer – Alle 14 Designfarben haben eine farbige Vorschau. Zombies bietet zehn Namensfarben und 200 farbige Clantag-Vorlagen. Die Farbnamen der Multiplayer-Clantags wurden angeglichen.",
-                                                                     "en":  "BO3 Zombies and Multiplayer – All 14 theme colors have a color preview. Zombies offers ten name colors and 200 colored clan tag presets. Multiplayer clan tag color names now match those in Zombies.",
-                                                                     "es":  "BO3 Zombis y Multijugador – Los 14 colores de diseño tienen vista previa. Zombis ofrece diez colores de nombre y 200 etiquetas de clan de colores predefinidas. Los nombres de los colores de las etiquetas se han unificado en ambos modos.",
-                                                                     "fr":  "BO3 Zombies et Multijoueur – Les 14 couleurs du thème ont un aperçu. Zombies propose dix couleurs de nom et 200 tags de clan colorés prédéfinis. Les noms des couleurs des tags sont harmonisés dans les deux modes.",
-                                                                     "pt":  "BO3 Zumbis e Multijogador – As 14 cores do tema têm prévia. Zumbis oferece dez cores de nome e 200 tags de clã coloridas predefinidas. Os nomes das cores das tags foram padronizados nos dois modos.",
-                                                                     "it":  "BO3 Zombi e Multigiocatore – Tutti i 14 colori del tema hanno un’anteprima. Zombi offre dieci colori per il nome e 200 tag clan colorati predefiniti. I nomi dei colori dei tag sono uniformi nelle due modalità.",
-                                                                     "ru":  "BO3 Зомби и сетевая игра – Добавлен предпросмотр всех 14 цветов оформления. В режиме «Зомби» доступны десять цветов имени и 200 готовых цветных тегов клана. Названия цветов тегов совпадают в обоих режимах.",
-                                                                     "tr":  "BO3 Zombiler ve Çok Oyunculu – 14 tema renginin tamamı önizlenebilir. Zombiler modunda on isim rengi ve 200 hazır renkli klan etiketi var. Klan etiketi renk adları iki modda da aynı.",
-                                                                     "pl":  "BO3 Zombie i tryb wieloosobowy – Dodano podgląd wszystkich 14 kolorów motywu. W Zombie dostępnych jest dziesięć kolorów nazwy i 200 gotowych kolorowych tagów klanu. Ujednolicono nazwy kolorów tagów w obu trybach.",
-                                                                     "ja":  "BO3 ゾンビとマルチプレイヤー – テーマカラー全14色をプレビューできます。ゾンビでは名前の色10色とカラークランタグのプリセット200種類を選べます。両モードでクランタグの色名を統一しました。",
-                                                                     "zh":  "BO3 僵尸和多人模式 – 14 种主题色均可预览。僵尸模式提供 10 种名字颜色和 200 个彩色战队标签预设。两种模式的战队标签颜色名称已统一。",
-                                                                     "ko":  "BO3 좀비와 멀티플레이어 – 테마 색상 14개를 모두 미리 볼 수 있습니다. 좀비 모드에서 이름 색상 10개와 컬러 클랜 태그 프리셋 200개를 선택할 수 있습니다. 두 모드의 클랜 태그 색상 이름을 통일했습니다.",
-                                                                     "nl":  "BO3 Zombies en Multiplayer – Alle 14 themakleuren hebben een kleurvoorbeeld. Zombies biedt tien naamkleuren en 200 vooraf ingestelde gekleurde clantags. De kleurnamen voor clantags zijn in beide standen gelijk."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3 Zombies und Multiplayer – Regler, Zahleneingaben, Ranggrenzen und Fortschrittsmeldungen wurden korrigiert. Kleinere Werte bei „Max Options“ bleiben beim Laden erhalten. Zombies verarbeitet Auswahllisten und Liquid-Restmengen korrekt. Multiplayer prüft die Spielerauswahl und verhindert doppelte Crypto-Vorgänge.",
-                                                                     "en":  "BO3 Zombies and Multiplayer – Fixed sliders, number entry, rank limits and progress messages. Lower Max Options settings are retained on load. Zombies handles selection lists and remaining Liquid amounts correctly. Multiplayer checks the selected player and prevents overlapping Crypto actions.",
-                                                                     "es":  "BO3 Zombis y Multijugador – Se corrigieron los controles deslizantes, la entrada numérica, los límites de rango y los avisos de progreso. Se conservan los valores bajos de Max Options al cargar. Zombis gestiona las listas y el saldo restante de Liquid. Multijugador comprueba el jugador elegido y evita operaciones de Crypto simultáneas.",
-                                                                     "fr":  "BO3 Zombies et Multijoueur – Correction des curseurs, de la saisie des nombres, des limites de rang et des messages de progression. Les valeurs basses de Max Options sont conservées au chargement. Zombies gère les listes et les quantités restantes de Liquid. Le mode Multijoueur vérifie le joueur choisi et empêche les opérations Crypto simultanées.",
-                                                                     "pt":  "BO3 Zumbis e Multijogador – Corrigimos os controles deslizantes, a entrada de números, os limites de nível e os avisos de progresso. Valores menores de Max Options são mantidos ao carregar. Zumbis trata as listas e o restante de Liquid. O Multijogador verifica o jogador selecionado e evita operações simultâneas de Crypto.",
-                                                                     "it":  "BO3 Zombi e Multigiocatore – Corretti cursori, inserimento dei numeri, limiti di grado e messaggi di avanzamento. I valori bassi di Max Options restano al caricamento. Zombi gestisce gli elenchi e le quantità residue di Liquid. Il Multigiocatore verifica il giocatore scelto ed evita operazioni Crypto sovrapposte.",
-                                                                     "ru":  "BO3 Зомби и сетевая игра – Исправлены ползунки, ввод чисел, границы рангов и сообщения о ходе операций. Низкие значения Max Options сохраняются при загрузке. В «Зомби» исправлена обработка списков и остатка Liquid. В сетевой игре проверяется выбранный игрок и исключён одновременный запуск нескольких операций Crypto.",
-                                                                     "tr":  "BO3 Zombiler ve Çok Oyunculu – Kaydırıcılar, sayı girişi, rütbe sınırları ve ilerleme mesajları düzeltildi. Düşük Max Options değerleri yüklenirken korunur. Zombiler modunda listeler ve kalan Liquid miktarı düzeltildi. Çok Oyunculu modda seçilen oyuncu kontrol edilir ve eşzamanlı Crypto işlemleri engellenir.",
-                                                                     "pl":  "BO3 Zombie i tryb wieloosobowy – Poprawiono suwaki, wprowadzanie liczb, limity rang i komunikaty postępu. Niższe wartości Max Options pozostają po wczytaniu. W Zombie poprawiono obsługę list i pozostałej ilości Liquid. Tryb wieloosobowy sprawdza wybranego gracza i zapobiega nakładaniu się operacji Crypto.",
-                                                                     "ja":  "BO3 ゾンビとマルチプレイヤー – スライダー、数値入力、ランクの上限と下限、進捗表示を修正しました。Max Options の小さい値も読み込み時に維持されます。ゾンビでは選択リストと Liquid の端数処理を修正しました。マルチプレイヤーでは対象プレイヤーを確認し、Crypto の二重実行を防ぎます。",
-                                                                     "zh":  "BO3 僵尸和多人模式 – 修复了滑块、数字输入、等级范围和进度提示。加载时保留较小的 Max Options 设置。僵尸模式修复了选项列表和 Liquid 余量处理。多人模式会检查所选玩家，防止同时重复执行 Crypto 操作。",
-                                                                     "ko":  "BO3 좀비와 멀티플레이어 – 슬라이더, 숫자 입력, 랭크 범위와 진행 메시지를 수정했습니다. 불러올 때 Max Options의 낮은 설정값도 유지됩니다. 좀비 모드에서 선택 목록과 Liquid 잔량 처리를 수정했습니다. 멀티플레이어는 선택한 플레이어를 확인하고 Crypto 중복 실행을 방지합니다.",
-                                                                     "nl":  "BO3 Zombies en Multiplayer – Schuifregelaars, getalinvoer, ranggrenzen en voortgangsmeldingen zijn gecorrigeerd. Lagere waarden voor Max Options blijven bij het laden behouden. Zombies verwerkt keuzelijsten en de resterende hoeveelheid Liquid correct. Multiplayer controleert de gekozen speler en voorkomt gelijktijdige Crypto-acties."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3 Multiplayer – Die Zahleneingabe für BlackJack Contracts behält die Breite des Black Market. Der Zähler steigt einzeln bis zum Zielstand. Alle 100 Verträge und am Ziel wird der Stand angezeigt und gespeichert.",
-                                                                     "en":  "BO3 Multiplayer – The BlackJack Contracts keypad now keeps the Black Market width. Contracts are counted one at a time up to the target total. Progress is displayed and saved every 100 contracts and at the target.",
-                                                                     "es":  "BO3 Multijugador – El teclado de BlackJack Contracts mantiene el ancho del Mercado Negro. Los contratos se añaden de uno en uno hasta alcanzar el total indicado. El progreso se muestra y se guarda cada 100 contratos y al llegar al objetivo.",
-                                                                     "fr":  "BO3 Multijoueur – Le pavé numérique de BlackJack Contracts conserve la largeur du marché noir. Les contrats s’ajoutent un par un jusqu’au total demandé. La progression est affichée et sauvegardée tous les 100 contrats et à la fin.",
-                                                                     "pt":  "BO3 Multijogador – O teclado de BlackJack Contracts mantém a largura do Mercado Negro. Os contratos são adicionados um por vez até o total escolhido. O progresso é exibido e salvo a cada 100 contratos e ao atingir a meta.",
-                                                                     "it":  "BO3 Multigiocatore – Il tastierino di BlackJack Contracts mantiene la larghezza del Mercato nero. I contratti vengono aggiunti uno alla volta fino al totale scelto. I progressi vengono mostrati e salvati ogni 100 contratti e al raggiungimento dell’obiettivo.",
-                                                                     "ru":  "BO3 Сетевая игра – Цифровая клавиатура BlackJack Contracts сохраняет ширину чёрного рынка. Контракты добавляются по одному до указанного количества. Прогресс отображается и сохраняется каждые 100 контрактов и по достижении цели.",
-                                                                     "tr":  "BO3 Çok Oyunculu – BlackJack Contracts tuş takımı Karaborsa menüsünün genişliğini korur. Sözleşmeler hedefe ulaşana kadar tek tek eklenir. İlerleme her 100 sözleşmede ve hedefe ulaşıldığında gösterilir ve kaydedilir.",
-                                                                     "pl":  "BO3 Tryb wieloosobowy – Klawiatura BlackJack Contracts zachowuje szerokość czarnego rynku. Kontrakty są dodawane pojedynczo do wybranej liczby. Postęp jest wyświetlany i zapisywany co 100 kontraktów oraz po osiągnięciu celu.",
-                                                                     "ja":  "BO3 マルチプレイヤー – BlackJack Contracts の数字入力画面でブラックマーケットの幅を維持します。目標数まで契約を1件ずつ追加し、100件ごとと目標到達時に進捗を表示して保存します。",
-                                                                     "zh":  "BO3 多人模式 – BlackJack Contracts 数字键盘与黑市菜单保持相同宽度。合约逐个增加至目标总数，每增加 100 个合约及达到目标时显示并保存进度。",
-                                                                     "ko":  "BO3 멀티플레이어 – BlackJack Contracts 숫자 키패드가 암시장 메뉴의 너비를 유지합니다. 목표 수량까지 계약이 하나씩 추가되며 100개마다, 그리고 목표에 도달하면 진행 상황을 표시하고 저장합니다.",
-                                                                     "nl":  "BO3 Multiplayer – Het toetsenblok van BlackJack Contracts behoudt de breedte van de zwarte markt. Contracten worden één voor één toegevoegd tot het gekozen totaal. De voortgang wordt na elke 100 contracten en bij het bereiken van het doel getoond en opgeslagen."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BO3 Multiplayer – Bei der Eingabe für BlackJack Contracts wird die geschätzte Vergabe von rund 600 Verträgen pro Minute angezeigt.",
-                                                                     "en":  "BO3 Multiplayer – The BlackJack Contracts keypad now shows the estimated rate of about 600 contracts per minute.",
-                                                                     "es":  "BO3 Multijugador – El teclado de BlackJack Contracts muestra el ritmo estimado de unos 600 contratos por minuto.",
-                                                                     "fr":  "BO3 Multijoueur – Le pavé numérique de BlackJack Contracts indique le rythme estimé d’environ 600 contrats par minute.",
-                                                                     "pt":  "BO3 Multijogador – O teclado de BlackJack Contracts mostra a taxa estimada de cerca de 600 contratos por minuto.",
-                                                                     "it":  "BO3 Multigiocatore – Il tastierino di BlackJack Contracts indica il ritmo stimato di circa 600 contratti al minuto.",
-                                                                     "ru":  "BO3 Сетевая игра – На экране ввода BlackJack Contracts теперь указана примерная скорость выдачи — около 600 контрактов в минуту.",
-                                                                     "tr":  "BO3 Çok Oyunculu – BlackJack Contracts giriş ekranında dakikada yaklaşık 600 sözleşme verildiği gösteriliyor.",
-                                                                     "pl":  "BO3 Tryb wieloosobowy – Ekran wprowadzania liczby BlackJack Contracts pokazuje szacowane tempo około 600 kontraktów na minutę.",
-                                                                     "ja":  "BO3 マルチプレイヤー – BlackJack Contracts の入力画面に、1分あたり約600件という付与ペースの目安が表示されます。",
-                                                                     "zh":  "BO3 多人模式 – BlackJack Contracts 输入界面现会显示预计发放速度，约为每分钟 600 个合约。",
-                                                                     "ko":  "BO3 멀티플레이어 – BlackJack Contracts 입력 화면에 분당 약 600건의 예상 지급 속도가 표시됩니다.",
-                                                                     "nl":  "BO3 Multiplayer – Het toetsenblok van BlackJack Contracts toont het geschatte tempo van ongeveer 600 contracten per minuut."
-                                                                 }
-                                                    }
-                                                ],
-                                      "added":  [
-
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  16907440
+    "size":  16927949
 }
