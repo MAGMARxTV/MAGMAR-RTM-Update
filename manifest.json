@@ -1,5 +1,5 @@
 {
-    "version":  "1.024",
+    "version":  "1.025",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -7,60 +7,7 @@
                 ],
     "notes":  {
                   "fixed":  [
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Relay – Sind die Relay-Einstellungen beschädigt, repariert das Tool sie jetzt beim Start selbst. Gespeicherte Einstellungen bleiben erhalten.",
-                                                 "en":  "Relay – If the relay settings are damaged, the tool now repairs them itself at start. Saved settings are kept.",
-                                                 "es":  "Relay – Si los ajustes del relay están dañados, la herramienta los repara sola al iniciar. Los ajustes guardados se conservan.",
-                                                 "fr":  "Relay – Si les réglages du relay sont abîmés, le tool les répare maintenant lui-même au démarrage. Les réglages enregistrés sont conservés.",
-                                                 "pt":  "Relay – Se as configurações do relay estiverem danificadas, a ferramenta agora as repara sozinha ao iniciar. As configurações salvas são mantidas.",
-                                                 "it":  "Relay – Se le impostazioni del relay sono danneggiate, ora il tool le ripara da solo all’avvio. Le impostazioni salvate restano.",
-                                                 "ru":  "Relay – Если настройки relay повреждены, программа теперь сама исправляет их при запуске. Сохранённые настройки остаются.",
-                                                 "tr":  "Relay – Relay ayarları bozulursa araç bunları artık başlatma sırasında kendisi onarır. Kayıtlı ayarlar korunur.",
-                                                 "pl":  "Relay – Jeśli ustawienia relay są uszkodzone, narzędzie naprawia je teraz samo przy uruchomieniu. Zapisane ustawienia zostają.",
-                                                 "ja":  "Relay – Relay の設定が破損した場合、起動時にツールが自動で修復するようになりました。保存した設定はそのまま残ります。",
-                                                 "zh":  "Relay – 如果 Relay 设置损坏，工具现在会在启动时自动修复。已保存的设置会保留。",
-                                                 "ko":  "Relay – Relay 설정이 손상되면 이제 시작할 때 도구가 스스로 복구합니다. 저장된 설정은 유지됩니다.",
-                                                 "nl":  "Relay – Zijn de relay-instellingen beschadigd, dan herstelt de tool ze nu zelf bij het starten. Opgeslagen instellingen blijven behouden."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Meldungen und Log – Fehlermeldungen sind jetzt kurz und verständlich und erscheinen in der eingestellten Sprache.",
-                                                 "en":  "Messages and log – Error messages are now short and clear and appear in the selected language.",
-                                                 "es":  "Mensajes y registro – Los mensajes de error ahora son breves y claros y aparecen en el idioma elegido.",
-                                                 "fr":  "Messages et journal – Les messages d’erreur sont maintenant courts et clairs et s’affichent dans la langue choisie.",
-                                                 "pt":  "Mensagens e log – As mensagens de erro agora são curtas e claras e aparecem no idioma escolhido.",
-                                                 "it":  "Messaggi e log – I messaggi di errore ora sono brevi e chiari e compaiono nella lingua scelta.",
-                                                 "ru":  "Сообщения и журнал – Сообщения об ошибках теперь короткие и понятные и отображаются на выбранном языке.",
-                                                 "tr":  "Bildirimler ve günlük – Hata mesajları artık kısa ve anlaşılır ve seçilen dilde gösteriliyor.",
-                                                 "pl":  "Komunikaty i log – Komunikaty o błędach są teraz krótkie i zrozumiałe i pojawiają się w wybranym języku.",
-                                                 "ja":  "通知とログ – エラーメッセージが短く分かりやすくなり、選択した言語で表示されるようになりました。",
-                                                 "zh":  "消息和日志 – 错误消息现在简短易懂，并以所选语言显示。",
-                                                 "ko":  "알림 및 로그 – 오류 메시지가 이제 짧고 이해하기 쉬우며 선택한 언어로 표시됩니다.",
-                                                 "nl":  "Meldingen en log – Foutmeldingen zijn nu kort en duidelijk en verschijnen in de gekozen taal."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "GSC Injector – Der Fehler „VCRUNTIME140_1.dll wurde nicht gefunden“ ist behoben. Es muss nichts zusätzlich installiert werden.",
-                                                 "en":  "GSC Injector – Fixed the error “VCRUNTIME140_1.dll was not found”. Nothing extra needs to be installed.",
-                                                 "es":  "GSC Injector – Corregido el error «No se encontró VCRUNTIME140_1.dll». No hay que instalar nada más.",
-                                                 "fr":  "GSC Injector – L’erreur « VCRUNTIME140_1.dll est introuvable » est corrigée. Rien d’autre à installer.",
-                                                 "pt":  "GSC Injector – Corrigido o erro “VCRUNTIME140_1.dll não foi encontrado”. Não é preciso instalar mais nada.",
-                                                 "it":  "GSC Injector – Risolto l’errore “VCRUNTIME140_1.dll non trovato”. Non serve installare altro.",
-                                                 "ru":  "GSC Injector – Исправлена ошибка «Не найден VCRUNTIME140_1.dll». Ничего дополнительно устанавливать не нужно.",
-                                                 "tr":  "GSC Injector – “VCRUNTIME140_1.dll bulunamadı” hatası giderildi. Ek bir şey yüklemek gerekmez.",
-                                                 "pl":  "GSC Injector – Naprawiono błąd „Nie znaleziono VCRUNTIME140_1.dll”. Nie trzeba niczego dodatkowo instalować.",
-                                                 "ja":  "GSC Injector – 「VCRUNTIME140_1.dll が見つかりません」エラーを修正しました。追加のインストールは不要です。",
-                                                 "zh":  "GSC Injector – 已修复“找不到 VCRUNTIME140_1.dll”错误。无需额外安装任何内容。",
-                                                 "ko":  "GSC Injector – “VCRUNTIME140_1.dll을(를) 찾을 수 없음” 오류를 수정했습니다. 추가로 설치할 것은 없습니다.",
-                                                 "nl":  "GSC Injector – De fout “VCRUNTIME140_1.dll is niet gevonden” is verholpen. Er hoeft niets extra’s te worden geïnstalleerd."
-                                             }
-                                }
+
                             ],
                   "added":  [
 
@@ -730,5 +677,5 @@
                     }
                 ],
     "package":  "update.zip",
-    "size":  16895183
+    "size":  16904361
 }
