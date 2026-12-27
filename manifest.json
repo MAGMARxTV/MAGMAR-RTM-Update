@@ -1,5 +1,5 @@
 {
-    "version":  "1.032",
+    "version":  "1.033",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,45 +10,197 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Die Sprache gilt jetzt überall: Stellst du sie auf einer Seite um, zeigen auch alle anderen Seiten diese Sprache.",
-                                                 "en":  "The language now applies everywhere: change it on one page and all other pages show it too.",
-                                                 "es":  "El idioma ahora se aplica en todas partes: si lo cambias en una página, todas las demás también lo muestran.",
-                                                 "fr":  "La langue s\u0027applique maintenant partout : si tu la changes sur une page, toutes les autres pages l\u0027affichent aussi.",
-                                                 "pt":  "O idioma agora vale em todo lugar: ao mudá-lo em uma página, todas as outras também o mostram.",
-                                                 "it":  "La lingua ora vale ovunque: se la cambi in una pagina, anche tutte le altre la mostrano.",
-                                                 "ru":  "Язык теперь действует везде: если изменить его на одной странице, все остальные страницы тоже его покажут.",
-                                                 "tr":  "Dil artık her yerde geçerli: Bir sayfada değiştirdiğinde diğer tüm sayfalar da o dilde görünür.",
-                                                 "pl":  "Język działa teraz wszędzie: gdy zmienisz go na jednej stronie, wszystkie pozostałe też go pokażą.",
-                                                 "ja":  "言語設定がすべてのページに反映されるようになりました。1つのページで変更すると、ほかのページも同じ言語で表示されます。",
-                                                 "zh":  "语言现在对所有页面生效：在任一页面更改后，其他页面也会显示该语言。",
-                                                 "ko":  "이제 언어가 모든 페이지에 적용됩니다. 한 페이지에서 바꾸면 다른 페이지도 같은 언어로 표시됩니다.",
-                                                 "nl":  "De taal geldt nu overal: wijzig je hem op één pagina, dan tonen alle andere pagina\u0027s die taal ook."
+                                                 "de":  "In BO3 Zombies und Multiplayer hängen die Menüoptionen von deiner Freigabe ab. „Spaß“ ist ab Co-Host verfügbar.",
+                                                 "en":  "In BO3 Zombies and Multiplayer, your menu options depend on your access level. Fun is available to Co-Hosts and above.",
+                                                 "es":  "En Zombis y Multijugador de BO3, las opciones dependen de tu nivel de acceso. Diversión está disponible a partir de Co-Host.",
+                                                 "fr":  "Dans les modes Zombies et Multijoueur de BO3, les options dépendent de ton niveau d’accès. La catégorie Fun est disponible dès le rang Co-Host.",
+                                                 "pt":  "Em Zumbis e Multijogador do BO3, as opções dependem do seu nível de acesso. Diversão está disponível a partir de Co-Host.",
+                                                 "it":  "In Zombi e Multigiocatore di BO3, le opzioni dipendono dal livello di accesso. Divertimento è disponibile dal livello Co-Host.",
+                                                 "ru":  "В режимах «Зомби» и сетевой игры BO3 пункты меню зависят от уровня доступа. Раздел «Развлечения» доступен с уровня Co-Host.",
+                                                 "tr":  "BO3 Zombiler ve Çok Oyunculu modlarında seçenekler erişim seviyene göre değişir. Eğlence kategorisi Co-Host seviyesinden itibaren açılır.",
+                                                 "pl":  "W trybach Zombie i wieloosobowym BO3 opcje zależą od poziomu dostępu. Kategoria Zabawa jest dostępna od poziomu Co-Host.",
+                                                 "ja":  "BO3のゾンビとマルチプレイヤーでは権限に応じてメニューが変わり、Co-Host以上で「お楽しみ」が使えます。",
+                                                 "zh":  "BO3 僵尸模式和多人模式会根据权限显示菜单选项。Co-Host 及以上可使用“娱乐”分类。",
+                                                 "ko":  "BO3 좀비와 멀티플레이어에서 권한에 따라 메뉴가 달라집니다. Co-Host 이상은 재미 카테고리를 이용할 수 있습니다.",
+                                                 "nl":  "In BO3 Zombies en Multiplayer bepaalt je toegangsniveau de menuopties. Plezier is beschikbaar vanaf Co-Host."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Auto-Update: Die Menü-Dateien für GTA 5 und die neueste Version des GSC-Injectors werden jetzt mitgeliefert.",
-                                                 "en":  "Auto-update: the GTA 5 menu files and the latest version of the GSC injector are now included.",
-                                                 "es":  "Actualización automática: ahora se incluyen los archivos de menú de GTA 5 y la última versión del inyector GSC.",
-                                                 "fr":  "Mise à jour automatique : les fichiers de menu GTA 5 et la dernière version de l\u0027injecteur GSC sont maintenant inclus.",
-                                                 "pt":  "Atualização automática: os arquivos de menu do GTA 5 e a versão mais recente do injetor GSC agora estão incluídos.",
-                                                 "it":  "Aggiornamento automatico: ora sono inclusi i file dei menu di GTA 5 e l\u0027ultima versione dell\u0027iniettore GSC.",
-                                                 "ru":  "Автообновление: теперь в комплект входят файлы меню GTA 5 и последняя версия GSC-инжектора.",
-                                                 "tr":  "Otomatik güncelleme: GTA 5 menü dosyaları ve GSC enjektörünün en yeni sürümü artık dahil.",
-                                                 "pl":  "Automatyczna aktualizacja: teraz zawiera pliki menu GTA 5 i najnowszą wersję injectora GSC.",
-                                                 "ja":  "自動アップデートに、GTA 5のメニューファイルと最新版のGSCインジェクターが含まれるようになりました。",
-                                                 "zh":  "自动更新：现已包含 GTA 5 菜单文件和最新版 GSC 注入器。",
-                                                 "ko":  "자동 업데이트에 이제 GTA 5 메뉴 파일과 최신 버전의 GSC 인젝터가 포함됩니다.",
-                                                 "nl":  "Automatische update: de GTA 5-menubestanden en de nieuwste versie van de GSC-injector worden nu meegeleverd."
+                                                 "de":  "In BO3 Zombies und Multiplayer sind alle Spieleroptionen und Waffen ab Verified verfügbar. Die Spieler- und Lobbyfunktionen stehen ab Co-Host bereit. Die Rangvergabe bleibt unverändert.",
+                                                 "en":  "In BO3 Zombies and Multiplayer, all player options and weapons are available from Verified, and player management and lobby options from Co-Host. Rank assignment rules are unchanged.",
+                                                 "es":  "En Zombis y Multijugador de BO3, todas las opciones de jugador y armas están disponibles desde Verified, y la gestión de jugadores y la sala desde Co-Host. Las reglas de asignación de rangos no cambian.",
+                                                 "fr":  "Dans les modes Zombies et Multijoueur de BO3, toutes les options de joueur et d’armes sont accessibles dès Verified. La gestion des joueurs et les options du salon sont disponibles dès Co-Host. Les règles d’attribution des rangs restent les mêmes.",
+                                                 "pt":  "Em Zumbis e Multijogador do BO3, todas as opções de jogador e armas estão disponíveis a partir de Verified. A gestão de jogadores e as opções da sala estão disponíveis a partir de Co-Host. As regras de atribuição de níveis não mudaram.",
+                                                 "it":  "In Zombi e Multigiocatore di BO3, tutte le opzioni giocatore e armi sono disponibili dal livello Verified. La gestione dei giocatori e le opzioni della lobby sono disponibili da Co-Host. Le regole di assegnazione dei livelli restano invariate.",
+                                                 "ru":  "В режимах «Зомби» и сетевой игры BO3 все настройки игрока и оружия доступны с уровня Verified, управление игроками и параметры лобби — с Co-Host. Правила назначения уровней доступа не изменились.",
+                                                 "tr":  "BO3 Zombiler ve Çok Oyunculu modlarında tüm oyuncu ve silah seçenekleri Verified, oyuncu yönetimi ve lobi seçenekleri Co-Host seviyesinden itibaren kullanılabilir. Rütbe verme kuralları değişmedi.",
+                                                 "pl":  "W trybach Zombie i wieloosobowym BO3 wszystkie opcje gracza i broni są dostępne od poziomu Verified, a zarządzanie graczami i opcje lobby od Co-Host. Zasady nadawania rang pozostają bez zmian.",
+                                                 "ja":  "BO3のゾンビとマルチプレイヤーでは、Verified以上ですべてのプレイヤー設定と武器設定、Co-Host以上でプレイヤー管理とロビー設定が使えます。ランク付与のルールは変更ありません。",
+                                                 "zh":  "BO3 僵尸模式和多人模式中，Verified 及以上可使用全部玩家选项和武器选项，Co-Host 及以上可使用玩家管理和大厅选项。权限分配规则保持不变。",
+                                                 "ko":  "BO3 좀비와 멀티플레이어에서 Verified 이상은 모든 플레이어 및 무기 옵션을, Co-Host 이상은 플레이어 관리 및 로비 옵션을 사용할 수 있습니다. 등급 부여 규칙은 그대로입니다.",
+                                                 "nl":  "In BO3 Zombies en Multiplayer zijn alle speler- en wapenopties beschikbaar vanaf Verified. Spelersbeheer en lobbyopties zijn beschikbaar vanaf Co-Host. De regels voor het toekennen van rangen blijven gelijk."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "In BO3 Zombies ist der Team-Teleport ab VIP verfügbar.",
+                                                 "en":  "In BO3 Zombies, team teleport is available to VIPs and above.",
+                                                 "es":  "En Zombis de BO3, el teletransporte de equipo está disponible desde VIP.",
+                                                 "fr":  "Dans le mode Zombies de BO3, la téléportation d’équipe est disponible dès le rang VIP.",
+                                                 "pt":  "Em Zumbis do BO3, o teletransporte da equipe está disponível a partir de VIP.",
+                                                 "it":  "In Zombi di BO3, il teletrasporto di squadra è disponibile dal livello VIP.",
+                                                 "ru":  "В режиме «Зомби» BO3 телепортация команды доступна с уровня VIP.",
+                                                 "tr":  "BO3 Zombiler modunda takım ışınlama VIP seviyesinden itibaren kullanılabilir.",
+                                                 "pl":  "W trybie Zombie BO3 teleportacja drużyny jest dostępna od poziomu VIP.",
+                                                 "ja":  "BO3のゾンビではVIP以上でチームテレポートが使えます。",
+                                                 "zh":  "在 BO3 僵尸模式中，VIP 及以上可使用团队传送。",
+                                                 "ko":  "BO3 좀비에서 VIP 이상은 팀 순간이동을 사용할 수 있습니다.",
+                                                 "nl":  "In BO3 Zombies is teamteleportatie beschikbaar vanaf VIP."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Im BO3-Multiplayer siehst nur du deine persönlichen Meldungen und Fortschrittsanzeigen.",
+                                                 "en":  "In BO3 Multiplayer, only you can see your personal notifications and progress bars.",
+                                                 "es":  "En el multijugador de BO3, solo tú ves tus avisos personales y barras de progreso.",
+                                                 "fr":  "En multijoueur dans BO3, toi seul vois tes notifications personnelles et tes barres de progression.",
+                                                 "pt":  "No multijogador do BO3, só você vê seus avisos pessoais e suas barras de progresso.",
+                                                 "it":  "Nel multigiocatore di BO3, solo tu vedi le tue notifiche personali e le barre di avanzamento.",
+                                                 "ru":  "В сетевой игре BO3 только вы видите свои личные уведомления и индикаторы прогресса.",
+                                                 "tr":  "BO3 Çok Oyunculu modunda kişisel bildirimlerini ve ilerleme çubuklarını yalnızca sen görebilirsin.",
+                                                 "pl":  "W trybie wieloosobowym BO3 tylko Ty widzisz swoje powiadomienia i paski postępu.",
+                                                 "ja":  "BO3のマルチプレイヤーで、個人向けの通知や進行状況が自分だけに表示されるようになりました。",
+                                                 "zh":  "在 BO3 多人模式中，只有你能看到自己的个人通知和进度条。",
+                                                 "ko":  "BO3 멀티플레이어에서 개인 알림과 진행 상황이 본인에게만 표시됩니다.",
+                                                 "nl":  "In BO3 Multiplayer zie alleen jij je persoonlijke meldingen en voortgangsbalken."
                                              }
                                 }
                             ],
                   "added":  [
-
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Im BO3-Multiplayer findest du deine erweiterten Statistiken ab Verified direkt unter „Konto“.",
+                                                 "en":  "In BO3 Multiplayer, Verified players and above can access their advanced stats directly under Account.",
+                                                 "es":  "En el multijugador de BO3, a partir de Verified encontrarás tus estadísticas avanzadas en Cuenta.",
+                                                 "fr":  "En multijoueur dans BO3, tes statistiques avancées sont accessibles depuis Compte dès le rang Verified.",
+                                                 "pt":  "No multijogador do BO3, suas estatísticas avançadas ficam em Conta a partir do nível Verified.",
+                                                 "it":  "Nel multigiocatore di BO3, dal livello Verified trovi le tue statistiche avanzate in Account.",
+                                                 "ru":  "В сетевой игре BO3 с уровня Verified ваша расширенная статистика доступна в разделе «Учётная запись».",
+                                                 "tr":  "BO3 Çok Oyunculu modunda Verified seviyesinden itibaren gelişmiş istatistiklerini Hesap menüsünde bulabilirsin.",
+                                                 "pl":  "W trybie wieloosobowym BO3 od poziomu Verified własne zaawansowane statystyki znajdziesz w menu Konto.",
+                                                 "ja":  "BO3のマルチプレイヤーでは、Verified以上で「アカウント」から自分の詳細統計を開けます。",
+                                                 "zh":  "在 BO3 多人模式中，Verified 及以上可直接在“账户”中查看自己的详细统计数据。",
+                                                 "ko":  "BO3 멀티플레이어에서 Verified 이상은 계정 메뉴에서 자신의 상세 통계를 바로 볼 수 있습니다.",
+                                                 "nl":  "In BO3 Multiplayer vind je vanaf Verified je eigen uitgebreide statistieken direct onder Account."
+                                             }
+                                }
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.033",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "In BO3 Zombies und Multiplayer hängen die Menüoptionen von deiner Freigabe ab. „Spaß“ ist ab Co-Host verfügbar.",
+                                                                     "en":  "In BO3 Zombies and Multiplayer, your menu options depend on your access level. Fun is available to Co-Hosts and above.",
+                                                                     "es":  "En Zombis y Multijugador de BO3, las opciones dependen de tu nivel de acceso. Diversión está disponible a partir de Co-Host.",
+                                                                     "fr":  "Dans les modes Zombies et Multijoueur de BO3, les options dépendent de ton niveau d’accès. La catégorie Fun est disponible dès le rang Co-Host.",
+                                                                     "pt":  "Em Zumbis e Multijogador do BO3, as opções dependem do seu nível de acesso. Diversão está disponível a partir de Co-Host.",
+                                                                     "it":  "In Zombi e Multigiocatore di BO3, le opzioni dipendono dal livello di accesso. Divertimento è disponibile dal livello Co-Host.",
+                                                                     "ru":  "В режимах «Зомби» и сетевой игры BO3 пункты меню зависят от уровня доступа. Раздел «Развлечения» доступен с уровня Co-Host.",
+                                                                     "tr":  "BO3 Zombiler ve Çok Oyunculu modlarında seçenekler erişim seviyene göre değişir. Eğlence kategorisi Co-Host seviyesinden itibaren açılır.",
+                                                                     "pl":  "W trybach Zombie i wieloosobowym BO3 opcje zależą od poziomu dostępu. Kategoria Zabawa jest dostępna od poziomu Co-Host.",
+                                                                     "ja":  "BO3のゾンビとマルチプレイヤーでは権限に応じてメニューが変わり、Co-Host以上で「お楽しみ」が使えます。",
+                                                                     "zh":  "BO3 僵尸模式和多人模式会根据权限显示菜单选项。Co-Host 及以上可使用“娱乐”分类。",
+                                                                     "ko":  "BO3 좀비와 멀티플레이어에서 권한에 따라 메뉴가 달라집니다. Co-Host 이상은 재미 카테고리를 이용할 수 있습니다.",
+                                                                     "nl":  "In BO3 Zombies en Multiplayer bepaalt je toegangsniveau de menuopties. Plezier is beschikbaar vanaf Co-Host."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "In BO3 Zombies und Multiplayer sind alle Spieleroptionen und Waffen ab Verified verfügbar. Die Spieler- und Lobbyfunktionen stehen ab Co-Host bereit. Die Rangvergabe bleibt unverändert.",
+                                                                     "en":  "In BO3 Zombies and Multiplayer, all player options and weapons are available from Verified, and player management and lobby options from Co-Host. Rank assignment rules are unchanged.",
+                                                                     "es":  "En Zombis y Multijugador de BO3, todas las opciones de jugador y armas están disponibles desde Verified, y la gestión de jugadores y la sala desde Co-Host. Las reglas de asignación de rangos no cambian.",
+                                                                     "fr":  "Dans les modes Zombies et Multijoueur de BO3, toutes les options de joueur et d’armes sont accessibles dès Verified. La gestion des joueurs et les options du salon sont disponibles dès Co-Host. Les règles d’attribution des rangs restent les mêmes.",
+                                                                     "pt":  "Em Zumbis e Multijogador do BO3, todas as opções de jogador e armas estão disponíveis a partir de Verified. A gestão de jogadores e as opções da sala estão disponíveis a partir de Co-Host. As regras de atribuição de níveis não mudaram.",
+                                                                     "it":  "In Zombi e Multigiocatore di BO3, tutte le opzioni giocatore e armi sono disponibili dal livello Verified. La gestione dei giocatori e le opzioni della lobby sono disponibili da Co-Host. Le regole di assegnazione dei livelli restano invariate.",
+                                                                     "ru":  "В режимах «Зомби» и сетевой игры BO3 все настройки игрока и оружия доступны с уровня Verified, управление игроками и параметры лобби — с Co-Host. Правила назначения уровней доступа не изменились.",
+                                                                     "tr":  "BO3 Zombiler ve Çok Oyunculu modlarında tüm oyuncu ve silah seçenekleri Verified, oyuncu yönetimi ve lobi seçenekleri Co-Host seviyesinden itibaren kullanılabilir. Rütbe verme kuralları değişmedi.",
+                                                                     "pl":  "W trybach Zombie i wieloosobowym BO3 wszystkie opcje gracza i broni są dostępne od poziomu Verified, a zarządzanie graczami i opcje lobby od Co-Host. Zasady nadawania rang pozostają bez zmian.",
+                                                                     "ja":  "BO3のゾンビとマルチプレイヤーでは、Verified以上ですべてのプレイヤー設定と武器設定、Co-Host以上でプレイヤー管理とロビー設定が使えます。ランク付与のルールは変更ありません。",
+                                                                     "zh":  "BO3 僵尸模式和多人模式中，Verified 及以上可使用全部玩家选项和武器选项，Co-Host 及以上可使用玩家管理和大厅选项。权限分配规则保持不变。",
+                                                                     "ko":  "BO3 좀비와 멀티플레이어에서 Verified 이상은 모든 플레이어 및 무기 옵션을, Co-Host 이상은 플레이어 관리 및 로비 옵션을 사용할 수 있습니다. 등급 부여 규칙은 그대로입니다.",
+                                                                     "nl":  "In BO3 Zombies en Multiplayer zijn alle speler- en wapenopties beschikbaar vanaf Verified. Spelersbeheer en lobbyopties zijn beschikbaar vanaf Co-Host. De regels voor het toekennen van rangen blijven gelijk."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "In BO3 Zombies ist der Team-Teleport ab VIP verfügbar.",
+                                                                     "en":  "In BO3 Zombies, team teleport is available to VIPs and above.",
+                                                                     "es":  "En Zombis de BO3, el teletransporte de equipo está disponible desde VIP.",
+                                                                     "fr":  "Dans le mode Zombies de BO3, la téléportation d’équipe est disponible dès le rang VIP.",
+                                                                     "pt":  "Em Zumbis do BO3, o teletransporte da equipe está disponível a partir de VIP.",
+                                                                     "it":  "In Zombi di BO3, il teletrasporto di squadra è disponibile dal livello VIP.",
+                                                                     "ru":  "В режиме «Зомби» BO3 телепортация команды доступна с уровня VIP.",
+                                                                     "tr":  "BO3 Zombiler modunda takım ışınlama VIP seviyesinden itibaren kullanılabilir.",
+                                                                     "pl":  "W trybie Zombie BO3 teleportacja drużyny jest dostępna od poziomu VIP.",
+                                                                     "ja":  "BO3のゾンビではVIP以上でチームテレポートが使えます。",
+                                                                     "zh":  "在 BO3 僵尸模式中，VIP 及以上可使用团队传送。",
+                                                                     "ko":  "BO3 좀비에서 VIP 이상은 팀 순간이동을 사용할 수 있습니다.",
+                                                                     "nl":  "In BO3 Zombies is teamteleportatie beschikbaar vanaf VIP."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Im BO3-Multiplayer siehst nur du deine persönlichen Meldungen und Fortschrittsanzeigen.",
+                                                                     "en":  "In BO3 Multiplayer, only you can see your personal notifications and progress bars.",
+                                                                     "es":  "En el multijugador de BO3, solo tú ves tus avisos personales y barras de progreso.",
+                                                                     "fr":  "En multijoueur dans BO3, toi seul vois tes notifications personnelles et tes barres de progression.",
+                                                                     "pt":  "No multijogador do BO3, só você vê seus avisos pessoais e suas barras de progresso.",
+                                                                     "it":  "Nel multigiocatore di BO3, solo tu vedi le tue notifiche personali e le barre di avanzamento.",
+                                                                     "ru":  "В сетевой игре BO3 только вы видите свои личные уведомления и индикаторы прогресса.",
+                                                                     "tr":  "BO3 Çok Oyunculu modunda kişisel bildirimlerini ve ilerleme çubuklarını yalnızca sen görebilirsin.",
+                                                                     "pl":  "W trybie wieloosobowym BO3 tylko Ty widzisz swoje powiadomienia i paski postępu.",
+                                                                     "ja":  "BO3のマルチプレイヤーで、個人向けの通知や進行状況が自分だけに表示されるようになりました。",
+                                                                     "zh":  "在 BO3 多人模式中，只有你能看到自己的个人通知和进度条。",
+                                                                     "ko":  "BO3 멀티플레이어에서 개인 알림과 진행 상황이 본인에게만 표시됩니다.",
+                                                                     "nl":  "In BO3 Multiplayer zie alleen jij je persoonlijke meldingen en voortgangsbalken."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Im BO3-Multiplayer findest du deine erweiterten Statistiken ab Verified direkt unter „Konto“.",
+                                                                     "en":  "In BO3 Multiplayer, Verified players and above can access their advanced stats directly under Account.",
+                                                                     "es":  "En el multijugador de BO3, a partir de Verified encontrarás tus estadísticas avanzadas en Cuenta.",
+                                                                     "fr":  "En multijoueur dans BO3, tes statistiques avancées sont accessibles depuis Compte dès le rang Verified.",
+                                                                     "pt":  "No multijogador do BO3, suas estatísticas avançadas ficam em Conta a partir do nível Verified.",
+                                                                     "it":  "Nel multigiocatore di BO3, dal livello Verified trovi le tue statistiche avanzate in Account.",
+                                                                     "ru":  "В сетевой игре BO3 с уровня Verified ваша расширенная статистика доступна в разделе «Учётная запись».",
+                                                                     "tr":  "BO3 Çok Oyunculu modunda Verified seviyesinden itibaren gelişmiş istatistiklerini Hesap menüsünde bulabilirsin.",
+                                                                     "pl":  "W trybie wieloosobowym BO3 od poziomu Verified własne zaawansowane statystyki znajdziesz w menu Konto.",
+                                                                     "ja":  "BO3のマルチプレイヤーでは、Verified以上で「アカウント」から自分の詳細統計を開けます。",
+                                                                     "zh":  "在 BO3 多人模式中，Verified 及以上可直接在“账户”中查看自己的详细统计数据。",
+                                                                     "ko":  "BO3 멀티플레이어에서 Verified 이상은 계정 메뉴에서 자신의 상세 통계를 바로 볼 수 있습니다.",
+                                                                     "nl":  "In BO3 Multiplayer vind je vanaf Verified je eigen uitgebreide statistieken direct onder Account."
+                                                                 }
+                                                    }
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.032",
                         "notes":  {
@@ -267,36 +419,8 @@
                                                     }
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.028",
-                        "notes":  {
-                                      "fixed":  [
-
-                                                ],
-                                      "added":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Neu: Das Tool warnt jetzt bei einem möglichen DDoS-Angriff auf dein Relay. Es öffnet sich ein Fenster mit einer genauen Anleitung, was du tun kannst (neuer playit-Tunnel oder neue IP-Adresse). Das Fenster bleibt offen, bis du es schließt. Der Angriff wird automatisch im Log und im Fehler-Log dokumentiert. Das Tool warnt nur, es stoppt den Angriff nicht.",
-                                                                     "en":  "New: The tool now warns you about a possible DDoS attack on your relay. A window opens with clear steps on what you can do (new playit tunnel or new IP address). The window stays open until you close it. The attack is automatically recorded in the log and the error log. The tool only warns you, it does not stop the attack.",
-                                                                     "es":  "Nuevo: la herramienta ahora avisa de un posible ataque DDoS a tu relay. Se abre una ventana con pasos claros sobre lo que puedes hacer (nuevo túnel de playit o nueva dirección IP). La ventana permanece abierta hasta que la cierres. El ataque se guarda automáticamente en el registro y en el registro de errores. La herramienta solo avisa, no detiene el ataque.",
-                                                                     "fr":  "Nouveau : le tool vous avertit désormais d’une possible attaque DDoS contre votre relay. Une fenêtre s’ouvre avec des étapes claires sur ce que vous pouvez faire (nouveau tunnel playit ou nouvelle adresse IP). Elle reste ouverte jusqu’à ce que vous la fermiez. L’attaque est enregistrée automatiquement dans le journal et le journal d’erreurs. Le tool avertit seulement, il n’arrête pas l’attaque.",
-                                                                     "pt":  "Novo: a ferramenta agora avisa sobre um possível ataque DDoS ao seu relay. Uma janela é aberta com passos claros sobre o que você pode fazer (novo túnel do playit ou novo endereço IP). A janela fica aberta até você fechá-la. O ataque é registrado automaticamente no log e no registro de erros. A ferramenta apenas avisa, não impede o ataque.",
-                                                                     "it":  "Novità: il tool ora ti avvisa di un possibile attacco DDoS al tuo relay. Si apre una finestra con passaggi chiari su cosa puoi fare (nuovo tunnel playit o nuovo indirizzo IP). La finestra resta aperta finché non la chiudi. L’attacco viene salvato automaticamente nel log e nel log errori. Il tool avvisa soltanto, non ferma l’attacco.",
-                                                                     "ru":  "Новое: программа теперь предупреждает о возможной DDoS-атаке на ваш relay. Открывается окно с понятными шагами, что можно сделать (новый туннель playit или новый IP-адрес). Окно остаётся открытым, пока вы его не закроете. Атака автоматически записывается в журнал и в журнал ошибок. Программа только предупреждает, но не останавливает атаку.",
-                                                                     "tr":  "Yeni: Araç artık relay’inize yönelik olası bir DDoS saldırısında sizi uyarır. Neler yapabileceğinizi adım adım gösteren bir pencere açılır (yeni playit tüneli veya yeni IP adresi). Pencere siz kapatana kadar açık kalır. Saldırı otomatik olarak günlüğe ve hata günlüğüne kaydedilir. Araç yalnızca uyarır, saldırıyı durdurmaz.",
-                                                                     "pl":  "Nowość: narzędzie ostrzega teraz o możliwym ataku DDoS na twój relay. Otwiera się okno z dokładnymi krokami, co możesz zrobić (nowy tunel playit lub nowy adres IP). Okno pozostaje otwarte, dopóki go nie zamkniesz. Atak jest automatycznie zapisywany w logu i w dzienniku błędów. Narzędzie tylko ostrzega, nie zatrzymuje ataku.",
-                                                                     "ja":  "新機能：relay への DDoS 攻撃の可能性があるとき、ツールが警告するようになりました。対処方法（新しい playit トンネルまたは新しい IP アドレス）を手順で説明するウィンドウが開きます。ウィンドウは自分で閉じるまで開いたままです。攻撃はログとエラーログに自動で記録されます。ツールは警告するだけで、攻撃を止めることはできません。",
-                                                                     "zh":  "新增：当你的 relay 可能遭到 DDoS 攻击时，工具现在会发出警告。会打开一个窗口，逐步说明你可以怎么做（新建 playit 隧道或更换 IP 地址）。窗口会一直打开，直到你将其关闭。攻击会自动记录到日志和错误日志中。工具只会发出警告，不会阻止攻击。",
-                                                                     "ko":  "신규: 이제 relay에 대한 DDoS 공격이 의심되면 도구가 경고합니다. 할 수 있는 일(새 playit 터널 또는 새 IP 주소)을 단계별로 설명하는 창이 열립니다. 창은 직접 닫을 때까지 열려 있습니다. 공격은 로그와 오류 로그에 자동으로 기록됩니다. 도구는 경고만 하며 공격을 막지는 않습니다.",
-                                                                     "nl":  "Nieuw: de tool waarschuwt je nu bij een mogelijke DDoS-aanval op je relay. Er opent een venster met duidelijke stappen over wat je kunt doen (nieuwe playit-tunnel of nieuw IP-adres). Het venster blijft open tot je het sluit. De aanval wordt automatisch vastgelegd in het log en het foutenlog. De tool waarschuwt alleen, hij stopt de aanval niet."
-                                                                 }
-                                                    }
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  18500984
+    "size":  18502695
 }
