@@ -1,5 +1,5 @@
 {
-    "version":  "1.033",
+    "version":  "1.034",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,73 +10,73 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "In BO3 Zombies und Multiplayer hängen die Menüoptionen von deiner Freigabe ab. „Spaß“ ist ab Co-Host verfügbar.",
-                                                 "en":  "In BO3 Zombies and Multiplayer, your menu options depend on your access level. Fun is available to Co-Hosts and above.",
-                                                 "es":  "En Zombis y Multijugador de BO3, las opciones dependen de tu nivel de acceso. Diversión está disponible a partir de Co-Host.",
-                                                 "fr":  "Dans les modes Zombies et Multijoueur de BO3, les options dépendent de ton niveau d’accès. La catégorie Fun est disponible dès le rang Co-Host.",
-                                                 "pt":  "Em Zumbis e Multijogador do BO3, as opções dependem do seu nível de acesso. Diversão está disponível a partir de Co-Host.",
-                                                 "it":  "In Zombi e Multigiocatore di BO3, le opzioni dipendono dal livello di accesso. Divertimento è disponibile dal livello Co-Host.",
-                                                 "ru":  "В режимах «Зомби» и сетевой игры BO3 пункты меню зависят от уровня доступа. Раздел «Развлечения» доступен с уровня Co-Host.",
-                                                 "tr":  "BO3 Zombiler ve Çok Oyunculu modlarında seçenekler erişim seviyene göre değişir. Eğlence kategorisi Co-Host seviyesinden itibaren açılır.",
-                                                 "pl":  "W trybach Zombie i wieloosobowym BO3 opcje zależą od poziomu dostępu. Kategoria Zabawa jest dostępna od poziomu Co-Host.",
-                                                 "ja":  "BO3のゾンビとマルチプレイヤーでは権限に応じてメニューが変わり、Co-Host以上で「お楽しみ」が使えます。",
-                                                 "zh":  "BO3 僵尸模式和多人模式会根据权限显示菜单选项。Co-Host 及以上可使用“娱乐”分类。",
-                                                 "ko":  "BO3 좀비와 멀티플레이어에서 권한에 따라 메뉴가 달라집니다. Co-Host 이상은 재미 카테고리를 이용할 수 있습니다.",
-                                                 "nl":  "In BO3 Zombies en Multiplayer bepaalt je toegangsniveau de menuopties. Plezier is beschikbaar vanaf Co-Host."
+                                                 "de":  "In GTA 5 ersetzt Crystalis V2.0 das bisherige Menü Expulsion für die PS4-Spielversion 1.57.",
+                                                 "en":  "In GTA 5, Crystalis V2.0 replaces Expulsion for the PS4 edition of the game, version 1.57.",
+                                                 "es":  "En GTA 5, Crystalis V2.0 sustituye a Expulsion para la versión 1.57 del juego de PS4.",
+                                                 "fr":  "Dans GTA 5, Crystalis V2.0 remplace Expulsion pour la version 1.57 du jeu sur PS4.",
+                                                 "pt":  "No GTA 5, o Crystalis V2.0 substitui o Expulsion na versão 1.57 do jogo para PS4.",
+                                                 "it":  "In GTA 5, Crystalis V2.0 sostituisce Expulsion per la versione 1.57 del gioco per PS4.",
+                                                 "ru":  "В GTA 5 для PS4 версии 1.57 меню Crystalis V2.0 заменило Expulsion.",
+                                                 "tr":  "GTA 5’in PS4 için 1.57 sürümünde Expulsion menüsünün yerini Crystalis V2.0 aldı.",
+                                                 "pl":  "W GTA 5 na PS4 w wersji 1.57 menu Crystalis V2.0 zastępuje Expulsion.",
+                                                 "ja":  "PS4版GTA 5のバージョン1.57で、メニューがExpulsionからCrystalis V2.0に変わりました。",
+                                                 "zh":  "GTA 5 PS4 版 1.57 的菜单已从 Expulsion 更换为 Crystalis V2.0。",
+                                                 "ko":  "GTA 5 PS4 버전 1.57에서 Expulsion 메뉴가 Crystalis V2.0으로 변경되었습니다.",
+                                                 "nl":  "In GTA 5 voor PS4, versie 1.57, vervangt Crystalis V2.0 het eerdere menu Expulsion."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "In BO3 Zombies und Multiplayer sind alle Spieleroptionen und Waffen ab Verified verfügbar. Die Spieler- und Lobbyfunktionen stehen ab Co-Host bereit. Die Rangvergabe bleibt unverändert.",
-                                                 "en":  "In BO3 Zombies and Multiplayer, all player options and weapons are available from Verified, and player management and lobby options from Co-Host. Rank assignment rules are unchanged.",
-                                                 "es":  "En Zombis y Multijugador de BO3, todas las opciones de jugador y armas están disponibles desde Verified, y la gestión de jugadores y la sala desde Co-Host. Las reglas de asignación de rangos no cambian.",
-                                                 "fr":  "Dans les modes Zombies et Multijoueur de BO3, toutes les options de joueur et d’armes sont accessibles dès Verified. La gestion des joueurs et les options du salon sont disponibles dès Co-Host. Les règles d’attribution des rangs restent les mêmes.",
-                                                 "pt":  "Em Zumbis e Multijogador do BO3, todas as opções de jogador e armas estão disponíveis a partir de Verified. A gestão de jogadores e as opções da sala estão disponíveis a partir de Co-Host. As regras de atribuição de níveis não mudaram.",
-                                                 "it":  "In Zombi e Multigiocatore di BO3, tutte le opzioni giocatore e armi sono disponibili dal livello Verified. La gestione dei giocatori e le opzioni della lobby sono disponibili da Co-Host. Le regole di assegnazione dei livelli restano invariate.",
-                                                 "ru":  "В режимах «Зомби» и сетевой игры BO3 все настройки игрока и оружия доступны с уровня Verified, управление игроками и параметры лобби — с Co-Host. Правила назначения уровней доступа не изменились.",
-                                                 "tr":  "BO3 Zombiler ve Çok Oyunculu modlarında tüm oyuncu ve silah seçenekleri Verified, oyuncu yönetimi ve lobi seçenekleri Co-Host seviyesinden itibaren kullanılabilir. Rütbe verme kuralları değişmedi.",
-                                                 "pl":  "W trybach Zombie i wieloosobowym BO3 wszystkie opcje gracza i broni są dostępne od poziomu Verified, a zarządzanie graczami i opcje lobby od Co-Host. Zasady nadawania rang pozostają bez zmian.",
-                                                 "ja":  "BO3のゾンビとマルチプレイヤーでは、Verified以上ですべてのプレイヤー設定と武器設定、Co-Host以上でプレイヤー管理とロビー設定が使えます。ランク付与のルールは変更ありません。",
-                                                 "zh":  "BO3 僵尸模式和多人模式中，Verified 及以上可使用全部玩家选项和武器选项，Co-Host 及以上可使用玩家管理和大厅选项。权限分配规则保持不变。",
-                                                 "ko":  "BO3 좀비와 멀티플레이어에서 Verified 이상은 모든 플레이어 및 무기 옵션을, Co-Host 이상은 플레이어 관리 및 로비 옵션을 사용할 수 있습니다. 등급 부여 규칙은 그대로입니다.",
-                                                 "nl":  "In BO3 Zombies en Multiplayer zijn alle speler- en wapenopties beschikbaar vanaf Verified. Spelersbeheer en lobbyopties zijn beschikbaar vanaf Co-Host. De regels voor het toekennen van rangen blijven gelijk."
+                                                 "de":  "Das Auge verbirgt die IP-Adresse jetzt auch in der Konsolenanzeige bei GTA 5.",
+                                                 "en":  "The eye button now also hides the IP address in the GTA 5 console display.",
+                                                 "es":  "El botón del ojo también oculta la IP en el indicador de consola de GTA 5.",
+                                                 "fr":  "Le bouton en forme d’œil masque aussi l’adresse IP dans l’affichage de la console GTA 5.",
+                                                 "pt":  "O botão de olho agora também oculta o IP na indicação do console no GTA 5.",
+                                                 "it":  "Il pulsante con l’occhio nasconde ora l’indirizzo IP anche nella riga della console di GTA 5.",
+                                                 "ru":  "Значок глаза теперь скрывает IP-адрес и в строке консоли в GTA 5.",
+                                                 "tr":  "Göz simgesi artık GTA 5 konsol satırında da IP adresini gizliyor.",
+                                                 "pl":  "Ikona oka ukrywa teraz adres IP również w wierszu konsoli w GTA 5.",
+                                                 "ja":  "GTA 5で目のアイコンを押すと、本体の表示欄でもIPアドレスが隠れます。",
+                                                 "zh":  "在 GTA 5 中，点击眼睛图标也会隐藏主机信息栏中的 IP 地址。",
+                                                 "ko":  "이제 눈 아이콘으로 GTA 5 콘솔 표시줄의 IP 주소도 숨길 수 있습니다.",
+                                                 "nl":  "Het oogje verbergt nu ook het IP-adres in de consoleregel van GTA 5."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "In BO3 Zombies ist der Team-Teleport ab VIP verfügbar.",
-                                                 "en":  "In BO3 Zombies, team teleport is available to VIPs and above.",
-                                                 "es":  "En Zombis de BO3, el teletransporte de equipo está disponible desde VIP.",
-                                                 "fr":  "Dans le mode Zombies de BO3, la téléportation d’équipe est disponible dès le rang VIP.",
-                                                 "pt":  "Em Zumbis do BO3, o teletransporte da equipe está disponível a partir de VIP.",
-                                                 "it":  "In Zombi di BO3, il teletrasporto di squadra è disponibile dal livello VIP.",
-                                                 "ru":  "В режиме «Зомби» BO3 телепортация команды доступна с уровня VIP.",
-                                                 "tr":  "BO3 Zombiler modunda takım ışınlama VIP seviyesinden itibaren kullanılabilir.",
-                                                 "pl":  "W trybie Zombie BO3 teleportacja drużyny jest dostępna od poziomu VIP.",
-                                                 "ja":  "BO3のゾンビではVIP以上でチームテレポートが使えます。",
-                                                 "zh":  "在 BO3 僵尸模式中，VIP 及以上可使用团队传送。",
-                                                 "ko":  "BO3 좀비에서 VIP 이상은 팀 순간이동을 사용할 수 있습니다.",
-                                                 "nl":  "In BO3 Zombies is teamteleportatie beschikbaar vanaf VIP."
+                                                 "de":  "Die Rückfrage zum Ersetzen eines GTA-5-Plugins erscheint jetzt direkt im Toolfenster. Bei vollständiger Installation kannst du auch nur die Menüauswahl ändern.",
+                                                 "en":  "The GTA 5 plugin replacement prompt now appears inside the tool window. If the menu is fully installed, you can also change just the menu selection.",
+                                                 "es":  "La confirmación para reemplazar un plugin de GTA 5 aparece ahora dentro de la herramienta. Si la instalación está completa, también puedes cambiar solo la selección del menú.",
+                                                 "fr":  "La confirmation du remplacement d’un plugin GTA 5 s’affiche maintenant dans la fenêtre de l’outil. Si l’installation est complète, tu peux aussi modifier uniquement la sélection du menu.",
+                                                 "pt":  "A confirmação para substituir um plugin do GTA 5 agora aparece na janela da ferramenta. Se a instalação estiver completa, também é possível alterar apenas a seleção do menu.",
+                                                 "it":  "La conferma per sostituire un plugin di GTA 5 ora appare nella finestra dello strumento. Se l’installazione è completa, puoi anche cambiare solo la selezione del menu.",
+                                                 "ru":  "Запрос на замену плагина GTA 5 теперь появляется в окне программы. При полной установке можно изменить только выбор меню.",
+                                                 "tr":  "GTA 5 eklentisini değiştirme onayı artık doğrudan araç penceresinde gösteriliyor. Kurulum tamamlandıysa yalnızca menü seçimini de değiştirebilirsin.",
+                                                 "pl":  "Potwierdzenie zastąpienia wtyczki GTA 5 pojawia się teraz w oknie programu. Po pełnej instalacji możesz też zmienić tylko wybór menu.",
+                                                 "ja":  "GTA 5のプラグイン置き換え確認がツールのウィンドウ内に表示されるようになりました。インストール済みの場合はメニューの選択だけを変更することもできます。",
+                                                 "zh":  "替换 GTA 5 插件的确认提示现在直接显示在工具窗口内。如果已完整安装，也可以仅更改菜单选择。",
+                                                 "ko":  "GTA 5 플러그인 교체 확인 메시지가 이제 도구 창 안에 표시됩니다. 설치가 완료된 경우 메뉴 선택만 변경할 수도 있습니다.",
+                                                 "nl":  "De bevestiging voor het vervangen van een GTA 5-plugin verschijnt nu in het venster van de tool. Bij een volledige installatie kun je ook alleen de menukeuze wijzigen."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Im BO3-Multiplayer siehst nur du deine persönlichen Meldungen und Fortschrittsanzeigen.",
-                                                 "en":  "In BO3 Multiplayer, only you can see your personal notifications and progress bars.",
-                                                 "es":  "En el multijugador de BO3, solo tú ves tus avisos personales y barras de progreso.",
-                                                 "fr":  "En multijoueur dans BO3, toi seul vois tes notifications personnelles et tes barres de progression.",
-                                                 "pt":  "No multijogador do BO3, só você vê seus avisos pessoais e suas barras de progresso.",
-                                                 "it":  "Nel multigiocatore di BO3, solo tu vedi le tue notifiche personali e le barre di avanzamento.",
-                                                 "ru":  "В сетевой игре BO3 только вы видите свои личные уведомления и индикаторы прогресса.",
-                                                 "tr":  "BO3 Çok Oyunculu modunda kişisel bildirimlerini ve ilerleme çubuklarını yalnızca sen görebilirsin.",
-                                                 "pl":  "W trybie wieloosobowym BO3 tylko Ty widzisz swoje powiadomienia i paski postępu.",
-                                                 "ja":  "BO3のマルチプレイヤーで、個人向けの通知や進行状況が自分だけに表示されるようになりました。",
-                                                 "zh":  "在 BO3 多人模式中，只有你能看到自己的个人通知和进度条。",
-                                                 "ko":  "BO3 멀티플레이어에서 개인 알림과 진행 상황이 본인에게만 표시됩니다.",
-                                                 "nl":  "In BO3 Multiplayer zie alleen jij je persoonlijke meldingen en voortgangsbalken."
+                                                 "de":  "Beim Öffnen der GTA-5-Seite erscheint kein Entwicklungshinweis mehr.",
+                                                 "en":  "The development notice no longer appears when you open the GTA 5 page.",
+                                                 "es":  "El aviso de desarrollo ya no aparece al abrir la página de GTA 5.",
+                                                 "fr":  "L’avis de développement ne s’affiche plus à l’ouverture de la page GTA 5.",
+                                                 "pt":  "O aviso de desenvolvimento não aparece mais ao abrir a página do GTA 5.",
+                                                 "it":  "L’avviso di sviluppo non appare più quando apri la pagina di GTA 5.",
+                                                 "ru":  "При открытии страницы GTA 5 больше не появляется сообщение о разработке.",
+                                                 "tr":  "GTA 5 sayfasını açtığında artık geliştirme uyarısı görünmüyor.",
+                                                 "pl":  "Po otwarciu strony GTA 5 nie pojawia się już komunikat o trwających pracach.",
+                                                 "ja":  "GTA 5のページを開いたときに開発中のお知らせが表示されなくなりました。",
+                                                 "zh":  "打开 GTA 5 页面时不再显示开发中的提示。",
+                                                 "ko":  "GTA 5 페이지를 열 때 개발 중이라는 안내가 더 이상 표시되지 않습니다.",
+                                                 "nl":  "Bij het openen van de GTA 5-pagina verschijnt de melding over de ontwikkelingsfase niet meer."
                                              }
                                 }
                             ],
@@ -84,24 +84,267 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Im BO3-Multiplayer findest du deine erweiterten Statistiken ab Verified direkt unter „Konto“.",
-                                                 "en":  "In BO3 Multiplayer, Verified players and above can access their advanced stats directly under Account.",
-                                                 "es":  "En el multijugador de BO3, a partir de Verified encontrarás tus estadísticas avanzadas en Cuenta.",
-                                                 "fr":  "En multijoueur dans BO3, tes statistiques avancées sont accessibles depuis Compte dès le rang Verified.",
-                                                 "pt":  "No multijogador do BO3, suas estatísticas avançadas ficam em Conta a partir do nível Verified.",
-                                                 "it":  "Nel multigiocatore di BO3, dal livello Verified trovi le tue statistiche avanzate in Account.",
-                                                 "ru":  "В сетевой игре BO3 с уровня Verified ваша расширенная статистика доступна в разделе «Учётная запись».",
-                                                 "tr":  "BO3 Çok Oyunculu modunda Verified seviyesinden itibaren gelişmiş istatistiklerini Hesap menüsünde bulabilirsin.",
-                                                 "pl":  "W trybie wieloosobowym BO3 od poziomu Verified własne zaawansowane statystyki znajdziesz w menu Konto.",
-                                                 "ja":  "BO3のマルチプレイヤーでは、Verified以上で「アカウント」から自分の詳細統計を開けます。",
-                                                 "zh":  "在 BO3 多人模式中，Verified 及以上可直接在“账户”中查看自己的详细统计数据。",
-                                                 "ko":  "BO3 멀티플레이어에서 Verified 이상은 계정 메뉴에서 자신의 상세 통계를 바로 볼 수 있습니다.",
-                                                 "nl":  "In BO3 Multiplayer vind je vanaf Verified je eigen uitgebreide statistieken direct onder Account."
+                                                 "de":  "Beim Senden eines GTA-5-Menüs bleibt nur das zuletzt gesendete Menü von MAGMAR ausgewählt. Die anderen Menüs bleiben installiert.",
+                                                 "en":  "When you send a GTA 5 menu, only the last menu sent by MAGMAR stays selected. The other menus remain installed.",
+                                                 "es":  "Al enviar un menú de GTA 5, solo queda seleccionado el último menú enviado por MAGMAR. Los demás siguen instalados.",
+                                                 "fr":  "Lorsque vous envoyez un menu GTA 5, seul le dernier menu envoyé par MAGMAR reste sélectionné. Les autres restent installés.",
+                                                 "pt":  "Ao enviar um menu do GTA 5, apenas o último menu enviado pelo MAGMAR fica selecionado. Os outros continuam instalados.",
+                                                 "it":  "Quando invii un menu di GTA 5, resta selezionato solo l’ultimo menu inviato da MAGMAR. Gli altri restano installati.",
+                                                 "ru":  "После отправки меню GTA 5 выбранным остаётся только последнее меню, отправленное через MAGMAR. Остальные меню остаются установленными.",
+                                                 "tr":  "GTA 5 için bir menü gönderdiğinizde yalnızca MAGMAR ile en son gönderilen menü seçili kalır. Diğer menüler yüklü kalır.",
+                                                 "pl":  "Po wysłaniu menu GTA 5 wybrane pozostaje tylko ostatnie menu wysłane przez MAGMAR. Pozostałe menu pozostają zainstalowane.",
+                                                 "ja":  "GTA 5のメニューを送信すると、MAGMARで最後に送信したメニューだけが選択されます。他のメニューはインストールされたままです。",
+                                                 "zh":  "发送 GTA 5 菜单后，仅选中最近一次通过 MAGMAR 发送的菜单。其他菜单仍保留在设备上。",
+                                                 "ko":  "GTA 5 메뉴를 전송하면 MAGMAR에서 마지막으로 전송한 메뉴만 선택됩니다. 다른 메뉴도 설치된 상태로 유지됩니다.",
+                                                 "nl":  "Als je een GTA 5-menu verstuurt, blijft alleen het laatst via MAGMAR verstuurde menu geselecteerd. De andere menu’s blijven geïnstalleerd."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Velora V1.5 ist jetzt neben Crystalis in der GTA-5-Menüauswahl für die PS4-Spielversion 1.57 verfügbar.",
+                                                 "en":  "Velora V1.5 is now available alongside Crystalis in the GTA 5 menu list for PS4 game version 1.57.",
+                                                 "es":  "Velora V1.5 ya está disponible junto a Crystalis en la lista de menús de GTA 5 para la versión 1.57 del juego de PS4.",
+                                                 "fr":  "Velora V1.5 est désormais disponible aux côtés de Crystalis dans la liste des menus de GTA 5 pour la version 1.57 du jeu PS4.",
+                                                 "pt":  "Velora V1.5 agora está disponível ao lado do Crystalis na lista de menus do GTA 5 para a versão 1.57 do jogo de PS4.",
+                                                 "it":  "Velora V1.5 è ora disponibile accanto a Crystalis nella lista dei menu di GTA 5 per la versione 1.57 del gioco per PS4.",
+                                                 "ru":  "В списке меню GTA 5 для версии 1.57 игры на PS4 теперь наряду с Crystalis доступно меню Velora V1.5.",
+                                                 "tr":  "PS4 için GTA 5’in 1.57 sürümünde menü listesine Crystalis’in yanı sıra Velora V1.5 de eklendi.",
+                                                 "pl":  "Na liście menu GTA 5 dla wersji 1.57 gry na PS4 obok Crystalis dostępne jest teraz również Velora V1.5.",
+                                                 "ja":  "PS4版GTA 5（バージョン1.57）のメニュー一覧で、Crystalisに加えてVelora V1.5も選べるようになりました。",
+                                                 "zh":  "PS4 版 GTA 5（游戏版本 1.57）的菜单列表中，除 Crystalis 外，现在还可选择 Velora V1.5。",
+                                                 "ko":  "PS4용 GTA 5 버전 1.57의 메뉴 목록에서 이제 Crystalis와 함께 Velora V1.5도 선택할 수 있습니다.",
+                                                 "nl":  "Velora V1.5 is nu naast Crystalis beschikbaar in de menulijst van GTA 5 voor PS4-spelversie 1.57."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Beim Senden eines GTA-5-Menüs siehst du den Fortschritt, die Dateianzahl und ein Protokoll mit Hinweisen bei Fehlern.",
+                                                 "en":  "GTA 5 menu transfers now show progress, file counts and a log with troubleshooting tips.",
+                                                 "es":  "Al enviar un menú de GTA 5 verás el progreso, el número de archivos y un registro con ayuda para solucionar errores.",
+                                                 "fr":  "L’envoi d’un menu GTA 5 affiche la progression, le nombre de fichiers et un journal avec des conseils en cas d’erreur.",
+                                                 "pt":  "O envio de menus do GTA 5 agora mostra o progresso, a contagem de arquivos e um registro com dicas para corrigir erros.",
+                                                 "it":  "Quando invii un menu di GTA 5 vedi l’avanzamento, il numero di file e un registro con suggerimenti in caso di errori.",
+                                                 "ru":  "При отправке меню GTA 5 видны ход передачи, число файлов и журнал с подсказками при ошибках.",
+                                                 "tr":  "GTA 5 menüsü gönderirken ilerlemeyi, dosya sayısını ve hata çözüm önerilerini içeren günlüğü görebilirsiniz.",
+                                                 "pl":  "Podczas wysyłania menu GTA 5 zobaczysz postęp, liczbę plików i dziennik ze wskazówkami dotyczącymi błędów.",
+                                                 "ja":  "GTA 5のメニュー送信時に、進行状況、ファイル数、エラー対処のヒントを含むログが表示されます。",
+                                                 "zh":  "发送 GTA 5 菜单时，可以查看进度、文件数量以及包含错误处理建议的日志。",
+                                                 "ko":  "GTA 5 메뉴를 전송할 때 진행 상황, 파일 수, 오류 해결 팁이 포함된 기록을 볼 수 있습니다.",
+                                                 "nl":  "Bij het versturen van een GTA 5-menu zie je de voortgang, het aantal bestanden en een logboek met tips bij fouten."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Das GTA-5-Protokoll nutzt den freien Platz im Fenster. Bei Fehlern kannst du den Versand erneut starten, das Protokoll kopieren und vorhandene Sicherungen öffnen.",
+                                                 "en":  "The GTA 5 log fills the available window space. If a transfer fails, you can retry it, copy the log and open existing backups.",
+                                                 "es":  "El registro de GTA 5 aprovecha el espacio disponible. Si falla el envío, puedes reintentarlo, copiar el registro y abrir las copias de seguridad existentes.",
+                                                 "fr":  "Le journal GTA 5 utilise l’espace disponible. En cas d’erreur, vous pouvez réessayer l’envoi, copier le journal et ouvrir les sauvegardes existantes.",
+                                                 "pt":  "O registro do GTA 5 usa o espaço livre na janela. Em caso de erro, você pode tentar de novo, copiar o registro e abrir os backups existentes.",
+                                                 "it":  "Il registro di GTA 5 usa lo spazio disponibile. In caso di errore puoi ripetere l’invio, copiare il registro e aprire i backup esistenti.",
+                                                 "ru":  "Журнал GTA 5 занимает свободное место в окне. При ошибке можно повторить отправку, скопировать журнал и открыть имеющиеся резервные копии.",
+                                                 "tr":  "GTA 5 günlüğü penceredeki boş alanı kullanır. Hata olursa aktarımı yeniden deneyebilir, günlüğü kopyalayabilir ve mevcut yedekleri açabilirsiniz.",
+                                                 "pl":  "Dziennik GTA 5 wypełnia wolne miejsce w oknie. W razie błędu możesz ponowić wysyłanie, skopiować dziennik i otworzyć istniejące kopie zapasowe.",
+                                                 "ja":  "GTA 5のログがウィンドウの空きスペースに合わせて広がります。エラー時には再送信、ログのコピー、既存のバックアップの確認ができます。",
+                                                 "zh":  "GTA 5 日志会填满窗口中的可用空间。出错时，可以重试传输、复制日志并打开已有备份。",
+                                                 "ko":  "GTA 5 기록이 창의 여유 공간에 맞춰 확장됩니다. 오류가 발생하면 전송을 다시 시도하고 기록을 복사하거나 기존 백업을 열 수 있습니다.",
+                                                 "nl":  "Het GTA 5-logboek vult de beschikbare ruimte. Bij een fout kun je de overdracht opnieuw proberen, het logboek kopiëren en bestaande back-ups openen."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "MAG Menu – Extortion \u0026 Semjases steht als gemeinsamer Menüeintrag für die europäische PS4-Version von GTA 5 (1.57, CUSA00411) zur Auswahl.",
+                                                 "en":  "MAG Menu – Extortion \u0026 Semjases is available as one combined entry for the European PS4 version of GTA 5 (1.57, CUSA00411).",
+                                                 "es":  "MAG Menu – Extortion \u0026 Semjases aparece como una sola opción para la versión europea de GTA 5 en PS4 (1.57, CUSA00411).",
+                                                 "fr":  "MAG Menu – Extortion \u0026 Semjases est proposé dans une seule entrée pour la version européenne de GTA 5 sur PS4 (1.57, CUSA00411).",
+                                                 "pt":  "MAG Menu – Extortion \u0026 Semjases está disponível como uma única opção para a versão europeia do GTA 5 no PS4 (1.57, CUSA00411).",
+                                                 "it":  "MAG Menu – Extortion \u0026 Semjases è disponibile come voce unica per la versione europea di GTA 5 su PS4 (1.57, CUSA00411).",
+                                                 "ru":  "MAG Menu – Extortion \u0026 Semjases доступно одним общим пунктом для европейской версии GTA 5 на PS4 (1.57, CUSA00411).",
+                                                 "tr":  "MAG Menu – Extortion \u0026 Semjases, GTA 5’in Avrupa PS4 sürümü (1.57, CUSA00411) için tek seçenek olarak sunuluyor.",
+                                                 "pl":  "MAG Menu – Extortion \u0026 Semjases jest dostępne jako jedna pozycja dla europejskiej wersji GTA 5 na PS4 (1.57, CUSA00411).",
+                                                 "ja":  "欧州PS4版GTA 5（1.57、CUSA00411）で、MAG Menu – Extortion \u0026 Semjasesを1つの項目として選択できます。",
+                                                 "zh":  "欧洲版 PS4 GTA 5（1.57，CUSA00411）现可选择合并为一个选项的 MAG Menu – Extortion \u0026 Semjases。",
+                                                 "ko":  "유럽 PS4 버전 GTA 5(1.57, CUSA00411)에서 MAG Menu – Extortion \u0026 Semjases를 하나의 항목으로 선택할 수 있습니다.",
+                                                 "nl":  "MAG Menu – Extortion \u0026 Semjases is beschikbaar als één gecombineerde optie voor de Europese PS4-versie van GTA 5 (1.57, CUSA00411)."
                                              }
                                 }
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.034",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "In GTA 5 ersetzt Crystalis V2.0 das bisherige Menü Expulsion für die PS4-Spielversion 1.57.",
+                                                                     "en":  "In GTA 5, Crystalis V2.0 replaces Expulsion for the PS4 edition of the game, version 1.57.",
+                                                                     "es":  "En GTA 5, Crystalis V2.0 sustituye a Expulsion para la versión 1.57 del juego de PS4.",
+                                                                     "fr":  "Dans GTA 5, Crystalis V2.0 remplace Expulsion pour la version 1.57 du jeu sur PS4.",
+                                                                     "pt":  "No GTA 5, o Crystalis V2.0 substitui o Expulsion na versão 1.57 do jogo para PS4.",
+                                                                     "it":  "In GTA 5, Crystalis V2.0 sostituisce Expulsion per la versione 1.57 del gioco per PS4.",
+                                                                     "ru":  "В GTA 5 для PS4 версии 1.57 меню Crystalis V2.0 заменило Expulsion.",
+                                                                     "tr":  "GTA 5’in PS4 için 1.57 sürümünde Expulsion menüsünün yerini Crystalis V2.0 aldı.",
+                                                                     "pl":  "W GTA 5 na PS4 w wersji 1.57 menu Crystalis V2.0 zastępuje Expulsion.",
+                                                                     "ja":  "PS4版GTA 5のバージョン1.57で、メニューがExpulsionからCrystalis V2.0に変わりました。",
+                                                                     "zh":  "GTA 5 PS4 版 1.57 的菜单已从 Expulsion 更换为 Crystalis V2.0。",
+                                                                     "ko":  "GTA 5 PS4 버전 1.57에서 Expulsion 메뉴가 Crystalis V2.0으로 변경되었습니다.",
+                                                                     "nl":  "In GTA 5 voor PS4, versie 1.57, vervangt Crystalis V2.0 het eerdere menu Expulsion."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Das Auge verbirgt die IP-Adresse jetzt auch in der Konsolenanzeige bei GTA 5.",
+                                                                     "en":  "The eye button now also hides the IP address in the GTA 5 console display.",
+                                                                     "es":  "El botón del ojo también oculta la IP en el indicador de consola de GTA 5.",
+                                                                     "fr":  "Le bouton en forme d’œil masque aussi l’adresse IP dans l’affichage de la console GTA 5.",
+                                                                     "pt":  "O botão de olho agora também oculta o IP na indicação do console no GTA 5.",
+                                                                     "it":  "Il pulsante con l’occhio nasconde ora l’indirizzo IP anche nella riga della console di GTA 5.",
+                                                                     "ru":  "Значок глаза теперь скрывает IP-адрес и в строке консоли в GTA 5.",
+                                                                     "tr":  "Göz simgesi artık GTA 5 konsol satırında da IP adresini gizliyor.",
+                                                                     "pl":  "Ikona oka ukrywa teraz adres IP również w wierszu konsoli w GTA 5.",
+                                                                     "ja":  "GTA 5で目のアイコンを押すと、本体の表示欄でもIPアドレスが隠れます。",
+                                                                     "zh":  "在 GTA 5 中，点击眼睛图标也会隐藏主机信息栏中的 IP 地址。",
+                                                                     "ko":  "이제 눈 아이콘으로 GTA 5 콘솔 표시줄의 IP 주소도 숨길 수 있습니다.",
+                                                                     "nl":  "Het oogje verbergt nu ook het IP-adres in de consoleregel van GTA 5."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Die Rückfrage zum Ersetzen eines GTA-5-Plugins erscheint jetzt direkt im Toolfenster. Bei vollständiger Installation kannst du auch nur die Menüauswahl ändern.",
+                                                                     "en":  "The GTA 5 plugin replacement prompt now appears inside the tool window. If the menu is fully installed, you can also change just the menu selection.",
+                                                                     "es":  "La confirmación para reemplazar un plugin de GTA 5 aparece ahora dentro de la herramienta. Si la instalación está completa, también puedes cambiar solo la selección del menú.",
+                                                                     "fr":  "La confirmation du remplacement d’un plugin GTA 5 s’affiche maintenant dans la fenêtre de l’outil. Si l’installation est complète, tu peux aussi modifier uniquement la sélection du menu.",
+                                                                     "pt":  "A confirmação para substituir um plugin do GTA 5 agora aparece na janela da ferramenta. Se a instalação estiver completa, também é possível alterar apenas a seleção do menu.",
+                                                                     "it":  "La conferma per sostituire un plugin di GTA 5 ora appare nella finestra dello strumento. Se l’installazione è completa, puoi anche cambiare solo la selezione del menu.",
+                                                                     "ru":  "Запрос на замену плагина GTA 5 теперь появляется в окне программы. При полной установке можно изменить только выбор меню.",
+                                                                     "tr":  "GTA 5 eklentisini değiştirme onayı artık doğrudan araç penceresinde gösteriliyor. Kurulum tamamlandıysa yalnızca menü seçimini de değiştirebilirsin.",
+                                                                     "pl":  "Potwierdzenie zastąpienia wtyczki GTA 5 pojawia się teraz w oknie programu. Po pełnej instalacji możesz też zmienić tylko wybór menu.",
+                                                                     "ja":  "GTA 5のプラグイン置き換え確認がツールのウィンドウ内に表示されるようになりました。インストール済みの場合はメニューの選択だけを変更することもできます。",
+                                                                     "zh":  "替换 GTA 5 插件的确认提示现在直接显示在工具窗口内。如果已完整安装，也可以仅更改菜单选择。",
+                                                                     "ko":  "GTA 5 플러그인 교체 확인 메시지가 이제 도구 창 안에 표시됩니다. 설치가 완료된 경우 메뉴 선택만 변경할 수도 있습니다.",
+                                                                     "nl":  "De bevestiging voor het vervangen van een GTA 5-plugin verschijnt nu in het venster van de tool. Bij een volledige installatie kun je ook alleen de menukeuze wijzigen."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Beim Öffnen der GTA-5-Seite erscheint kein Entwicklungshinweis mehr.",
+                                                                     "en":  "The development notice no longer appears when you open the GTA 5 page.",
+                                                                     "es":  "El aviso de desarrollo ya no aparece al abrir la página de GTA 5.",
+                                                                     "fr":  "L’avis de développement ne s’affiche plus à l’ouverture de la page GTA 5.",
+                                                                     "pt":  "O aviso de desenvolvimento não aparece mais ao abrir a página do GTA 5.",
+                                                                     "it":  "L’avviso di sviluppo non appare più quando apri la pagina di GTA 5.",
+                                                                     "ru":  "При открытии страницы GTA 5 больше не появляется сообщение о разработке.",
+                                                                     "tr":  "GTA 5 sayfasını açtığında artık geliştirme uyarısı görünmüyor.",
+                                                                     "pl":  "Po otwarciu strony GTA 5 nie pojawia się już komunikat o trwających pracach.",
+                                                                     "ja":  "GTA 5のページを開いたときに開発中のお知らせが表示されなくなりました。",
+                                                                     "zh":  "打开 GTA 5 页面时不再显示开发中的提示。",
+                                                                     "ko":  "GTA 5 페이지를 열 때 개발 중이라는 안내가 더 이상 표시되지 않습니다.",
+                                                                     "nl":  "Bij het openen van de GTA 5-pagina verschijnt de melding over de ontwikkelingsfase niet meer."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Beim Senden eines GTA-5-Menüs bleibt nur das zuletzt gesendete Menü von MAGMAR ausgewählt. Die anderen Menüs bleiben installiert.",
+                                                                     "en":  "When you send a GTA 5 menu, only the last menu sent by MAGMAR stays selected. The other menus remain installed.",
+                                                                     "es":  "Al enviar un menú de GTA 5, solo queda seleccionado el último menú enviado por MAGMAR. Los demás siguen instalados.",
+                                                                     "fr":  "Lorsque vous envoyez un menu GTA 5, seul le dernier menu envoyé par MAGMAR reste sélectionné. Les autres restent installés.",
+                                                                     "pt":  "Ao enviar um menu do GTA 5, apenas o último menu enviado pelo MAGMAR fica selecionado. Os outros continuam instalados.",
+                                                                     "it":  "Quando invii un menu di GTA 5, resta selezionato solo l’ultimo menu inviato da MAGMAR. Gli altri restano installati.",
+                                                                     "ru":  "После отправки меню GTA 5 выбранным остаётся только последнее меню, отправленное через MAGMAR. Остальные меню остаются установленными.",
+                                                                     "tr":  "GTA 5 için bir menü gönderdiğinizde yalnızca MAGMAR ile en son gönderilen menü seçili kalır. Diğer menüler yüklü kalır.",
+                                                                     "pl":  "Po wysłaniu menu GTA 5 wybrane pozostaje tylko ostatnie menu wysłane przez MAGMAR. Pozostałe menu pozostają zainstalowane.",
+                                                                     "ja":  "GTA 5のメニューを送信すると、MAGMARで最後に送信したメニューだけが選択されます。他のメニューはインストールされたままです。",
+                                                                     "zh":  "发送 GTA 5 菜单后，仅选中最近一次通过 MAGMAR 发送的菜单。其他菜单仍保留在设备上。",
+                                                                     "ko":  "GTA 5 메뉴를 전송하면 MAGMAR에서 마지막으로 전송한 메뉴만 선택됩니다. 다른 메뉴도 설치된 상태로 유지됩니다.",
+                                                                     "nl":  "Als je een GTA 5-menu verstuurt, blijft alleen het laatst via MAGMAR verstuurde menu geselecteerd. De andere menu’s blijven geïnstalleerd."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Velora V1.5 ist jetzt neben Crystalis in der GTA-5-Menüauswahl für die PS4-Spielversion 1.57 verfügbar.",
+                                                                     "en":  "Velora V1.5 is now available alongside Crystalis in the GTA 5 menu list for PS4 game version 1.57.",
+                                                                     "es":  "Velora V1.5 ya está disponible junto a Crystalis en la lista de menús de GTA 5 para la versión 1.57 del juego de PS4.",
+                                                                     "fr":  "Velora V1.5 est désormais disponible aux côtés de Crystalis dans la liste des menus de GTA 5 pour la version 1.57 du jeu PS4.",
+                                                                     "pt":  "Velora V1.5 agora está disponível ao lado do Crystalis na lista de menus do GTA 5 para a versão 1.57 do jogo de PS4.",
+                                                                     "it":  "Velora V1.5 è ora disponibile accanto a Crystalis nella lista dei menu di GTA 5 per la versione 1.57 del gioco per PS4.",
+                                                                     "ru":  "В списке меню GTA 5 для версии 1.57 игры на PS4 теперь наряду с Crystalis доступно меню Velora V1.5.",
+                                                                     "tr":  "PS4 için GTA 5’in 1.57 sürümünde menü listesine Crystalis’in yanı sıra Velora V1.5 de eklendi.",
+                                                                     "pl":  "Na liście menu GTA 5 dla wersji 1.57 gry na PS4 obok Crystalis dostępne jest teraz również Velora V1.5.",
+                                                                     "ja":  "PS4版GTA 5（バージョン1.57）のメニュー一覧で、Crystalisに加えてVelora V1.5も選べるようになりました。",
+                                                                     "zh":  "PS4 版 GTA 5（游戏版本 1.57）的菜单列表中，除 Crystalis 外，现在还可选择 Velora V1.5。",
+                                                                     "ko":  "PS4용 GTA 5 버전 1.57의 메뉴 목록에서 이제 Crystalis와 함께 Velora V1.5도 선택할 수 있습니다.",
+                                                                     "nl":  "Velora V1.5 is nu naast Crystalis beschikbaar in de menulijst van GTA 5 voor PS4-spelversie 1.57."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Beim Senden eines GTA-5-Menüs siehst du den Fortschritt, die Dateianzahl und ein Protokoll mit Hinweisen bei Fehlern.",
+                                                                     "en":  "GTA 5 menu transfers now show progress, file counts and a log with troubleshooting tips.",
+                                                                     "es":  "Al enviar un menú de GTA 5 verás el progreso, el número de archivos y un registro con ayuda para solucionar errores.",
+                                                                     "fr":  "L’envoi d’un menu GTA 5 affiche la progression, le nombre de fichiers et un journal avec des conseils en cas d’erreur.",
+                                                                     "pt":  "O envio de menus do GTA 5 agora mostra o progresso, a contagem de arquivos e um registro com dicas para corrigir erros.",
+                                                                     "it":  "Quando invii un menu di GTA 5 vedi l’avanzamento, il numero di file e un registro con suggerimenti in caso di errori.",
+                                                                     "ru":  "При отправке меню GTA 5 видны ход передачи, число файлов и журнал с подсказками при ошибках.",
+                                                                     "tr":  "GTA 5 menüsü gönderirken ilerlemeyi, dosya sayısını ve hata çözüm önerilerini içeren günlüğü görebilirsiniz.",
+                                                                     "pl":  "Podczas wysyłania menu GTA 5 zobaczysz postęp, liczbę plików i dziennik ze wskazówkami dotyczącymi błędów.",
+                                                                     "ja":  "GTA 5のメニュー送信時に、進行状況、ファイル数、エラー対処のヒントを含むログが表示されます。",
+                                                                     "zh":  "发送 GTA 5 菜单时，可以查看进度、文件数量以及包含错误处理建议的日志。",
+                                                                     "ko":  "GTA 5 메뉴를 전송할 때 진행 상황, 파일 수, 오류 해결 팁이 포함된 기록을 볼 수 있습니다.",
+                                                                     "nl":  "Bij het versturen van een GTA 5-menu zie je de voortgang, het aantal bestanden en een logboek met tips bij fouten."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Das GTA-5-Protokoll nutzt den freien Platz im Fenster. Bei Fehlern kannst du den Versand erneut starten, das Protokoll kopieren und vorhandene Sicherungen öffnen.",
+                                                                     "en":  "The GTA 5 log fills the available window space. If a transfer fails, you can retry it, copy the log and open existing backups.",
+                                                                     "es":  "El registro de GTA 5 aprovecha el espacio disponible. Si falla el envío, puedes reintentarlo, copiar el registro y abrir las copias de seguridad existentes.",
+                                                                     "fr":  "Le journal GTA 5 utilise l’espace disponible. En cas d’erreur, vous pouvez réessayer l’envoi, copier le journal et ouvrir les sauvegardes existantes.",
+                                                                     "pt":  "O registro do GTA 5 usa o espaço livre na janela. Em caso de erro, você pode tentar de novo, copiar o registro e abrir os backups existentes.",
+                                                                     "it":  "Il registro di GTA 5 usa lo spazio disponibile. In caso di errore puoi ripetere l’invio, copiare il registro e aprire i backup esistenti.",
+                                                                     "ru":  "Журнал GTA 5 занимает свободное место в окне. При ошибке можно повторить отправку, скопировать журнал и открыть имеющиеся резервные копии.",
+                                                                     "tr":  "GTA 5 günlüğü penceredeki boş alanı kullanır. Hata olursa aktarımı yeniden deneyebilir, günlüğü kopyalayabilir ve mevcut yedekleri açabilirsiniz.",
+                                                                     "pl":  "Dziennik GTA 5 wypełnia wolne miejsce w oknie. W razie błędu możesz ponowić wysyłanie, skopiować dziennik i otworzyć istniejące kopie zapasowe.",
+                                                                     "ja":  "GTA 5のログがウィンドウの空きスペースに合わせて広がります。エラー時には再送信、ログのコピー、既存のバックアップの確認ができます。",
+                                                                     "zh":  "GTA 5 日志会填满窗口中的可用空间。出错时，可以重试传输、复制日志并打开已有备份。",
+                                                                     "ko":  "GTA 5 기록이 창의 여유 공간에 맞춰 확장됩니다. 오류가 발생하면 전송을 다시 시도하고 기록을 복사하거나 기존 백업을 열 수 있습니다.",
+                                                                     "nl":  "Het GTA 5-logboek vult de beschikbare ruimte. Bij een fout kun je de overdracht opnieuw proberen, het logboek kopiëren en bestaande back-ups openen."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "MAG Menu – Extortion \u0026 Semjases steht als gemeinsamer Menüeintrag für die europäische PS4-Version von GTA 5 (1.57, CUSA00411) zur Auswahl.",
+                                                                     "en":  "MAG Menu – Extortion \u0026 Semjases is available as one combined entry for the European PS4 version of GTA 5 (1.57, CUSA00411).",
+                                                                     "es":  "MAG Menu – Extortion \u0026 Semjases aparece como una sola opción para la versión europea de GTA 5 en PS4 (1.57, CUSA00411).",
+                                                                     "fr":  "MAG Menu – Extortion \u0026 Semjases est proposé dans une seule entrée pour la version européenne de GTA 5 sur PS4 (1.57, CUSA00411).",
+                                                                     "pt":  "MAG Menu – Extortion \u0026 Semjases está disponível como uma única opção para a versão europeia do GTA 5 no PS4 (1.57, CUSA00411).",
+                                                                     "it":  "MAG Menu – Extortion \u0026 Semjases è disponibile come voce unica per la versione europea di GTA 5 su PS4 (1.57, CUSA00411).",
+                                                                     "ru":  "MAG Menu – Extortion \u0026 Semjases доступно одним общим пунктом для европейской версии GTA 5 на PS4 (1.57, CUSA00411).",
+                                                                     "tr":  "MAG Menu – Extortion \u0026 Semjases, GTA 5’in Avrupa PS4 sürümü (1.57, CUSA00411) için tek seçenek olarak sunuluyor.",
+                                                                     "pl":  "MAG Menu – Extortion \u0026 Semjases jest dostępne jako jedna pozycja dla europejskiej wersji GTA 5 na PS4 (1.57, CUSA00411).",
+                                                                     "ja":  "欧州PS4版GTA 5（1.57、CUSA00411）で、MAG Menu – Extortion \u0026 Semjasesを1つの項目として選択できます。",
+                                                                     "zh":  "欧洲版 PS4 GTA 5（1.57，CUSA00411）现可选择合并为一个选项的 MAG Menu – Extortion \u0026 Semjases。",
+                                                                     "ko":  "유럽 PS4 버전 GTA 5(1.57, CUSA00411)에서 MAG Menu – Extortion \u0026 Semjases를 하나의 항목으로 선택할 수 있습니다.",
+                                                                     "nl":  "MAG Menu – Extortion \u0026 Semjases is beschikbaar als één gecombineerde optie voor de Europese PS4-versie van GTA 5 (1.57, CUSA00411)."
+                                                                 }
+                                                    }
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.033",
                         "notes":  {
@@ -391,36 +634,8 @@
                                                     }
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.029",
-                        "notes":  {
-                                      "fixed":  [
-
-                                                ],
-                                      "added":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Neu auf der Seite „Name“: Wählst du einen Spieler oder dich selbst aus, steht sein aktueller Lobby-Name mit Farben und Logos gleich im Namensfeld und lässt sich direkt ändern. Läuft ein Effekt, erscheint der Name darunter. „Farbe anwenden“ ersetzt jetzt die Farbe am Anfang des Namens, und die Vorschau zeigt die Farben im Namen.",
-                                                                     "en":  "New on the “Name” page: when you select a player or yourself, their current lobby name, with colors and logos, appears in the name field, ready to edit. If an effect is running, you get the name underneath it. Applying a color now replaces the color at the start of the name, and the preview shows the colors in the name.",
-                                                                     "es":  "Novedad en la página «Nombre»: al seleccionar a un jugador o a ti mismo, su nombre actual en la sala, con colores y logos, aparece en el campo de nombre listo para editar. Si hay un efecto activo, aparece el nombre que hay debajo. Al aplicar un color, ahora se sustituye el color del principio del nombre, y la vista previa muestra los colores del nombre.",
-                                                                     "fr":  "Nouveau sur la page « Pseudo » : quand vous sélectionnez un joueur ou vous-même, son pseudo actuel dans le lobby, avec couleurs et logos, apparaît dans le champ, prêt à être modifié. Si un effet est actif, c’est le pseudo en dessous qui s’affiche. Appliquer une couleur remplace désormais celle du début du pseudo, et l’aperçu montre les couleurs du pseudo.",
-                                                                     "pt":  "Novidade na página “Nome”: ao selecionar um jogador ou você mesmo, o nome atual no lobby, com cores e logos, aparece no campo de nome, pronto para editar. Se houver um efeito ativo, aparece o nome por baixo dele. Aplicar uma cor agora substitui a cor no início do nome, e a prévia mostra as cores do nome.",
-                                                                     "it":  "Novità nella pagina “Nome”: quando selezioni un giocatore o te stesso, il nome attuale nella lobby, con colori e loghi, compare nel campo del nome, pronto da modificare. Se è attivo un effetto, compare il nome che c’è sotto. Applicando un colore ora viene sostituito quello all’inizio del nome, e l’anteprima mostra i colori del nome.",
-                                                                     "ru":  "Новое на странице «Имя»: при выборе игрока или себя текущее имя в лобби с цветами и логотипами сразу появляется в поле имени, и его можно изменить. Если работает эффект, показывается имя под ним. Применение цвета теперь заменяет цвет в начале имени, а предпросмотр показывает цвета в имени.",
-                                                                     "tr":  "“İsim” sayfasında yeni: Bir oyuncuyu veya kendinizi seçtiğinizde lobideki güncel isim, renkleri ve logolarıyla birlikte isim alanında görünür ve hemen düzenlenebilir. Bir efekt çalışıyorsa altındaki isim gösterilir. Renk uygulamak artık ismin başındaki rengi değiştirir, önizleme de isimdeki renkleri gösterir.",
-                                                                     "pl":  "Nowość na stronie „Nazwa”: po wybraniu gracza lub siebie aktualna nazwa z lobby, z kolorami i logo, pojawia się w polu nazwy i można ją od razu zmienić. Jeśli działa efekt, pojawia się nazwa pod nim. Zastosowanie koloru zastępuje teraz kolor na początku nazwy, a podgląd pokazuje kolory w nazwie.",
-                                                                     "ja":  "「名前」ページの新機能：プレイヤーまたは自分を選ぶと、ロビーでの現在の名前が色とロゴ付きで名前欄に表示され、すぐに編集できます。エフェクトの実行中は、その下にある元の名前が表示されます。色を適用すると名前の先頭の色が置き換わるようになり、プレビューには名前の中の色も表示されます。",
-                                                                     "zh":  "“名称”页面新功能：选择某个玩家或自己时，其在大厅中的当前名称（含颜色和标志）会直接显示在名称栏中，可立即修改。如果正在运行特效，则显示特效之下的名称。应用颜色现在会替换名称开头的颜色，预览也会显示名称中的颜色。",
-                                                                     "ko":  "‘이름’ 페이지의 새 기능: 플레이어나 자신을 선택하면 로비의 현재 이름이 색상, 로고와 함께 이름 칸에 표시되어 바로 수정할 수 있습니다. 효과가 실행 중이면 그 아래의 이름이 표시됩니다. 색상을 적용하면 이제 이름 맨 앞의 색상이 바뀌며, 미리보기에 이름 속 색상도 표시됩니다.",
-                                                                     "nl":  "Nieuw op de pagina ‘Naam’: als je een speler of jezelf selecteert, staat de huidige lobbynaam met kleuren en logo’s meteen in het naamveld, klaar om aan te passen. Loopt er een effect, dan verschijnt de naam eronder. Een kleur toepassen vervangt nu de kleur aan het begin van de naam, en het voorbeeld toont de kleuren in de naam."
-                                                                 }
-                                                    }
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  18502695
+    "size":  51007144
 }
