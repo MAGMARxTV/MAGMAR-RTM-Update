@@ -1,5 +1,5 @@
 {
-    "version":  "1.031",
+    "version":  "1.032",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,19 +10,37 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Update-Hinweise aufgeräumt – ab jetzt nur noch die wichtigen Änderungen, ohne interne technische Details.",
-                                                 "en":  "Update notes cleaned up – from now on only the important changes are shown, without internal technical details.",
-                                                 "es":  "Notas de actualización depuradas: a partir de ahora solo se muestran los cambios importantes, sin detalles técnicos internos.",
-                                                 "fr":  "Notes de mise à jour allégées – désormais seules les modifications importantes sont affichées, sans détails techniques internes.",
-                                                 "pt":  "Notas de atualização organizadas – a partir de agora só são mostradas as mudanças importantes, sem detalhes técnicos internos.",
-                                                 "it":  "Note di aggiornamento ripulite – d\u0027ora in poi vengono mostrate solo le modifiche importanti, senza dettagli tecnici interni.",
-                                                 "ru":  "Список изменений очищен — теперь показываются только важные изменения, без внутренних технических деталей.",
-                                                 "tr":  "Güncelleme notları sadeleştirildi – bundan sonra yalnızca önemli değişiklikler gösterilir, iç teknik ayrıntılar olmadan.",
-                                                 "pl":  "Uporządkowano informacje o aktualizacjach – od teraz pokazywane są tylko ważne zmiany, bez wewnętrznych szczegółów technicznych.",
-                                                 "ja":  "更新のお知らせを整理しました。今後は重要な変更だけを表示し、内部の技術的な詳細は載せません。",
-                                                 "zh":  "更新说明已精简——从现在起只显示重要的更改，不再包含内部技术细节。",
-                                                 "ko":  "업데이트 안내를 정리했습니다 – 이제부터 중요한 변경 사항만 표시하고 내부 기술 세부 정보는 넣지 않습니다.",
-                                                 "nl":  "Update-opmerkingen opgeschoond – vanaf nu worden alleen de belangrijke wijzigingen getoond, zonder interne technische details."
+                                                 "de":  "Die Sprache gilt jetzt überall: Stellst du sie auf einer Seite um, zeigen auch alle anderen Seiten diese Sprache.",
+                                                 "en":  "The language now applies everywhere: change it on one page and all other pages show it too.",
+                                                 "es":  "El idioma ahora se aplica en todas partes: si lo cambias en una página, todas las demás también lo muestran.",
+                                                 "fr":  "La langue s\u0027applique maintenant partout : si tu la changes sur une page, toutes les autres pages l\u0027affichent aussi.",
+                                                 "pt":  "O idioma agora vale em todo lugar: ao mudá-lo em uma página, todas as outras também o mostram.",
+                                                 "it":  "La lingua ora vale ovunque: se la cambi in una pagina, anche tutte le altre la mostrano.",
+                                                 "ru":  "Язык теперь действует везде: если изменить его на одной странице, все остальные страницы тоже его покажут.",
+                                                 "tr":  "Dil artık her yerde geçerli: Bir sayfada değiştirdiğinde diğer tüm sayfalar da o dilde görünür.",
+                                                 "pl":  "Język działa teraz wszędzie: gdy zmienisz go na jednej stronie, wszystkie pozostałe też go pokażą.",
+                                                 "ja":  "言語設定がすべてのページに反映されるようになりました。1つのページで変更すると、ほかのページも同じ言語で表示されます。",
+                                                 "zh":  "语言现在对所有页面生效：在任一页面更改后，其他页面也会显示该语言。",
+                                                 "ko":  "이제 언어가 모든 페이지에 적용됩니다. 한 페이지에서 바꾸면 다른 페이지도 같은 언어로 표시됩니다.",
+                                                 "nl":  "De taal geldt nu overal: wijzig je hem op één pagina, dan tonen alle andere pagina\u0027s die taal ook."
+                                             }
+                                },
+                                {
+                                    "platform":  "",
+                                    "text":  {
+                                                 "de":  "Auto-Update: Die Menü-Dateien für GTA 5 und die neueste Version des GSC-Injectors werden jetzt mitgeliefert.",
+                                                 "en":  "Auto-update: the GTA 5 menu files and the latest version of the GSC injector are now included.",
+                                                 "es":  "Actualización automática: ahora se incluyen los archivos de menú de GTA 5 y la última versión del inyector GSC.",
+                                                 "fr":  "Mise à jour automatique : les fichiers de menu GTA 5 et la dernière version de l\u0027injecteur GSC sont maintenant inclus.",
+                                                 "pt":  "Atualização automática: os arquivos de menu do GTA 5 e a versão mais recente do injetor GSC agora estão incluídos.",
+                                                 "it":  "Aggiornamento automatico: ora sono inclusi i file dei menu di GTA 5 e l\u0027ultima versione dell\u0027iniettore GSC.",
+                                                 "ru":  "Автообновление: теперь в комплект входят файлы меню GTA 5 и последняя версия GSC-инжектора.",
+                                                 "tr":  "Otomatik güncelleme: GTA 5 menü dosyaları ve GSC enjektörünün en yeni sürümü artık dahil.",
+                                                 "pl":  "Automatyczna aktualizacja: teraz zawiera pliki menu GTA 5 i najnowszą wersję injectora GSC.",
+                                                 "ja":  "自動アップデートに、GTA 5のメニューファイルと最新版のGSCインジェクターが含まれるようになりました。",
+                                                 "zh":  "自动更新：现已包含 GTA 5 菜单文件和最新版 GSC 注入器。",
+                                                 "ko":  "자동 업데이트에 이제 GTA 5 메뉴 파일과 최신 버전의 GSC 인젝터가 포함됩니다.",
+                                                 "nl":  "Automatische update: de GTA 5-menubestanden en de nieuwste versie van de GSC-injector worden nu meegeleverd."
                                              }
                                 }
                             ],
@@ -31,6 +49,52 @@
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.032",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Die Sprache gilt jetzt überall: Stellst du sie auf einer Seite um, zeigen auch alle anderen Seiten diese Sprache.",
+                                                                     "en":  "The language now applies everywhere: change it on one page and all other pages show it too.",
+                                                                     "es":  "El idioma ahora se aplica en todas partes: si lo cambias en una página, todas las demás también lo muestran.",
+                                                                     "fr":  "La langue s\u0027applique maintenant partout : si tu la changes sur une page, toutes les autres pages l\u0027affichent aussi.",
+                                                                     "pt":  "O idioma agora vale em todo lugar: ao mudá-lo em uma página, todas as outras também o mostram.",
+                                                                     "it":  "La lingua ora vale ovunque: se la cambi in una pagina, anche tutte le altre la mostrano.",
+                                                                     "ru":  "Язык теперь действует везде: если изменить его на одной странице, все остальные страницы тоже его покажут.",
+                                                                     "tr":  "Dil artık her yerde geçerli: Bir sayfada değiştirdiğinde diğer tüm sayfalar da o dilde görünür.",
+                                                                     "pl":  "Język działa teraz wszędzie: gdy zmienisz go na jednej stronie, wszystkie pozostałe też go pokażą.",
+                                                                     "ja":  "言語設定がすべてのページに反映されるようになりました。1つのページで変更すると、ほかのページも同じ言語で表示されます。",
+                                                                     "zh":  "语言现在对所有页面生效：在任一页面更改后，其他页面也会显示该语言。",
+                                                                     "ko":  "이제 언어가 모든 페이지에 적용됩니다. 한 페이지에서 바꾸면 다른 페이지도 같은 언어로 표시됩니다.",
+                                                                     "nl":  "De taal geldt nu overal: wijzig je hem op één pagina, dan tonen alle andere pagina\u0027s die taal ook."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Auto-Update: Die Menü-Dateien für GTA 5 und die neueste Version des GSC-Injectors werden jetzt mitgeliefert.",
+                                                                     "en":  "Auto-update: the GTA 5 menu files and the latest version of the GSC injector are now included.",
+                                                                     "es":  "Actualización automática: ahora se incluyen los archivos de menú de GTA 5 y la última versión del inyector GSC.",
+                                                                     "fr":  "Mise à jour automatique : les fichiers de menu GTA 5 et la dernière version de l\u0027injecteur GSC sont maintenant inclus.",
+                                                                     "pt":  "Atualização automática: os arquivos de menu do GTA 5 e a versão mais recente do injetor GSC agora estão incluídos.",
+                                                                     "it":  "Aggiornamento automatico: ora sono inclusi i file dei menu di GTA 5 e l\u0027ultima versione dell\u0027iniettore GSC.",
+                                                                     "ru":  "Автообновление: теперь в комплект входят файлы меню GTA 5 и последняя версия GSC-инжектора.",
+                                                                     "tr":  "Otomatik güncelleme: GTA 5 menü dosyaları ve GSC enjektörünün en yeni sürümü artık dahil.",
+                                                                     "pl":  "Automatyczna aktualizacja: teraz zawiera pliki menu GTA 5 i najnowszą wersję injectora GSC.",
+                                                                     "ja":  "自動アップデートに、GTA 5のメニューファイルと最新版のGSCインジェクターが含まれるようになりました。",
+                                                                     "zh":  "自动更新：现已包含 GTA 5 菜单文件和最新版 GSC 注入器。",
+                                                                     "ko":  "자동 업데이트에 이제 GTA 5 메뉴 파일과 최신 버전의 GSC 인젝터가 포함됩니다.",
+                                                                     "nl":  "Automatische update: de GTA 5-menubestanden en de nieuwste versie van de GSC-injector worden nu meegeleverd."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.031",
                         "notes":  {
@@ -231,89 +295,8 @@
                                                     }
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.027",
-                        "notes":  {
-                                      "fixed":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Übersetzung – Zwei seltene Fehlermeldungen (Klassen) werden jetzt auch auf Portugiesisch und Italienisch in der richtigen Sprache angezeigt (waren vorher Französisch).",
-                                                                     "en":  "Translation – Two rare error messages (classes) now also show in the correct language in Portuguese and Italian (were French before).",
-                                                                     "es":  "Traducción – Dos mensajes de error poco frecuentes (clases) ahora también aparecen en el idioma correcto en portugués e italiano (antes estaban en francés).",
-                                                                     "fr":  "Traduction – Deux messages d\u0027erreur rares (classes) s\u0027affichent maintenant aussi dans la bonne langue en portugais et en italien (ils étaient en français).",
-                                                                     "pt":  "Tradução – Duas mensagens de erro raras (classes) agora também aparecem no idioma correto em português e italiano (antes estavam em francês).",
-                                                                     "it":  "Traduzione – Due messaggi di errore rari (classi) ora compaiono nella lingua corretta anche in portoghese e italiano (prima erano in francese).",
-                                                                     "ru":  "Перевод – Два редких сообщения об ошибке (классы) теперь отображаются на правильном языке и на португальском, и на итальянском (раньше были на французском).",
-                                                                     "tr":  "Çeviri – İki nadir hata mesajı (sınıflar) artık Portekizce ve İtalyanca\u0027da da doğru dilde görünüyor (önceden Fransızcaydı).",
-                                                                     "pl":  "Tłumaczenie – Dwa rzadkie komunikaty o błędzie (klasy) są teraz wyświetlane w poprawnym języku także po portugalsku i włosku (wcześniej były po francusku).",
-                                                                     "ja":  "翻訳 – まれなエラーメッセージ2件（クラス）が、ポルトガル語とイタリア語でも正しい言語で表示されるようになりました（以前はフランス語でした）。",
-                                                                     "zh":  "翻译 – 两条少见的错误消息（职业）现在在葡萄牙语和意大利语中也会以正确语言显示（之前是法语）。",
-                                                                     "ko":  "번역 – 드문 오류 메시지 2개(클래스)가 이제 포르투갈어와 이탈리아어에서도 올바른 언어로 표시됩니다(이전에는 프랑스어였습니다).",
-                                                                     "nl":  "Vertaling – Twee zeldzame foutmeldingen (klassen) worden nu ook in het Portugees en Italiaans in de juiste taal getoond (waren eerder Frans)."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Waffen-K/D – „Tode beim Einsatz“ wird jetzt automatisch aus „Tode“ übernommen (beim Import und beim Eintippen, nur wenn leer), damit die Waffen-K/D stimmt.",
-                                                                     "en":  "Weapon K/D – ‘Deaths while using’ is now filled automatically from ‘Deaths’ (on import and while typing, only when empty) so the weapon K/D is correct.",
-                                                                     "es":  "K/D de arma – «Muertes al usarla» ahora se rellena automáticamente desde «Muertes» (al importar y al escribir, solo si está vacío) para que la K/D del arma sea correcta.",
-                                                                     "fr":  "K/D d\u0027arme – « Morts en l\u0027utilisant » est maintenant repris automatiquement de « Morts » (à l\u0027import et à la saisie, seulement si vide) pour que la K/D de l\u0027arme soit correcte.",
-                                                                     "pt":  "K/D de arma – «Mortes ao usá-la» agora é preenchido automaticamente a partir de «Mortes» (na importação e ao digitar, só quando vazio) para que a K/D da arma fique correta.",
-                                                                     "it":  "K/D arma – «Morti durante l\u0027uso» ora viene compilato automaticamente da «Morti» (all\u0027importazione e mentre digiti, solo se vuoto) così la K/D dell\u0027arma è corretta.",
-                                                                     "ru":  "K/D оружия – «Смерти при использовании» теперь заполняется автоматически из «Смертей» (при импорте и при вводе, только если пусто), чтобы K/D оружия была правильной.",
-                                                                     "tr":  "Silah K/D – «Kullanırken ölümler» artık «Ölümler»den otomatik doldurulur (içe aktarmada ve yazarken, yalnızca boşsa), böylece silah K/D\u0027si doğru olur.",
-                                                                     "pl":  "K/D broni – „Zgony podczas użycia” są teraz automatycznie uzupełniane z „Zgonów” (przy imporcie i podczas wpisywania, tylko gdy puste), aby K/D broni było poprawne.",
-                                                                     "ja":  "武器K/D –「使用中の死亡」が「死亡」から自動的に入力されるようになりました（インポート時と入力時、空のときのみ）。これで武器のK/Dが正しくなります。",
-                                                                     "zh":  "武器 K/D –「使用时死亡」现在会自动从「死亡」填入（导入时和输入时，仅在为空时），让武器 K/D 正确。",
-                                                                     "ko":  "무기 K/D – ‘사용 중 사망’이 이제 ‘사망’에서 자동으로 채워집니다(가져오기 및 입력 시, 비어 있을 때만). 그래서 무기 K/D가 정확해집니다.",
-                                                                     "nl":  "Wapen-K/D – ‘Doden tijdens gebruik’ wordt nu automatisch uit ‘Doden’ ingevuld (bij import en tijdens typen, alleen als leeg) zodat de wapen-K/D klopt."
-                                                                 }
-                                                    }
-                                                ],
-                                      "added":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Info-Hinweise – Neben jedem Fenstertitel gibt es jetzt ein ⓘ. Fährst du mit der Maus darüber, wird kurz erklärt, was das Fenster macht und was zu tun ist. Beim Fenster ELF/LUA/Logs/Spoof steht zusätzlich eine kurze Anleitung zum Beitreten.",
-                                                                     "en":  "Info hints – Every window title now has an ⓘ next to it. Hover over it for a short explanation of what the window does and what to do. The ELF/LUA/Logs/Spoof window also shows a short step-by-step for joining.",
-                                                                     "es":  "Avisos de información – Cada título de ventana tiene ahora una ⓘ al lado. Pasa el ratón por encima para ver una breve explicación de qué hace la ventana y qué hacer. La ventana ELF/LUA/Logs/Spoof incluye además una guía rápida para unirse.",
-                                                                     "fr":  "Infos-bulles – Chaque titre de fenêtre a maintenant un ⓘ à côté. Survole-le pour une courte explication de ce que fait la fenêtre et de ce qu\u0027il faut faire. La fenêtre ELF/LUA/Logs/Spoof affiche aussi un petit guide pour rejoindre.",
-                                                                     "pt":  "Dicas de informação – Cada título de janela tem agora um ⓘ ao lado. Passa o rato por cima para uma breve explicação do que a janela faz e o que fazer. A janela ELF/LUA/Logs/Spoof mostra ainda um pequeno guia para entrar.",
-                                                                     "it":  "Suggerimenti informativi – Ogni titolo di finestra ha ora una ⓘ accanto. Passaci sopra con il mouse per una breve spiegazione di cosa fa la finestra e cosa fare. La finestra ELF/LUA/Logs/Spoof mostra anche una piccola guida per entrare.",
-                                                                     "ru":  "Подсказки – Рядом с каждым заголовком окна теперь есть ⓘ. Наведите на неё курсор, чтобы увидеть краткое пояснение, что делает окно и что нужно сделать. У окна ELF/LUA/Logs/Spoof также есть короткая инструкция по подключению.",
-                                                                     "tr":  "Bilgi ipuçları – Her pencere başlığının yanında artık bir ⓘ var. Üzerine gelince pencerenin ne yaptığını ve ne yapman gerektiğini kısaca açıklar. ELF/LUA/Logs/Spoof penceresinde ayrıca katılmak için kısa bir rehber var.",
-                                                                     "pl":  "Podpowiedzi – Przy każdym tytule okna jest teraz ⓘ. Najedź na nią, aby zobaczyć krótkie wyjaśnienie, co robi okno i co zrobić. Okno ELF/LUA/Logs/Spoof pokazuje też krótki przewodnik dołączania.",
-                                                                     "ja":  "情報ヒント – 各ウィンドウのタイトルの横に ⓘ が付きました。マウスを乗せると、そのウィンドウの役割と操作が短く表示されます。ELF/LUA/Logs/Spoof のウィンドウには参加手順も表示されます。",
-                                                                     "zh":  "信息提示 – 现在每个窗口标题旁都有一个 ⓘ。将鼠标悬停即可看到该窗口的用途和操作的简短说明。ELF/LUA/Logs/Spoof 窗口还会显示加入的简要步骤。",
-                                                                     "ko":  "정보 도움말 – 이제 각 창 제목 옆에 ⓘ가 있습니다. 마우스를 올리면 해당 창의 기능과 할 일이 짧게 표시됩니다. ELF/LUA/Logs/Spoof 창에는 참여 방법 안내도 표시됩니다.",
-                                                                     "nl":  "Info-tips – Naast elke venstertitel staat nu een ⓘ. Beweeg je muis erover voor een korte uitleg van wat het venster doet en wat je moet doen. Het venster ELF/LUA/Logs/Spoof toont ook een korte handleiding om mee te doen."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Fehler melden – Auf der Logs-Seite gibt es jetzt den Knopf „Fehler-Log kopieren“. Bei einem Fehler kopierst du damit die Fehler-Datei und kannst sie in einem Discord-Ticket einfügen. Das ⓘ daneben erklärt, wie es geht.",
-                                                                     "en":  "Report errors – The Logs page now has a “Copy error log” button. On an error it copies the error file so you can paste it into a Discord ticket. The ⓘ next to it explains how.",
-                                                                     "es":  "Reportar errores – La página de registros tiene ahora el botón «Copiar registro de errores». Ante un error copia el archivo de errores para que lo pegues en un ticket de Discord. La ⓘ al lado explica cómo.",
-                                                                     "fr":  "Signaler les erreurs – La page Logs a maintenant un bouton « Copier le journal d\u0027erreurs ». En cas d\u0027erreur, il copie le fichier d\u0027erreurs pour que tu le colles dans un ticket Discord. Le ⓘ à côté explique comment.",
-                                                                     "pt":  "Reportar erros – A página de registos tem agora o botão «Copiar registo de erros». Num erro copia o ficheiro de erros para o colares num ticket do Discord. O ⓘ ao lado explica como.",
-                                                                     "it":  "Segnalare errori – La pagina Log ora ha il pulsante «Copia log errori». In caso di errore copia il file degli errori così lo incolli in un ticket su Discord. La ⓘ accanto spiega come.",
-                                                                     "ru":  "Сообщить об ошибке – На странице логов теперь есть кнопка «Копировать журнал ошибок». При ошибке она копирует файл ошибок, чтобы вставить его в тикет в Discord. Значок ⓘ рядом поясняет, как.",
-                                                                     "tr":  "Hata bildir – Loglar sayfasında artık «Hata günlüğünü kopyala» düğmesi var. Bir hatada hata dosyasını kopyalar, Discord ticket\u0027ına yapıştırabilirsin. Yanındaki ⓘ nasıl yapılacağını anlatır.",
-                                                                     "pl":  "Zgłaszanie błędów – Na stronie logów jest teraz przycisk „Kopiuj dziennik błędów“. Przy błędzie kopiuje plik z błędami, aby wkleić go do zgłoszenia na Discordzie. ⓘ obok wyjaśnia, jak.",
-                                                                     "ja":  "エラー報告 – ログページに「エラーログをコピー」ボタンが追加されました。エラー時にエラーファイルをコピーし、Discord のチケットに貼り付けられます。隣の ⓘ が手順を説明します。",
-                                                                     "zh":  "报告错误 – 日志页面现在有「复制错误日志」按钮。出错时它会复制错误文件，便于你粘贴到 Discord 工单中。旁边的 ⓘ 会说明如何操作。",
-                                                                     "ko":  "오류 신고 – 로그 페이지에 ‘오류 로그 복사’ 버튼이 추가되었습니다. 오류가 나면 오류 파일을 복사해 Discord 티켓에 붙여넣을 수 있습니다. 옆의 ⓘ가 방법을 설명합니다.",
-                                                                     "nl":  "Fouten melden – De Logs-pagina heeft nu de knop ‘Foutenlog kopiëren’. Bij een fout kopieert die het foutbestand zodat je het in een Discord-ticket kunt plakken. De ⓘ ernaast legt uit hoe."
-                                                                 }
-                                                    }
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  17097082
+    "size":  18500984
 }
