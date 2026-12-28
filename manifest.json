@@ -1,5 +1,5 @@
 {
-    "version":  "1.034",
+    "version":  "1.035",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -10,170 +10,91 @@
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "In GTA 5 ersetzt Crystalis V2.0 das bisherige Menü Expulsion für die PS4-Spielversion 1.57.",
-                                                 "en":  "In GTA 5, Crystalis V2.0 replaces Expulsion for the PS4 edition of the game, version 1.57.",
-                                                 "es":  "En GTA 5, Crystalis V2.0 sustituye a Expulsion para la versión 1.57 del juego de PS4.",
-                                                 "fr":  "Dans GTA 5, Crystalis V2.0 remplace Expulsion pour la version 1.57 du jeu sur PS4.",
-                                                 "pt":  "No GTA 5, o Crystalis V2.0 substitui o Expulsion na versão 1.57 do jogo para PS4.",
-                                                 "it":  "In GTA 5, Crystalis V2.0 sostituisce Expulsion per la versione 1.57 del gioco per PS4.",
-                                                 "ru":  "В GTA 5 для PS4 версии 1.57 меню Crystalis V2.0 заменило Expulsion.",
-                                                 "tr":  "GTA 5’in PS4 için 1.57 sürümünde Expulsion menüsünün yerini Crystalis V2.0 aldı.",
-                                                 "pl":  "W GTA 5 na PS4 w wersji 1.57 menu Crystalis V2.0 zastępuje Expulsion.",
-                                                 "ja":  "PS4版GTA 5のバージョン1.57で、メニューがExpulsionからCrystalis V2.0に変わりました。",
-                                                 "zh":  "GTA 5 PS4 版 1.57 的菜单已从 Expulsion 更换为 Crystalis V2.0。",
-                                                 "ko":  "GTA 5 PS4 버전 1.57에서 Expulsion 메뉴가 Crystalis V2.0으로 변경되었습니다.",
-                                                 "nl":  "In GTA 5 voor PS4, versie 1.57, vervangt Crystalis V2.0 het eerdere menu Expulsion."
+                                                 "de":  "BO3 zeigt die Beschriftung der PS4- und PS5-IP-Adresse in allen Sprachen korrekt an.",
+                                                 "en":  "BO3 now labels the PS4 and PS5 IP address correctly in every language.",
+                                                 "es":  "BO3 ya muestra correctamente la etiqueta de la dirección IP de PS4 y PS5 en todos los idiomas.",
+                                                 "fr":  "Dans BO3, le libellé de l’adresse IP PS4 et PS5 est désormais correct dans toutes les langues.",
+                                                 "pt":  "No BO3, a etiqueta do endereço IP da PS4 e da PS5 está correta em todos os idiomas.",
+                                                 "it":  "In BO3, l’etichetta dell’indirizzo IP di PS4 e PS5 è ora corretta in tutte le lingue.",
+                                                 "ru":  "В BO3 поле IP-адреса PS4 и PS5 теперь подписано правильно на всех языках.",
+                                                 "tr":  "BO3 artık PS4 ve PS5 IP adresi alanının etiketini tüm dillerde doğru gösteriyor.",
+                                                 "pl":  "W BO3 etykieta pola adresu IP PS4 i PS5 jest teraz poprawna we wszystkich językach.",
+                                                 "ja":  "BO3 で PS4 と PS5 の IP アドレス欄のラベルがすべての言語で正しく表示されるようになりました。",
+                                                 "zh":  "BO3 现在能以所有支持的语言正确显示 PS4 和 PS5 的 IP 地址标签。",
+                                                 "ko":  "BO3에서 PS4 및 PS5 IP 주소 항목의 이름이 모든 언어로 올바르게 표시됩니다.",
+                                                 "nl":  "In BO3 wordt het label voor het IP-adres van de PS4 en PS5 nu in alle talen correct weergegeven."
                                              }
                                 },
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Das Auge verbirgt die IP-Adresse jetzt auch in der Konsolenanzeige bei GTA 5.",
-                                                 "en":  "The eye button now also hides the IP address in the GTA 5 console display.",
-                                                 "es":  "El botón del ojo también oculta la IP en el indicador de consola de GTA 5.",
-                                                 "fr":  "Le bouton en forme d’œil masque aussi l’adresse IP dans l’affichage de la console GTA 5.",
-                                                 "pt":  "O botão de olho agora também oculta o IP na indicação do console no GTA 5.",
-                                                 "it":  "Il pulsante con l’occhio nasconde ora l’indirizzo IP anche nella riga della console di GTA 5.",
-                                                 "ru":  "Значок глаза теперь скрывает IP-адрес и в строке консоли в GTA 5.",
-                                                 "tr":  "Göz simgesi artık GTA 5 konsol satırında da IP adresini gizliyor.",
-                                                 "pl":  "Ikona oka ukrywa teraz adres IP również w wierszu konsoli w GTA 5.",
-                                                 "ja":  "GTA 5で目のアイコンを押すと、本体の表示欄でもIPアドレスが隠れます。",
-                                                 "zh":  "在 GTA 5 中，点击眼睛图标也会隐藏主机信息栏中的 IP 地址。",
-                                                 "ko":  "이제 눈 아이콘으로 GTA 5 콘솔 표시줄의 IP 주소도 숨길 수 있습니다.",
-                                                 "nl":  "Het oogje verbergt nu ook het IP-adres in de consoleregel van GTA 5."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Die Rückfrage zum Ersetzen eines GTA-5-Plugins erscheint jetzt direkt im Toolfenster. Bei vollständiger Installation kannst du auch nur die Menüauswahl ändern.",
-                                                 "en":  "The GTA 5 plugin replacement prompt now appears inside the tool window. If the menu is fully installed, you can also change just the menu selection.",
-                                                 "es":  "La confirmación para reemplazar un plugin de GTA 5 aparece ahora dentro de la herramienta. Si la instalación está completa, también puedes cambiar solo la selección del menú.",
-                                                 "fr":  "La confirmation du remplacement d’un plugin GTA 5 s’affiche maintenant dans la fenêtre de l’outil. Si l’installation est complète, tu peux aussi modifier uniquement la sélection du menu.",
-                                                 "pt":  "A confirmação para substituir um plugin do GTA 5 agora aparece na janela da ferramenta. Se a instalação estiver completa, também é possível alterar apenas a seleção do menu.",
-                                                 "it":  "La conferma per sostituire un plugin di GTA 5 ora appare nella finestra dello strumento. Se l’installazione è completa, puoi anche cambiare solo la selezione del menu.",
-                                                 "ru":  "Запрос на замену плагина GTA 5 теперь появляется в окне программы. При полной установке можно изменить только выбор меню.",
-                                                 "tr":  "GTA 5 eklentisini değiştirme onayı artık doğrudan araç penceresinde gösteriliyor. Kurulum tamamlandıysa yalnızca menü seçimini de değiştirebilirsin.",
-                                                 "pl":  "Potwierdzenie zastąpienia wtyczki GTA 5 pojawia się teraz w oknie programu. Po pełnej instalacji możesz też zmienić tylko wybór menu.",
-                                                 "ja":  "GTA 5のプラグイン置き換え確認がツールのウィンドウ内に表示されるようになりました。インストール済みの場合はメニューの選択だけを変更することもできます。",
-                                                 "zh":  "替换 GTA 5 插件的确认提示现在直接显示在工具窗口内。如果已完整安装，也可以仅更改菜单选择。",
-                                                 "ko":  "GTA 5 플러그인 교체 확인 메시지가 이제 도구 창 안에 표시됩니다. 설치가 완료된 경우 메뉴 선택만 변경할 수도 있습니다.",
-                                                 "nl":  "De bevestiging voor het vervangen van een GTA 5-plugin verschijnt nu in het venster van de tool. Bij een volledige installatie kun je ook alleen de menukeuze wijzigen."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Beim Öffnen der GTA-5-Seite erscheint kein Entwicklungshinweis mehr.",
-                                                 "en":  "The development notice no longer appears when you open the GTA 5 page.",
-                                                 "es":  "El aviso de desarrollo ya no aparece al abrir la página de GTA 5.",
-                                                 "fr":  "L’avis de développement ne s’affiche plus à l’ouverture de la page GTA 5.",
-                                                 "pt":  "O aviso de desenvolvimento não aparece mais ao abrir a página do GTA 5.",
-                                                 "it":  "L’avviso di sviluppo non appare più quando apri la pagina di GTA 5.",
-                                                 "ru":  "При открытии страницы GTA 5 больше не появляется сообщение о разработке.",
-                                                 "tr":  "GTA 5 sayfasını açtığında artık geliştirme uyarısı görünmüyor.",
-                                                 "pl":  "Po otwarciu strony GTA 5 nie pojawia się już komunikat o trwających pracach.",
-                                                 "ja":  "GTA 5のページを開いたときに開発中のお知らせが表示されなくなりました。",
-                                                 "zh":  "打开 GTA 5 页面时不再显示开发中的提示。",
-                                                 "ko":  "GTA 5 페이지를 열 때 개발 중이라는 안내가 더 이상 표시되지 않습니다.",
-                                                 "nl":  "Bij het openen van de GTA 5-pagina verschijnt de melding over de ontwikkelingsfase niet meer."
+                                                 "de":  "In BO3 und GTA 5 kannst du nach einem Neustart dieselbe eigene Payload-Datei erneut auswählen.",
+                                                 "en":  "In BO3 and GTA 5, you can select the same custom payload file again after restarting the app.",
+                                                 "es":  "En BO3 y GTA 5 puedes volver a seleccionar el mismo archivo de payload personalizado después de reiniciar la aplicación.",
+                                                 "fr":  "Dans BO3 et GTA 5, vous pouvez sélectionner à nouveau le même fichier de payload personnalisé après avoir redémarré l’application.",
+                                                 "pt":  "No BO3 e no GTA 5, podes voltar a selecionar o mesmo ficheiro de payload personalizado depois de reiniciar a aplicação.",
+                                                 "it":  "In BO3 e GTA 5 puoi selezionare di nuovo lo stesso file di payload personalizzato dopo aver riavviato l’app.",
+                                                 "ru":  "В BO3 и GTA 5 после перезапуска приложения можно снова выбрать тот же собственный файл payload.",
+                                                 "tr":  "BO3 ve GTA 5’te uygulamayı yeniden başlattıktan sonra aynı özel payload dosyasını tekrar seçebilirsin.",
+                                                 "pl":  "W BO3 i GTA 5 po ponownym uruchomieniu aplikacji możesz znów wybrać ten sam własny plik payload.",
+                                                 "ja":  "BO3 と GTA 5 で、アプリの再起動後も同じカスタムペイロードファイルを再選択できるようになりました。",
+                                                 "zh":  "在 BO3 和 GTA 5 中，重启应用后可以再次选择同一个自定义载荷文件。",
+                                                 "ko":  "BO3와 GTA 5에서 앱을 다시 시작한 후에도 같은 사용자 지정 페이로드 파일을 다시 선택할 수 있습니다.",
+                                                 "nl":  "In BO3 en GTA 5 kun je na het opnieuw starten van de app hetzelfde eigen payloadbestand opnieuw selecteren."
                                              }
                                 }
                             ],
                   "added":  [
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Beim Senden eines GTA-5-Menüs bleibt nur das zuletzt gesendete Menü von MAGMAR ausgewählt. Die anderen Menüs bleiben installiert.",
-                                                 "en":  "When you send a GTA 5 menu, only the last menu sent by MAGMAR stays selected. The other menus remain installed.",
-                                                 "es":  "Al enviar un menú de GTA 5, solo queda seleccionado el último menú enviado por MAGMAR. Los demás siguen instalados.",
-                                                 "fr":  "Lorsque vous envoyez un menu GTA 5, seul le dernier menu envoyé par MAGMAR reste sélectionné. Les autres restent installés.",
-                                                 "pt":  "Ao enviar um menu do GTA 5, apenas o último menu enviado pelo MAGMAR fica selecionado. Os outros continuam instalados.",
-                                                 "it":  "Quando invii un menu di GTA 5, resta selezionato solo l’ultimo menu inviato da MAGMAR. Gli altri restano installati.",
-                                                 "ru":  "После отправки меню GTA 5 выбранным остаётся только последнее меню, отправленное через MAGMAR. Остальные меню остаются установленными.",
-                                                 "tr":  "GTA 5 için bir menü gönderdiğinizde yalnızca MAGMAR ile en son gönderilen menü seçili kalır. Diğer menüler yüklü kalır.",
-                                                 "pl":  "Po wysłaniu menu GTA 5 wybrane pozostaje tylko ostatnie menu wysłane przez MAGMAR. Pozostałe menu pozostają zainstalowane.",
-                                                 "ja":  "GTA 5のメニューを送信すると、MAGMARで最後に送信したメニューだけが選択されます。他のメニューはインストールされたままです。",
-                                                 "zh":  "发送 GTA 5 菜单后，仅选中最近一次通过 MAGMAR 发送的菜单。其他菜单仍保留在设备上。",
-                                                 "ko":  "GTA 5 메뉴를 전송하면 MAGMAR에서 마지막으로 전송한 메뉴만 선택됩니다. 다른 메뉴도 설치된 상태로 유지됩니다.",
-                                                 "nl":  "Als je een GTA 5-menu verstuurt, blijft alleen het laatst via MAGMAR verstuurde menu geselecteerd. De andere menu’s blijven geïnstalleerd."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Velora V1.5 ist jetzt neben Crystalis in der GTA-5-Menüauswahl für die PS4-Spielversion 1.57 verfügbar.",
-                                                 "en":  "Velora V1.5 is now available alongside Crystalis in the GTA 5 menu list for PS4 game version 1.57.",
-                                                 "es":  "Velora V1.5 ya está disponible junto a Crystalis en la lista de menús de GTA 5 para la versión 1.57 del juego de PS4.",
-                                                 "fr":  "Velora V1.5 est désormais disponible aux côtés de Crystalis dans la liste des menus de GTA 5 pour la version 1.57 du jeu PS4.",
-                                                 "pt":  "Velora V1.5 agora está disponível ao lado do Crystalis na lista de menus do GTA 5 para a versão 1.57 do jogo de PS4.",
-                                                 "it":  "Velora V1.5 è ora disponibile accanto a Crystalis nella lista dei menu di GTA 5 per la versione 1.57 del gioco per PS4.",
-                                                 "ru":  "В списке меню GTA 5 для версии 1.57 игры на PS4 теперь наряду с Crystalis доступно меню Velora V1.5.",
-                                                 "tr":  "PS4 için GTA 5’in 1.57 sürümünde menü listesine Crystalis’in yanı sıra Velora V1.5 de eklendi.",
-                                                 "pl":  "Na liście menu GTA 5 dla wersji 1.57 gry na PS4 obok Crystalis dostępne jest teraz również Velora V1.5.",
-                                                 "ja":  "PS4版GTA 5（バージョン1.57）のメニュー一覧で、Crystalisに加えてVelora V1.5も選べるようになりました。",
-                                                 "zh":  "PS4 版 GTA 5（游戏版本 1.57）的菜单列表中，除 Crystalis 外，现在还可选择 Velora V1.5。",
-                                                 "ko":  "PS4용 GTA 5 버전 1.57의 메뉴 목록에서 이제 Crystalis와 함께 Velora V1.5도 선택할 수 있습니다.",
-                                                 "nl":  "Velora V1.5 is nu naast Crystalis beschikbaar in de menulijst van GTA 5 voor PS4-spelversie 1.57."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Beim Senden eines GTA-5-Menüs siehst du den Fortschritt, die Dateianzahl und ein Protokoll mit Hinweisen bei Fehlern.",
-                                                 "en":  "GTA 5 menu transfers now show progress, file counts and a log with troubleshooting tips.",
-                                                 "es":  "Al enviar un menú de GTA 5 verás el progreso, el número de archivos y un registro con ayuda para solucionar errores.",
-                                                 "fr":  "L’envoi d’un menu GTA 5 affiche la progression, le nombre de fichiers et un journal avec des conseils en cas d’erreur.",
-                                                 "pt":  "O envio de menus do GTA 5 agora mostra o progresso, a contagem de arquivos e um registro com dicas para corrigir erros.",
-                                                 "it":  "Quando invii un menu di GTA 5 vedi l’avanzamento, il numero di file e un registro con suggerimenti in caso di errori.",
-                                                 "ru":  "При отправке меню GTA 5 видны ход передачи, число файлов и журнал с подсказками при ошибках.",
-                                                 "tr":  "GTA 5 menüsü gönderirken ilerlemeyi, dosya sayısını ve hata çözüm önerilerini içeren günlüğü görebilirsiniz.",
-                                                 "pl":  "Podczas wysyłania menu GTA 5 zobaczysz postęp, liczbę plików i dziennik ze wskazówkami dotyczącymi błędów.",
-                                                 "ja":  "GTA 5のメニュー送信時に、進行状況、ファイル数、エラー対処のヒントを含むログが表示されます。",
-                                                 "zh":  "发送 GTA 5 菜单时，可以查看进度、文件数量以及包含错误处理建议的日志。",
-                                                 "ko":  "GTA 5 메뉴를 전송할 때 진행 상황, 파일 수, 오류 해결 팁이 포함된 기록을 볼 수 있습니다.",
-                                                 "nl":  "Bij het versturen van een GTA 5-menu zie je de voortgang, het aantal bestanden en een logboek met tips bij fouten."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Das GTA-5-Protokoll nutzt den freien Platz im Fenster. Bei Fehlern kannst du den Versand erneut starten, das Protokoll kopieren und vorhandene Sicherungen öffnen.",
-                                                 "en":  "The GTA 5 log fills the available window space. If a transfer fails, you can retry it, copy the log and open existing backups.",
-                                                 "es":  "El registro de GTA 5 aprovecha el espacio disponible. Si falla el envío, puedes reintentarlo, copiar el registro y abrir las copias de seguridad existentes.",
-                                                 "fr":  "Le journal GTA 5 utilise l’espace disponible. En cas d’erreur, vous pouvez réessayer l’envoi, copier le journal et ouvrir les sauvegardes existantes.",
-                                                 "pt":  "O registro do GTA 5 usa o espaço livre na janela. Em caso de erro, você pode tentar de novo, copiar o registro e abrir os backups existentes.",
-                                                 "it":  "Il registro di GTA 5 usa lo spazio disponibile. In caso di errore puoi ripetere l’invio, copiare il registro e aprire i backup esistenti.",
-                                                 "ru":  "Журнал GTA 5 занимает свободное место в окне. При ошибке можно повторить отправку, скопировать журнал и открыть имеющиеся резервные копии.",
-                                                 "tr":  "GTA 5 günlüğü penceredeki boş alanı kullanır. Hata olursa aktarımı yeniden deneyebilir, günlüğü kopyalayabilir ve mevcut yedekleri açabilirsiniz.",
-                                                 "pl":  "Dziennik GTA 5 wypełnia wolne miejsce w oknie. W razie błędu możesz ponowić wysyłanie, skopiować dziennik i otworzyć istniejące kopie zapasowe.",
-                                                 "ja":  "GTA 5のログがウィンドウの空きスペースに合わせて広がります。エラー時には再送信、ログのコピー、既存のバックアップの確認ができます。",
-                                                 "zh":  "GTA 5 日志会填满窗口中的可用空间。出错时，可以重试传输、复制日志并打开已有备份。",
-                                                 "ko":  "GTA 5 기록이 창의 여유 공간에 맞춰 확장됩니다. 오류가 발생하면 전송을 다시 시도하고 기록을 복사하거나 기존 백업을 열 수 있습니다.",
-                                                 "nl":  "Het GTA 5-logboek vult de beschikbare ruimte. Bij een fout kun je de overdracht opnieuw proberen, het logboek kopiëren en bestaande back-ups openen."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "MAG Menu – Extortion \u0026 Semjases steht als gemeinsamer Menüeintrag für die europäische PS4-Version von GTA 5 (1.57, CUSA00411) zur Auswahl.",
-                                                 "en":  "MAG Menu – Extortion \u0026 Semjases is available as one combined entry for the European PS4 version of GTA 5 (1.57, CUSA00411).",
-                                                 "es":  "MAG Menu – Extortion \u0026 Semjases aparece como una sola opción para la versión europea de GTA 5 en PS4 (1.57, CUSA00411).",
-                                                 "fr":  "MAG Menu – Extortion \u0026 Semjases est proposé dans une seule entrée pour la version européenne de GTA 5 sur PS4 (1.57, CUSA00411).",
-                                                 "pt":  "MAG Menu – Extortion \u0026 Semjases está disponível como uma única opção para a versão europeia do GTA 5 no PS4 (1.57, CUSA00411).",
-                                                 "it":  "MAG Menu – Extortion \u0026 Semjases è disponibile come voce unica per la versione europea di GTA 5 su PS4 (1.57, CUSA00411).",
-                                                 "ru":  "MAG Menu – Extortion \u0026 Semjases доступно одним общим пунктом для европейской версии GTA 5 на PS4 (1.57, CUSA00411).",
-                                                 "tr":  "MAG Menu – Extortion \u0026 Semjases, GTA 5’in Avrupa PS4 sürümü (1.57, CUSA00411) için tek seçenek olarak sunuluyor.",
-                                                 "pl":  "MAG Menu – Extortion \u0026 Semjases jest dostępne jako jedna pozycja dla europejskiej wersji GTA 5 na PS4 (1.57, CUSA00411).",
-                                                 "ja":  "欧州PS4版GTA 5（1.57、CUSA00411）で、MAG Menu – Extortion \u0026 Semjasesを1つの項目として選択できます。",
-                                                 "zh":  "欧洲版 PS4 GTA 5（1.57，CUSA00411）现可选择合并为一个选项的 MAG Menu – Extortion \u0026 Semjases。",
-                                                 "ko":  "유럽 PS4 버전 GTA 5(1.57, CUSA00411)에서 MAG Menu – Extortion \u0026 Semjases를 하나의 항목으로 선택할 수 있습니다.",
-                                                 "nl":  "MAG Menu – Extortion \u0026 Semjases is beschikbaar als één gecombineerde optie voor de Europese PS4-versie van GTA 5 (1.57, CUSA00411)."
-                                             }
-                                }
+
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.035",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "BO3 zeigt die Beschriftung der PS4- und PS5-IP-Adresse in allen Sprachen korrekt an.",
+                                                                     "en":  "BO3 now labels the PS4 and PS5 IP address correctly in every language.",
+                                                                     "es":  "BO3 ya muestra correctamente la etiqueta de la dirección IP de PS4 y PS5 en todos los idiomas.",
+                                                                     "fr":  "Dans BO3, le libellé de l’adresse IP PS4 et PS5 est désormais correct dans toutes les langues.",
+                                                                     "pt":  "No BO3, a etiqueta do endereço IP da PS4 e da PS5 está correta em todos os idiomas.",
+                                                                     "it":  "In BO3, l’etichetta dell’indirizzo IP di PS4 e PS5 è ora corretta in tutte le lingue.",
+                                                                     "ru":  "В BO3 поле IP-адреса PS4 и PS5 теперь подписано правильно на всех языках.",
+                                                                     "tr":  "BO3 artık PS4 ve PS5 IP adresi alanının etiketini tüm dillerde doğru gösteriyor.",
+                                                                     "pl":  "W BO3 etykieta pola adresu IP PS4 i PS5 jest teraz poprawna we wszystkich językach.",
+                                                                     "ja":  "BO3 で PS4 と PS5 の IP アドレス欄のラベルがすべての言語で正しく表示されるようになりました。",
+                                                                     "zh":  "BO3 现在能以所有支持的语言正确显示 PS4 和 PS5 的 IP 地址标签。",
+                                                                     "ko":  "BO3에서 PS4 및 PS5 IP 주소 항목의 이름이 모든 언어로 올바르게 표시됩니다.",
+                                                                     "nl":  "In BO3 wordt het label voor het IP-adres van de PS4 en PS5 nu in alle talen correct weergegeven."
+                                                                 }
+                                                    },
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "In BO3 und GTA 5 kannst du nach einem Neustart dieselbe eigene Payload-Datei erneut auswählen.",
+                                                                     "en":  "In BO3 and GTA 5, you can select the same custom payload file again after restarting the app.",
+                                                                     "es":  "En BO3 y GTA 5 puedes volver a seleccionar el mismo archivo de payload personalizado después de reiniciar la aplicación.",
+                                                                     "fr":  "Dans BO3 et GTA 5, vous pouvez sélectionner à nouveau le même fichier de payload personnalisé après avoir redémarré l’application.",
+                                                                     "pt":  "No BO3 e no GTA 5, podes voltar a selecionar o mesmo ficheiro de payload personalizado depois de reiniciar a aplicação.",
+                                                                     "it":  "In BO3 e GTA 5 puoi selezionare di nuovo lo stesso file di payload personalizzato dopo aver riavviato l’app.",
+                                                                     "ru":  "В BO3 и GTA 5 после перезапуска приложения можно снова выбрать тот же собственный файл payload.",
+                                                                     "tr":  "BO3 ve GTA 5’te uygulamayı yeniden başlattıktan sonra aynı özel payload dosyasını tekrar seçebilirsin.",
+                                                                     "pl":  "W BO3 i GTA 5 po ponownym uruchomieniu aplikacji możesz znów wybrać ten sam własny plik payload.",
+                                                                     "ja":  "BO3 と GTA 5 で、アプリの再起動後も同じカスタムペイロードファイルを再選択できるようになりました。",
+                                                                     "zh":  "在 BO3 和 GTA 5 中，重启应用后可以再次选择同一个自定义载荷文件。",
+                                                                     "ko":  "BO3와 GTA 5에서 앱을 다시 시작한 후에도 같은 사용자 지정 페이로드 파일을 다시 선택할 수 있습니다.",
+                                                                     "nl":  "In BO3 en GTA 5 kun je na het opnieuw starten van de app hetzelfde eigen payloadbestand opnieuw selecteren."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.034",
                         "notes":  {
@@ -517,125 +438,8 @@
 
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.030",
-                        "notes":  {
-                                      "fixed":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Die PC-Seite heißt jetzt „BLACK OPS 2 PC\" statt „BLACK OPS 2\", damit sie klar von „BLACK OPS 2 KONSOLE\" zu unterscheiden ist.",
-                                                                     "en":  "The PC page is now called \"BLACK OPS 2 PC\" instead of \"BLACK OPS 2\", so it is clearly separate from \"BLACK OPS 2 KONSOLE\".",
-                                                                     "es":  "La página de PC ahora se llama «BLACK OPS 2 PC» en lugar de «BLACK OPS 2», para distinguirla de «BLACK OPS 2 KONSOLE».",
-                                                                     "fr":  "La page PC s’appelle désormais « BLACK OPS 2 PC » au lieu de « BLACK OPS 2 », afin de la distinguer de « BLACK OPS 2 KONSOLE ».",
-                                                                     "pt":  "A página de PC agora se chama \"BLACK OPS 2 PC\" em vez de \"BLACK OPS 2\", para diferenciá-la de \"BLACK OPS 2 KONSOLE\".",
-                                                                     "it":  "La pagina PC ora si chiama \"BLACK OPS 2 PC\" invece di \"BLACK OPS 2\", per distinguerla da \"BLACK OPS 2 KONSOLE\".",
-                                                                     "ru":  "Страница ПК теперь называется «BLACK OPS 2 PC» вместо «BLACK OPS 2», чтобы отличать её от «BLACK OPS 2 KONSOLE».",
-                                                                     "tr":  "PC sayfası artık \"BLACK OPS 2\" yerine \"BLACK OPS 2 PC\" olarak adlandırılıyor; \"BLACK OPS 2 KONSOLE\"den ayırt etmek için.",
-                                                                     "pl":  "Strona PC nazywa się teraz „BLACK OPS 2 PC\" zamiast „BLACK OPS 2\", aby odróżnić ją od „BLACK OPS 2 KONSOLE\".",
-                                                                     "ja":  "PC ページの名称が「BLACK OPS 2」から「BLACK OPS 2 PC」に変わりました。「BLACK OPS 2 KONSOLE」と区別するためです。",
-                                                                     "zh":  "PC 页面现在名为“BLACK OPS 2 PC”（原为“BLACK OPS 2”），以便与“BLACK OPS 2 KONSOLE”区分。",
-                                                                     "ko":  "PC 페이지 이름이 \"BLACK OPS 2\"에서 \"BLACK OPS 2 PC\"로 바뀌어 \"BLACK OPS 2 KONSOLE\"과 구분됩니다.",
-                                                                     "nl":  "De pc-pagina heet nu \"BLACK OPS 2 PC\" in plaats van \"BLACK OPS 2\", zodat hij duidelijk losstaat van \"BLACK OPS 2 KONSOLE\"."
-                                                                 }
-                                                    }
-                                                ],
-                                      "added":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Alle Adressfelder haben jetzt ein Augen-Symbol im Feld, mit dem man seine IP- bzw. playit-Adresse auf dem Bildschirm verbergen kann – praktisch für Streams und Fotos. Betrifft BO3, GTA 5 und das playit-Feld; das Auge auf der BO2-Konsole-Seite wurde auf denselben Stil (im Feld) umgestellt. Der Verbergen-Status bleibt nach einem Neustart erhalten.",
-                                                                     "en":  "Every address field now has an eye icon inside it to hide your IP or playit address on screen – handy for streams and photos. This covers BO3, GTA 5 and the playit field; the eye on the BO2 console page was changed to the same in-field style. The hidden state is kept after a restart.",
-                                                                     "es":  "Todos los campos de dirección ahora tienen un icono de ojo dentro para ocultar tu IP o dirección de playit en pantalla, útil para streams y fotos. Afecta a BO3, GTA 5 y al campo de playit; el ojo de la página de BO2 Consola se cambió al mismo estilo dentro del campo. El estado oculto se mantiene tras reiniciar.",
-                                                                     "fr":  "Tous les champs d\u0027adresse ont désormais une icône en forme d\u0027œil à l\u0027intérieur pour masquer votre IP ou votre adresse playit à l\u0027écran – pratique pour les streams et les photos. Cela concerne BO3, GTA 5 et le champ playit ; l\u0027œil de la page BO2 Console a été mis au même style, à l\u0027intérieur du champ. L\u0027état masqué est conservé après un redémarrage.",
-                                                                     "pt":  "Todos os campos de endereço agora têm um ícone de olho dentro deles para ocultar seu IP ou endereço do playit na tela – útil para streams e fotos. Abrange BO3, GTA 5 e o campo do playit; o olho na página do BO2 Console foi alterado para o mesmo estilo dentro do campo. O estado oculto é mantido após reiniciar.",
-                                                                     "it":  "Tutti i campi dell\u0027indirizzo ora hanno un\u0027icona a forma di occhio al loro interno per nascondere il tuo IP o indirizzo playit sullo schermo – utile per stream e foto. Riguarda BO3, GTA 5 e il campo playit; l\u0027occhio nella pagina BO2 Console è stato portato allo stesso stile, dentro il campo. Lo stato nascosto viene mantenuto dopo un riavvio.",
-                                                                     "ru":  "Во всех полях адреса теперь есть значок глаза внутри поля, чтобы скрыть ваш IP или адрес playit на экране — удобно для стримов и фото. Это касается BO3, GTA 5 и поля playit; значок на странице консоли BO2 приведён к тому же виду — внутри поля. Скрытое состояние сохраняется после перезапуска.",
-                                                                     "tr":  "Artık tüm adres alanlarının içinde, IP veya playit adresinizi ekranda gizlemek için bir göz simgesi var – yayınlar ve fotoğraflar için pratik. BO3, GTA 5 ve playit alanını kapsar; BO2 Konsol sayfasındaki göz de aynı şekilde alan içine alındı. Gizli durum yeniden başlatmadan sonra korunur.",
-                                                                     "pl":  "Wszystkie pola adresu mają teraz ikonę oka w środku, która pozwala ukryć IP lub adres playit na ekranie – przydatne przy streamach i zdjęciach. Dotyczy BO3, GTA 5 i pola playit; oko na stronie konsoli BO2 zostało zmienione na ten sam styl, wewnątrz pola. Stan ukrycia pozostaje po ponownym uruchomieniu.",
-                                                                     "ja":  "すべてのアドレス欄に、画面上で IP や playit アドレスを隠せる目のアイコンが欄の中に付きました。配信や写真に便利です。BO3、GTA 5、playit 欄が対象で、BO2 コンソールページの目も同じ欄内のスタイルに変更しました。隠した状態は再起動後も保持されます。",
-                                                                     "zh":  "现在所有地址输入框内都有一个眼睛图标，可在屏幕上隐藏你的 IP 或 playit 地址——直播和截图时很方便。涵盖 BO3、GTA 5 和 playit 输入框；BO2 主机页面上的眼睛也改为相同的框内样式。隐藏状态在重启后仍会保留。",
-                                                                     "ko":  "이제 모든 주소 입력란 안에 눈 아이콘이 있어 화면에서 IP나 playit 주소를 가릴 수 있습니다 – 방송이나 사진에 유용합니다. BO3, GTA 5, playit 입력란에 적용되며, BO2 콘솔 페이지의 눈도 동일한 입력란 내 스타일로 바뀌었습니다. 숨김 상태는 재시작 후에도 유지됩니다.",
-                                                                     "nl":  "Alle adresvelden hebben nu een oogpictogram in het veld waarmee je je IP- of playit-adres op het scherm kunt verbergen – handig voor streams en foto\u0027s. Dit geldt voor BO3, GTA 5 en het playit-veld; het oog op de BO2-consolepagina is naar dezelfde stijl in het veld gezet. De verborgen stand blijft na een herstart behouden."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "GTA 5 und BLACK OPS 2 KONSOLE: Beim Öffnen dieser Seiten erscheint jetzt ein kurzer Hinweis, dass die Seite noch optimiert wird und noch nicht zuverlässig läuft. Sobald sie fertig ist, verschwindet der Hinweis.",
-                                                                     "en":  "GTA 5 and BLACK OPS 2 KONSOLE: opening these pages now shows a short notice that the page is still being optimized and does not run reliably yet. The notice disappears once the page is finished.",
-                                                                     "es":  "GTA 5 y BLACK OPS 2 KONSOLE: al abrir estas páginas ahora aparece un breve aviso de que la página todavía se está optimizando y aún no funciona de forma fiable. El aviso desaparece cuando la página esté terminada.",
-                                                                     "fr":  "GTA 5 et BLACK OPS 2 KONSOLE : à l\u0027ouverture de ces pages, un bref message indique désormais que la page est encore en cours d\u0027optimisation et ne fonctionne pas encore de manière fiable. Le message disparaît une fois la page terminée.",
-                                                                     "pt":  "GTA 5 e BLACK OPS 2 KONSOLE: ao abrir essas páginas, agora aparece um breve aviso de que a página ainda está sendo otimizada e ainda não funciona de forma confiável. O aviso desaparece quando a página estiver pronta.",
-                                                                     "it":  "GTA 5 e BLACK OPS 2 KONSOLE: all\u0027apertura di queste pagine ora compare un breve avviso che la pagina è ancora in fase di ottimizzazione e non funziona ancora in modo affidabile. L\u0027avviso scompare quando la pagina è pronta.",
-                                                                     "ru":  "GTA 5 и BLACK OPS 2 KONSOLE: при открытии этих страниц теперь появляется короткое уведомление о том, что страница ещё дорабатывается и пока работает нестабильно. Уведомление исчезнет, когда страница будет готова.",
-                                                                     "tr":  "GTA 5 ve BLACK OPS 2 KONSOLE: bu sayfaları açınca artık sayfanın hâlâ optimize edildiğini ve henüz güvenilir çalışmadığını belirten kısa bir uyarı görünür. Sayfa tamamlanınca uyarı kaybolur.",
-                                                                     "pl":  "GTA 5 i BLACK OPS 2 KONSOLE: po otwarciu tych stron pojawia się teraz krótki komunikat, że strona jest jeszcze optymalizowana i nie działa jeszcze niezawodnie. Komunikat znika, gdy strona będzie gotowa.",
-                                                                     "ja":  "GTA 5 と BLACK OPS 2 KONSOLE: これらのページを開くと、ページがまだ最適化中で安定して動作しないことを知らせる短いメッセージが表示されるようになりました。ページが完成するとメッセージは表示されなくなります。",
-                                                                     "zh":  "GTA 5 和 BLACK OPS 2 KONSOLE：打开这些页面时，现在会显示简短提示，说明该页面仍在优化中、尚未稳定运行。页面完成后提示会消失。",
-                                                                     "ko":  "GTA 5 및 BLACK OPS 2 KONSOLE: 이 페이지를 열면 이제 페이지가 아직 최적화 중이며 안정적으로 작동하지 않는다는 짧은 안내가 표시됩니다. 페이지가 완성되면 안내가 사라집니다.",
-                                                                     "nl":  "GTA 5 en BLACK OPS 2 KONSOLE: bij het openen van deze pagina\u0027s verschijnt nu een korte melding dat de pagina nog wordt geoptimaliseerd en nog niet betrouwbaar werkt. De melding verdwijnt zodra de pagina klaar is."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Wird Black Ops II auf der Konsole geschlossen, trennt das Tool die Konsolenverbindung jetzt automatisch – auch wenn gerade die PC-Seite offen ist.",
-                                                                     "en":  "When Black Ops II is closed on the console, the tool now ends the console connection on its own — even while the PC page is open.",
-                                                                     "es":  "Cuando se cierra Black Ops II en la consola, la herramienta ahora finaliza la conexión con la consola por sí sola, incluso con la página de PC abierta.",
-                                                                     "fr":  "Lorsque Black Ops II est fermé sur la console, l’outil coupe désormais la connexion à la console de lui-même, même si la page PC est ouverte.",
-                                                                     "pt":  "Quando o Black Ops II é fechado no console, a ferramenta agora encerra a conexão com o console sozinha — mesmo com a página do PC aberta.",
-                                                                     "it":  "Quando Black Ops II viene chiuso sulla console, lo strumento ora chiude da solo la connessione alla console, anche se la pagina PC è aperta.",
-                                                                     "ru":  "Когда Black Ops II закрывается на консоли, инструмент теперь сам разрывает соединение с консолью — даже если открыта страница ПК.",
-                                                                     "tr":  "Black Ops II konsolda kapatıldığında, araç artık konsol bağlantısını kendiliğinden keser — PC sayfası açık olsa bile.",
-                                                                     "pl":  "Gdy Black Ops II zostanie zamknięte na konsoli, narzędzie samo kończy teraz połączenie z konsolą — nawet gdy otwarta jest strona PC.",
-                                                                     "ja":  "コンソールで Black Ops II を終了すると、PC ページを開いていても、ツールがコンソール接続を自動的に切断するようになりました。",
-                                                                     "zh":  "在主机上关闭 Black Ops II 时，工具现在会自动断开主机连接——即使 PC 页面处于打开状态。",
-                                                                     "ko":  "콘솔에서 Black Ops II를 종료하면 PC 페이지가 열려 있어도 도구가 이제 콘솔 연결을 자동으로 끊습니다.",
-                                                                     "nl":  "Wanneer Black Ops II op de console wordt gesloten, verbreekt de tool nu zelf de consoleverbinding — ook als de pc-pagina open is."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "GTA 5: In der Spielliste gibt es GTA 5. Debug senden arbeitet wie bei BO3, mit Payload-Anzeige, Import und Senden. Menüs kommen aus der Library, eigene ZIP- oder Ordnerpakete können importiert werden. Menü senden bleibt aus. Nicht auf der Konsole getestet.",
-                                                                     "en":  "GTA 5: The game list includes GTA 5. Send debug works like BO3, with payload display, import and send. Menus come from the library, and own ZIP or folder packages can be imported. Send menu stays off. Not tested on the console.",
-                                                                     "es":  "GTA 5: La lista de juegos incluye GTA 5. Enviar depuración funciona como en BO3, con vista del payload, importación y envío. Los menús salen de la biblioteca y se pueden importar ZIP o carpetas propias. Enviar menú sigue desactivado. No probado en la consola.",
-                                                                     "fr":  "GTA 5 : la liste des jeux contient GTA 5. Envoyer le débogage fonctionne comme dans BO3, avec affichage du payload, import et envoi. Les menus viennent de la bibliothèque et des ZIP ou dossiers personnels peuvent être importés. Envoyer le menu reste désactivé. Non testé sur la console.",
-                                                                     "pt":  "GTA 5: A lista de jogos inclui GTA 5. Enviar depuração funciona como no BO3, com indicação do payload, importação e envio. Os menus vêm da biblioteca e podes importar ZIP ou pastas próprias. Enviar menu continua desligado. Não testado na consola.",
-                                                                     "it":  "GTA 5: L’elenco giochi include GTA 5. Invia debug funziona come in BO3, con indicazione del payload, importazione e invio. I menu arrivano dalla libreria e si possono importare ZIP o cartelle propri. Invia menu resta disattivato. Non testato sulla console.",
-                                                                     "ru":  "GTA 5: В списке игр есть GTA 5. Отправка отладки работает как в BO3: показ payload, импорт и отправка. Меню берутся из библиотеки, свои ZIP или папки можно импортировать. Отправка меню выключена. На консоли не проверялось.",
-                                                                     "tr":  "GTA 5: Oyun listesinde GTA 5 var. Hata ayıklama gönderme BO3’teki gibi çalışır; payload görünür, içe aktarma ve gönderme vardır. Menüler kitaplıktan gelir, kendi ZIP veya klasörlerin içe aktarılabilir. Menü gönderme kapalıdır. Konsolda test edilmedi.",
-                                                                     "pl":  "GTA 5: Na liście gier jest GTA 5. Wysyłanie debugowania działa jak w BO3: podgląd payloadu, import i wysyłka. Menu pochodzą z biblioteki, własne ZIP lub foldery można zaimportować. Wysyłanie menu pozostaje wyłączone. Nie testowano na konsoli.",
-                                                                     "ja":  "GTA 5：ゲーム一覧に GTA 5 があります。デバッグ送信は BO3 と同じく、ペイロード表示、インポート、送信ができます。メニューはライブラリから選び、自分の ZIP やフォルダーをインポートできます。メニュー送信はオフのままです。コンソールでは未確認です。",
-                                                                     "zh":  "GTA 5：游戏列表包含 GTA 5。发送调试与 BO3 相同，可显示、导入并发送 payload。菜单来自库，也可导入自己的 ZIP 或文件夹。发送菜单仍关闭。尚未在主机上测试。",
-                                                                     "ko":  "GTA 5: 게임 목록에 GTA 5가 있습니다. 디버그 보내기는 BO3와 같이 페이로드 표시, 가져오기, 보내기가 됩니다. 메뉴는 라이브러리에서 고르고 자신의 ZIP 또는 폴더를 가져올 수 있습니다. 메뉴 보내기는 꺼져 있습니다. 콘솔에서 테스트하지 않았습니다.",
-                                                                     "nl":  "GTA 5: De spellijst bevat GTA 5. Debug verzenden werkt zoals bij BO3, met payloadweergave, importeren en verzenden. Menu’s komen uit de bibliotheek en eigen ZIP- of mappakketten kunnen worden geïmporteerd. Menu verzenden blijft uit. Niet getest op de console."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "BLACK OPS 2 KONSOLE: In der Spielliste gibt es eine zweite BO2-Seite für die jailbroken PS4. IP, Auge, Konsole verbinden und BO2 verbinden. Debug senden steht unter Einstellungen. Relay ist auf dieser Seite weg. Die PC-Seite BLACK OPS 2 bleibt. Nicht auf der Konsole getestet.",
-                                                                     "en":  "BLACK OPS 2 KONSOLE: The game list has a second BO2 page for the jailbroken PS4. IP, eye, connect console and connect BO2. Send debug is under Settings. Relay is gone on this page. The PC page BLACK OPS 2 stays. Not tested on the console.",
-                                                                     "es":  "BLACK OPS 2 KONSOLE: La lista de juegos tiene una segunda página BO2 para la PS4 con jailbreak. IP, ojo, conectar consola y conectar BO2. Enviar depuración está en Ajustes. Relay ya no está en esta página. La página de PC BLACK OPS 2 se queda. No probado en la consola.",
-                                                                     "fr":  "BLACK OPS 2 KONSOLE : la liste des jeux a une deuxième page BO2 pour la PS4 jailbreak. IP, œil, connecter la console et connecter BO2. Envoyer le débogage est dans Paramètres. Relay n’est plus sur cette page. La page PC BLACK OPS 2 reste. Non testé sur la console.",
-                                                                     "pt":  "BLACK OPS 2 KONSOLE: A lista de jogos tem uma segunda página BO2 para a PS4 com jailbreak. IP, olho, ligar consola e ligar BO2. Enviar depuração fica em Definições. Relay saiu desta página. A página de PC BLACK OPS 2 fica. Não testado na consola.",
-                                                                     "it":  "BLACK OPS 2 KONSOLE: L’elenco giochi ha una seconda pagina BO2 per la PS4 con jailbreak. IP, occhio, collega console e collega BO2. Invia debug è in Impostazioni. Relay non c’è più in questa pagina. La pagina PC BLACK OPS 2 resta. Non testato sulla console.",
-                                                                     "ru":  "BLACK OPS 2 KONSOLE: В списке игр есть вторая страница BO2 для PS4 с jailbreak. IP, глаз, подключить консоль и подключить BO2. Отправка отладки в Настройках. Relay на этой странице убран. Страница ПК BLACK OPS 2 остаётся. На консоли не проверялось.",
-                                                                     "tr":  "BLACK OPS 2 KONSOLE: Oyun listesinde jailbreak’li PS4 için ikinci bir BO2 sayfası var. IP, göz, konsolu bağla ve BO2 bağla. Hata ayıklama gönderme Ayarlar altında. Relay bu sayfada yok. PC sayfası BLACK OPS 2 duruyor. Konsolda test edilmedi.",
-                                                                     "pl":  "BLACK OPS 2 KONSOLE: Na liście gier jest druga strona BO2 dla PS4 z jailbreakiem. IP, oko, połącz konsolę i połącz BO2. Wysyłanie debugowania jest w Ustawieniach. Relay zniknął z tej strony. Strona PC BLACK OPS 2 zostaje. Nie testowano na konsoli.",
-                                                                     "ja":  "BLACK OPS 2 KONSOLE：ゲーム一覧に、脱獄した PS4 用の2つ目の BO2 ページがあります。IP、目のアイコン、コンソール接続、BO2 接続。デバッグ送信は設定内です。このページに Relay はありません。PC の BLACK OPS 2 ページはそのままです。コンソールでは未確認です。",
-                                                                     "zh":  "BLACK OPS 2 KONSOLE：游戏列表新增越狱 PS4 用的第二个 BO2 页面。可输入 IP、用眼睛图标隐藏、连接主机并连接 BO2。发送调试在设置中。此页不再显示 Relay。电脑页 BLACK OPS 2 保持不变。尚未在主机上测试。",
-                                                                     "ko":  "BLACK OPS 2 KONSOLE: 게임 목록에 탈옥 PS4용 두 번째 BO2 페이지가 있습니다. IP, 눈 아이콘, 콘솔 연결, BO2 연결. 디버그 보내기는 설정에 있습니다. 이 페이지에서 Relay는 빠졌습니다. PC 페이지 BLACK OPS 2는 그대로입니다. 콘솔에서 테스트하지 않았습니다.",
-                                                                     "nl":  "BLACK OPS 2 KONSOLE: De spellijst heeft een tweede BO2-pagina voor de gejailbreakte PS4. IP, oog, console verbinden en BO2 verbinden. Debug verzenden staat onder Instellingen. Relay is weg op deze pagina. De pc-pagina BLACK OPS 2 blijft. Niet getest op de console."
-                                                                 }
-                                                    }
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  51007144
+    "size":  51007953
 }
