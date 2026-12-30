@@ -1,5 +1,5 @@
 {
-    "version":  "1.036",
+    "version":  "1.037",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -7,138 +7,58 @@
                 ],
     "notes":  {
                   "fixed":  [
-
-                            ],
-                  "added":  [
                                 {
                                     "platform":  "",
                                     "text":  {
-                                                 "de":  "Neue Seite „BLACK OPS 2 MENU“: Mod-Menüs für Black Ops 2 lassen sich jetzt direkt auf die PS4 senden. Das Menü INFARCTED V1.0 ist schon dabei. Nur für PS4, nicht für PS5.",
-                                                 "en":  "New page \"BLACK OPS 2 MENU\": mod menus for Black Ops 2 can now be sent directly to the PS4. The INFARCTED V1.0 menu is included. PS4 only, not for PS5.",
-                                                 "es":  "Nueva página «BLACK OPS 2 MENU»: ahora puedes enviar menús de mods de Black Ops 2 directamente a la PS4. El menú INFARCTED V1.0 ya está incluido. Solo para PS4, no para PS5.",
-                                                 "fr":  "Nouvelle page « BLACK OPS 2 MENU » : les menus de mods pour Black Ops 2 peuvent désormais être envoyés directement sur la PS4. Le menu INFARCTED V1.0 est déjà inclus. PS4 uniquement, pas sur PS5.",
-                                                 "pt":  "Nova página \"BLACK OPS 2 MENU\": agora é possível enviar menus de mods do Black Ops 2 diretamente para o PS4. O menu INFARCTED V1.0 já está incluído. Somente para PS4, não para PS5.",
-                                                 "it":  "Nuova pagina \"BLACK OPS 2 MENU\": ora i menu mod di Black Ops 2 si possono inviare direttamente alla PS4. Il menu INFARCTED V1.0 è già incluso. Solo per PS4, non per PS5.",
-                                                 "ru":  "Новая страница «BLACK OPS 2 MENU»: теперь мод-меню для Black Ops 2 можно отправлять прямо на PS4. Меню INFARCTED V1.0 уже включено. Только для PS4, не для PS5.",
-                                                 "tr":  "Yeni sayfa \"BLACK OPS 2 MENU\": Black Ops 2 mod menüleri artık doğrudan PS4\u0027e gönderilebilir. INFARCTED V1.0 menüsü dahildir. Yalnızca PS4 için, PS5 için değil.",
-                                                 "pl":  "Nowa strona „BLACK OPS 2 MENU”: menu modów do Black Ops 2 można teraz wysyłać bezpośrednio na PS4. Menu INFARCTED V1.0 jest już dołączone. Tylko na PS4, nie na PS5.",
-                                                 "ja":  "新しいページ「BLACK OPS 2 MENU」：Black Ops 2のMODメニューをPS4へ直接送信できるようになりました。INFARCTED V1.0メニューを収録しています。PS4専用で、PS5には対応していません。",
-                                                 "zh":  "新页面“BLACK OPS 2 MENU”：现在可以将 Black Ops 2 模组菜单直接发送到 PS4。已内置 INFARCTED V1.0 菜单。仅限 PS4，不支持 PS5。",
-                                                 "ko":  "새 페이지 \"BLACK OPS 2 MENU\": 이제 Black Ops 2 모드 메뉴를 PS4로 바로 전송할 수 있습니다. INFARCTED V1.0 메뉴가 포함되어 있습니다. PS4 전용이며 PS5는 지원하지 않습니다.",
-                                                 "nl":  "Nieuwe pagina \"BLACK OPS 2 MENU\": modmenu\u0027s voor Black Ops 2 kunnen nu direct naar de PS4 worden gestuurd. Het menu INFARCTED V1.0 zit er al bij. Alleen voor PS4, niet voor PS5."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Neue Spielseiten: Black Ops, Black Ops 4, Marvel\u0027s Spider-Man, Modern Warfare Remastered, Red Dead Redemption 2 und The Forest für PS4 sowie GTA 6 für PS5. Die passenden Mod-Menüs sind schon dabei.",
-                                                 "en":  "New game pages: Black Ops, Black Ops 4, Marvel\u0027s Spider-Man, Modern Warfare Remastered, Red Dead Redemption 2 and The Forest for PS4, plus GTA 6 for PS5. The matching mod menus are included.",
-                                                 "es":  "Nuevas páginas de juegos: Black Ops, Black Ops 4, Marvel\u0027s Spider-Man, Modern Warfare Remastered, Red Dead Redemption 2 y The Forest para PS4, además de GTA 6 para PS5. Los menús de mods correspondientes ya están incluidos.",
-                                                 "fr":  "Nouvelles pages de jeux : Black Ops, Black Ops 4, Marvel\u0027s Spider-Man, Modern Warfare Remastered, Red Dead Redemption 2 et The Forest sur PS4, ainsi que GTA 6 sur PS5. Les menus de mods correspondants sont déjà inclus.",
-                                                 "pt":  "Novas páginas de jogos: Black Ops, Black Ops 4, Marvel\u0027s Spider-Man, Modern Warfare Remastered, Red Dead Redemption 2 e The Forest para PS4, e ainda GTA 6 para PS5. Os menus de mods correspondentes já estão incluídos.",
-                                                 "it":  "Nuove pagine di gioco: Black Ops, Black Ops 4, Marvel\u0027s Spider-Man, Modern Warfare Remastered, Red Dead Redemption 2 e The Forest per PS4, più GTA 6 per PS5. I menu mod corrispondenti sono già inclusi.",
-                                                 "ru":  "Новые страницы игр: Black Ops, Black Ops 4, Marvel\u0027s Spider-Man, Modern Warfare Remastered, Red Dead Redemption 2 и The Forest для PS4, а также GTA 6 для PS5. Подходящие мод-меню уже включены.",
-                                                 "tr":  "Yeni oyun sayfaları: PS4 için Black Ops, Black Ops 4, Marvel\u0027s Spider-Man, Modern Warfare Remastered, Red Dead Redemption 2 ve The Forest, PS5 için GTA 6. Uygun mod menüleri dahildir.",
-                                                 "pl":  "Nowe strony gier: Black Ops, Black Ops 4, Marvel\u0027s Spider-Man, Modern Warfare Remastered, Red Dead Redemption 2 i The Forest na PS4 oraz GTA 6 na PS5. Pasujące menu modów są już dołączone.",
-                                                 "ja":  "新しいゲームページ：PS4版のBlack Ops、Black Ops 4、Marvel\u0027s Spider-Man、Modern Warfare Remastered、Red Dead Redemption 2、The Forestと、PS5版のGTA 6。対応するMODメニューも収録しています。",
-                                                 "zh":  "新增游戏页面：PS4 版 Black Ops、Black Ops 4、Marvel\u0027s Spider-Man、Modern Warfare Remastered、Red Dead Redemption 2 和 The Forest，以及 PS5 版 GTA 6。已内置对应的模组菜单。",
-                                                 "ko":  "새 게임 페이지: PS4용 Black Ops, Black Ops 4, Marvel\u0027s Spider-Man, Modern Warfare Remastered, Red Dead Redemption 2, The Forest와 PS5용 GTA 6. 해당 모드 메뉴도 포함되어 있습니다.",
-                                                 "nl":  "Nieuwe spelpagina\u0027s: Black Ops, Black Ops 4, Marvel\u0027s Spider-Man, Modern Warfare Remastered, Red Dead Redemption 2 en The Forest voor PS4, plus GTA 6 voor PS5. De bijbehorende modmenu\u0027s zitten er al bij."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Zwei weitere Menüs für Black Ops 2 auf der PS4: R3D AC1D und RTE\u0027s Off-Host.",
-                                                 "en":  "Two more menus for Black Ops 2 on PS4: R3D AC1D and RTE\u0027s Off-Host.",
-                                                 "es":  "Dos menús más para Black Ops 2 en PS4: R3D AC1D y RTE\u0027s Off-Host.",
-                                                 "fr":  "Deux menus de plus pour Black Ops 2 sur PS4 : R3D AC1D et RTE\u0027s Off-Host.",
-                                                 "pt":  "Mais dois menus para Black Ops 2 na PS4: R3D AC1D e RTE\u0027s Off-Host.",
-                                                 "it":  "Altri due menu per Black Ops 2 su PS4: R3D AC1D e RTE\u0027s Off-Host.",
-                                                 "ru":  "Ещё два меню для Black Ops 2 на PS4: R3D AC1D и RTE\u0027s Off-Host.",
-                                                 "tr":  "PS4\u0027teki Black Ops 2 için iki menü daha: R3D AC1D ve RTE\u0027s Off-Host.",
-                                                 "pl":  "Dwa kolejne menu do Black Ops 2 na PS4: R3D AC1D i RTE\u0027s Off-Host.",
-                                                 "ja":  "PS4版Black Ops 2に2つのメニューを追加：R3D AC1DとRTE\u0027s Off-Host。",
-                                                 "zh":  "PS4 版 Black Ops 2 新增两个菜单：R3D AC1D 和 RTE\u0027s Off-Host。",
-                                                 "ko":  "PS4용 Black Ops 2 메뉴 2개 추가: R3D AC1D, RTE\u0027s Off-Host.",
-                                                 "nl":  "Nog twee menu\u0027s voor Black Ops 2 op de PS4: R3D AC1D en RTE\u0027s Off-Host."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Bei jedem Mod-Menü siehst du jetzt, zu welcher Spielversion, Region und Spielnummer (CUSA oder PPSA) es passt.",
-                                                 "en":  "Every mod menu now shows which game version, region and game number (CUSA or PPSA) it is made for.",
-                                                 "es":  "Cada menú de mods muestra ahora para qué versión del juego, región y número de juego (CUSA o PPSA) está hecho.",
-                                                 "fr":  "Chaque menu de mods indique désormais la version du jeu, la région et le numéro de jeu (CUSA ou PPSA) compatibles.",
-                                                 "pt":  "Cada menu de mods mostra agora a versão do jogo, a região e o número do jogo (CUSA ou PPSA) compatíveis.",
-                                                 "it":  "Ogni menu mod mostra ora per quale versione del gioco, regione e numero di gioco (CUSA o PPSA) è fatto.",
-                                                 "ru":  "У каждого мод-меню теперь видно, для какой версии игры, региона и номера игры (CUSA или PPSA) оно подходит.",
-                                                 "tr":  "Her mod menüsünde artık hangi oyun sürümü, bölge ve oyun numarası (CUSA veya PPSA) için olduğu görünüyor.",
-                                                 "pl":  "Przy każdym menu modów widać teraz, do jakiej wersji gry, regionu i numeru gry (CUSA lub PPSA) pasuje.",
-                                                 "ja":  "各MODメニューに、対応するゲームバージョン、地域、ゲーム番号（CUSAまたはPPSA）が表示されるようになりました。",
-                                                 "zh":  "每个模组菜单现在都会显示适用的游戏版本、地区和游戏编号（CUSA 或 PPSA）。",
-                                                 "ko":  "이제 각 모드 메뉴에 맞는 게임 버전, 지역, 게임 번호(CUSA 또는 PPSA)가 표시됩니다.",
-                                                 "nl":  "Bij elk modmenu zie je nu voor welke gameversie, regio en welk gamenummer (CUSA of PPSA) het is gemaakt."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Debug senden: Beim Wechsel zwischen PS4 und PS5 stellt sich der passende Standard-Port jetzt von selbst ein. Ein eigener Port wird für jede Konsole einzeln gespeichert.",
-                                                 "en":  "Send debug: switching between PS4 and PS5 now sets the matching default port automatically. Your own port is saved separately for each console.",
-                                                 "es":  "Enviar debug: al cambiar entre PS4 y PS5, ahora se ajusta solo el puerto predeterminado correcto. Tu propio puerto se guarda por separado para cada consola.",
-                                                 "fr":  "Envoi du debug : en passant de la PS4 à la PS5, le bon port par défaut se règle désormais tout seul. Ton propre port est enregistré séparément pour chaque console.",
-                                                 "pt":  "Enviar debug: ao alternar entre PS4 e PS5, a porta padrão correta é agora definida automaticamente. A tua própria porta é guardada separadamente para cada consola.",
-                                                 "it":  "Invio debug: passando da PS4 a PS5 ora si imposta da sola la porta predefinita corretta. La tua porta personale viene salvata separatamente per ogni console.",
-                                                 "ru":  "Отправка debug: при переключении между PS4 и PS5 нужный стандартный порт теперь выставляется сам. Свой порт сохраняется отдельно для каждой консоли.",
-                                                 "tr":  "Debug gönderme: PS4 ve PS5 arasında geçiş yapınca doğru varsayılan port artık kendiliğinden ayarlanıyor. Kendi portun her konsol için ayrı kaydedilir.",
-                                                 "pl":  "Wysyłanie debug: przy zmianie między PS4 a PS5 właściwy domyślny port ustawia się teraz sam. Własny port jest zapisywany osobno dla każdej konsoli.",
-                                                 "ja":  "デバッグ送信：PS4とPS5を切り替えると、対応する既定ポートが自動で設定されるようになりました。独自のポートはコンソールごとに保存されます。",
-                                                 "zh":  "发送调试：在 PS4 和 PS5 之间切换时，现在会自动设置对应的默认端口。自定义端口会按主机分别保存。",
-                                                 "ko":  "디버그 전송: PS4와 PS5를 전환하면 이제 알맞은 기본 포트가 자동으로 설정됩니다. 직접 입력한 포트는 콘솔별로 따로 저장됩니다.",
-                                                 "nl":  "Debug verzenden: bij het wisselen tussen PS4 en PS5 wordt de juiste standaardpoort nu vanzelf ingesteld. Je eigen poort wordt per console apart opgeslagen."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Die Spielseiten sind in der Auswahl jetzt alphabetisch sortiert.",
-                                                 "en":  "The game pages are now sorted alphabetically in the selection.",
-                                                 "es":  "Las páginas de juegos ahora aparecen por orden alfabético en la selección.",
-                                                 "fr":  "Les pages de jeux sont désormais triées par ordre alphabétique dans la sélection.",
-                                                 "pt":  "As páginas de jogos estão agora por ordem alfabética na seleção.",
-                                                 "it":  "Le pagine dei giochi ora sono in ordine alfabetico nella selezione.",
-                                                 "ru":  "Страницы игр в списке теперь отсортированы по алфавиту.",
-                                                 "tr":  "Oyun sayfaları seçim listesinde artık alfabetik sırada.",
-                                                 "pl":  "Strony gier na liście wyboru są teraz ułożone alfabetycznie.",
-                                                 "ja":  "ゲームページの選択リストがアルファベット順になりました。",
-                                                 "zh":  "游戏页面在选择列表中现已按字母顺序排列。",
-                                                 "ko":  "게임 페이지가 선택 목록에서 이제 알파벳순으로 정렬됩니다.",
-                                                 "nl":  "De spelpagina\u0027s staan in de keuzelijst nu op alfabetische volgorde."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Neuer Knopf „Menü entfernen“ auf den Spielseiten (außer GTA 6): Er nimmt das vom Tool gesetzte Menü für dieses Spiel wieder aus der plugins.ini. Beim nächsten Spielstart ist das Menü weg – ohne Konsolen-Neustart. Andere Spiele und fremde Plugins bleiben unberührt.",
-                                                 "en":  "New \"Remove menu\" button on the game pages (except GTA 6): it takes the menu the tool set for this game back out of the plugins.ini. At the next game start the menu is gone – no console restart needed. Other games and third-party plugins stay untouched.",
-                                                 "es":  "Nuevo botón «Quitar menú» en las páginas de juegos (excepto GTA 6): quita de plugins.ini el menú que la herramienta puso para ese juego. Al iniciar el juego de nuevo, el menú desaparece, sin reiniciar la consola. Otros juegos y plugins ajenos quedan intactos.",
-                                                 "fr":  "Nouveau bouton « Retirer le menu » sur les pages de jeux (sauf GTA 6) : il retire de plugins.ini le menu que l’outil a défini pour ce jeu. Au prochain démarrage du jeu, le menu a disparu, sans redémarrer la console. Les autres jeux et les plugins tiers restent intacts.",
-                                                 "pt":  "Novo botão \"Remover menu\" nas páginas dos jogos (exceto GTA 6): remove do plugins.ini o menu que a ferramenta definiu para esse jogo. No próximo início do jogo, o menu some, sem reiniciar o console. Outros jogos e plugins de terceiros ficam intactos.",
-                                                 "it":  "Nuovo pulsante \"Rimuovi menu\" nelle pagine dei giochi (tranne GTA 6): toglie dal plugins.ini il menu che lo strumento ha impostato per quel gioco. Al prossimo avvio del gioco il menu non c’è più, senza riavviare la console. Gli altri giochi e i plugin di terzi restano invariati.",
-                                                 "ru":  "Новая кнопка «Убрать меню» на страницах игр (кроме GTA 6): убирает из plugins.ini меню, которое инструмент задал для этой игры. При следующем запуске игры меню исчезает — без перезагрузки консоли. Другие игры и сторонние плагины остаются нетронутыми.",
-                                                 "tr":  "Oyun sayfalarında yeni \"Menüyü kaldır\" düğmesi (GTA 6 hariç): aracın o oyun için ayarladığı menüyü plugins.ini’den çıkarır. Oyun bir sonraki açılışta menü gider – konsolu yeniden başlatmadan. Diğer oyunlar ve üçüncü taraf eklentiler dokunulmadan kalır.",
-                                                 "pl":  "Nowy przycisk „Usuń menu“ na stronach gier (oprócz GTA 6): usuwa z pliku plugins.ini menu, które narzędzie ustawiło dla tej gry. Przy następnym uruchomieniu gry menu znika – bez restartu konsoli. Inne gry i wtyczki innych firm pozostają nienaruszone.",
-                                                 "ja":  "ゲームページに新しい「メニューを削除」ボタン（GTA 6 を除く）：ツールがそのゲームに設定したメニューを plugins.ini から取り除きます。次回のゲーム起動時にメニューは消えます（コンソールの再起動は不要）。他のゲームや他社製プラグインはそのままです。",
-                                                 "zh":  "游戏页面新增“移除菜单”按钮（GTA 6 除外）：它会把工具为该游戏设置的菜单从 plugins.ini 中移除。下次启动游戏时菜单即消失，无需重启主机。其他游戏和第三方插件保持不变。",
-                                                 "ko":  "게임 페이지에 새 \"메뉴 제거\" 버튼 (GTA 6 제외): 도구가 해당 게임에 설정한 메뉴를 plugins.ini에서 다시 빼냅니다. 다음에 게임을 시작하면 메뉴가 사라집니다 – 콘솔 재시작 없이. 다른 게임과 외부 플러그인은 그대로 유지됩니다.",
-                                                 "nl":  "Nieuwe knop \"Menu verwijderen\" op de spelpagina’s (behalve GTA 6): haalt het menu dat de tool voor dat spel heeft ingesteld weer uit de plugins.ini. Bij de volgende keer dat het spel start, is het menu weg – zonder de console opnieuw te starten. Andere games en plugins van derden blijven ongemoeid."
+                                                 "de":  "Die Hinweise und Fehlermeldungen im Anmelde-Fenster erscheinen jetzt in deiner Sprache statt auf Französisch.",
+                                                 "en":  "The notes and error messages in the login window now appear in your language instead of French.",
+                                                 "es":  "Los avisos y mensajes de error de la ventana de inicio de sesión ahora aparecen en tu idioma en lugar de en francés.",
+                                                 "fr":  "Les indications et messages d\u0027erreur de la fenêtre de connexion s\u0027affichent désormais dans ta langue au lieu du français.",
+                                                 "pt":  "As notas e mensagens de erro na janela de início de sessão aparecem agora no teu idioma em vez de francês.",
+                                                 "it":  "Le indicazioni e i messaggi di errore nella finestra di accesso ora appaiono nella tua lingua invece che in francese.",
+                                                 "ru":  "Подсказки и сообщения об ошибках в окне входа теперь отображаются на вашем языке, а не на французском.",
+                                                 "tr":  "Giriş penceresindeki açıklamalar ve hata mesajları artık Fransızca yerine kendi dilinde görünüyor.",
+                                                 "pl":  "Wskazówki i komunikaty o błędach w oknie logowania pojawiają się teraz w Twoim języku zamiast po francusku.",
+                                                 "ja":  "ログイン画面の案内とエラーメッセージが、フランス語ではなくあなたの言語で表示されるようになりました。",
+                                                 "zh":  "登录窗口中的提示和错误信息现在以你的语言显示，而不再是法语。",
+                                                 "ko":  "로그인 창의 안내와 오류 메시지가 이제 프랑스어 대신 사용자의 언어로 표시됩니다.",
+                                                 "nl":  "De aanwijzingen en foutmeldingen in het aanmeldvenster verschijnen nu in jouw taal in plaats van in het Frans."
                                              }
                                 }
+                            ],
+                  "added":  [
+
                             ]
               },
     "history":  [
+                    {
+                        "version":  "1.037",
+                        "notes":  {
+                                      "fixed":  [
+                                                    {
+                                                        "platform":  "",
+                                                        "text":  {
+                                                                     "de":  "Die Hinweise und Fehlermeldungen im Anmelde-Fenster erscheinen jetzt in deiner Sprache statt auf Französisch.",
+                                                                     "en":  "The notes and error messages in the login window now appear in your language instead of French.",
+                                                                     "es":  "Los avisos y mensajes de error de la ventana de inicio de sesión ahora aparecen en tu idioma en lugar de en francés.",
+                                                                     "fr":  "Les indications et messages d\u0027erreur de la fenêtre de connexion s\u0027affichent désormais dans ta langue au lieu du français.",
+                                                                     "pt":  "As notas e mensagens de erro na janela de início de sessão aparecem agora no teu idioma em vez de francês.",
+                                                                     "it":  "Le indicazioni e i messaggi di errore nella finestra di accesso ora appaiono nella tua lingua invece che in francese.",
+                                                                     "ru":  "Подсказки и сообщения об ошибках в окне входа теперь отображаются на вашем языке, а не на французском.",
+                                                                     "tr":  "Giriş penceresindeki açıklamalar ve hata mesajları artık Fransızca yerine kendi dilinde görünüyor.",
+                                                                     "pl":  "Wskazówki i komunikaty o błędach w oknie logowania pojawiają się teraz w Twoim języku zamiast po francusku.",
+                                                                     "ja":  "ログイン画面の案内とエラーメッセージが、フランス語ではなくあなたの言語で表示されるようになりました。",
+                                                                     "zh":  "登录窗口中的提示和错误信息现在以你的语言显示，而不再是法语。",
+                                                                     "ko":  "로그인 창의 안내와 오류 메시지가 이제 프랑스어 대신 사용자의 언어로 표시됩니다.",
+                                                                     "nl":  "De aanwijzingen en foutmeldingen in het aanmeldvenster verschijnen nu in jouw taal in plaats van in het Frans."
+                                                                 }
+                                                    }
+                                                ],
+                                      "added":  [
+
+                                                ]
+                                  }
+                    },
                     {
                         "version":  "1.036",
                         "notes":  {
@@ -590,54 +510,8 @@
                                                     }
                                                 ]
                                   }
-                    },
-                    {
-                        "version":  "1.032",
-                        "notes":  {
-                                      "fixed":  [
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Die Sprache gilt jetzt überall: Stellst du sie auf einer Seite um, zeigen auch alle anderen Seiten diese Sprache.",
-                                                                     "en":  "The language now applies everywhere: change it on one page and all other pages show it too.",
-                                                                     "es":  "El idioma ahora se aplica en todas partes: si lo cambias en una página, todas las demás también lo muestran.",
-                                                                     "fr":  "La langue s\u0027applique maintenant partout : si tu la changes sur une page, toutes les autres pages l\u0027affichent aussi.",
-                                                                     "pt":  "O idioma agora vale em todo lugar: ao mudá-lo em uma página, todas as outras também o mostram.",
-                                                                     "it":  "La lingua ora vale ovunque: se la cambi in una pagina, anche tutte le altre la mostrano.",
-                                                                     "ru":  "Язык теперь действует везде: если изменить его на одной странице, все остальные страницы тоже его покажут.",
-                                                                     "tr":  "Dil artık her yerde geçerli: Bir sayfada değiştirdiğinde diğer tüm sayfalar da o dilde görünür.",
-                                                                     "pl":  "Język działa teraz wszędzie: gdy zmienisz go na jednej stronie, wszystkie pozostałe też go pokażą.",
-                                                                     "ja":  "言語設定がすべてのページに反映されるようになりました。1つのページで変更すると、ほかのページも同じ言語で表示されます。",
-                                                                     "zh":  "语言现在对所有页面生效：在任一页面更改后，其他页面也会显示该语言。",
-                                                                     "ko":  "이제 언어가 모든 페이지에 적용됩니다. 한 페이지에서 바꾸면 다른 페이지도 같은 언어로 표시됩니다.",
-                                                                     "nl":  "De taal geldt nu overal: wijzig je hem op één pagina, dan tonen alle andere pagina\u0027s die taal ook."
-                                                                 }
-                                                    },
-                                                    {
-                                                        "platform":  "",
-                                                        "text":  {
-                                                                     "de":  "Auto-Update: Die Menü-Dateien für GTA 5 und die neueste Version des GSC-Injectors werden jetzt mitgeliefert.",
-                                                                     "en":  "Auto-update: the GTA 5 menu files and the latest version of the GSC injector are now included.",
-                                                                     "es":  "Actualización automática: ahora se incluyen los archivos de menú de GTA 5 y la última versión del inyector GSC.",
-                                                                     "fr":  "Mise à jour automatique : les fichiers de menu GTA 5 et la dernière version de l\u0027injecteur GSC sont maintenant inclus.",
-                                                                     "pt":  "Atualização automática: os arquivos de menu do GTA 5 e a versão mais recente do injetor GSC agora estão incluídos.",
-                                                                     "it":  "Aggiornamento automatico: ora sono inclusi i file dei menu di GTA 5 e l\u0027ultima versione dell\u0027iniettore GSC.",
-                                                                     "ru":  "Автообновление: теперь в комплект входят файлы меню GTA 5 и последняя версия GSC-инжектора.",
-                                                                     "tr":  "Otomatik güncelleme: GTA 5 menü dosyaları ve GSC enjektörünün en yeni sürümü artık dahil.",
-                                                                     "pl":  "Automatyczna aktualizacja: teraz zawiera pliki menu GTA 5 i najnowszą wersję injectora GSC.",
-                                                                     "ja":  "自動アップデートに、GTA 5のメニューファイルと最新版のGSCインジェクターが含まれるようになりました。",
-                                                                     "zh":  "自动更新：现已包含 GTA 5 菜单文件和最新版 GSC 注入器。",
-                                                                     "ko":  "자동 업데이트에 이제 GTA 5 메뉴 파일과 최신 버전의 GSC 인젝터가 포함됩니다.",
-                                                                     "nl":  "Automatische update: de GTA 5-menubestanden en de nieuwste versie van de GSC-injector worden nu meegeleverd."
-                                                                 }
-                                                    }
-                                                ],
-                                      "added":  [
-
-                                                ]
-                                  }
                     }
                 ],
     "package":  "update.zip",
-    "size":  55247299
+    "size":  55254717
 }
