@@ -1,5 +1,5 @@
 {
-    "version":  "1.038",
+    "version":  "1.039",
     "support":  [
                     "Microsoft Store",
                     "Steam",
@@ -7,188 +7,10 @@
                 ],
     "notes":  {
                   "fixed":  [
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Darstellung verbessert: Menü-Knöpfe erscheinen jetzt überall in deiner Sprache (vorher teils auf Französisch). Das Hilfe-Fenster wurde überarbeitet – Text lässt sich markieren und kopieren – und kleinere Anzeigefehler wurden behoben.",
-                                                 "en":  "Display improved: menu buttons now appear in your language everywhere (previously partly in French). The help window was reworked – text can be selected and copied – and small display glitches were fixed.",
-                                                 "es":  "Presentación mejorada: los botones de menú ahora aparecen en tu idioma en todas partes (antes en parte en francés). Se rediseñó la ventana de ayuda – el texto se puede seleccionar y copiar – y se corrigieron pequeños fallos visuales.",
-                                                 "fr":  "Affichage amélioré : les boutons de menu apparaissent désormais partout dans ta langue (auparavant en partie en français). La fenêtre d\u0027aide a été retravaillée – le texte peut être sélectionné et copié – et de petits défauts d\u0027affichage ont été corrigés.",
-                                                 "pt":  "Apresentação melhorada: os botões de menu agora aparecem no teu idioma em todo o lado (antes em parte em francês). A janela de ajuda foi reformulada – o texto pode ser selecionado e copiado – e pequenos erros de exibição foram corrigidos.",
-                                                 "it":  "Visualizzazione migliorata: i pulsanti dei menu ora appaiono nella tua lingua ovunque (prima in parte in francese). La finestra di aiuto è stata rielaborata – il testo può essere selezionato e copiato – e sono stati corretti piccoli difetti di visualizzazione.",
-                                                 "ru":  "Улучшено отображение: кнопки меню теперь везде на вашем языке (раньше частично на французском). Окно помощи переработано – текст можно выделять и копировать – и исправлены мелкие визуальные ошибки.",
-                                                 "tr":  "Görünüm iyileştirildi: menü düğmeleri artık her yerde kendi dilinizde görünüyor (önceden kısmen Fransızcaydı). Yardım penceresi yenilendi – metin seçilip kopyalanabiliyor – ve küçük görüntü hataları giderildi.",
-                                                 "pl":  "Ulepszony wygląd: przyciski menu są teraz wszędzie w Twoim języku (wcześniej częściowo po francusku). Okno pomocy zostało przebudowane – tekst można zaznaczać i kopiować – oraz naprawiono drobne błędy wyświetlania.",
-                                                 "ja":  "表示を改善：メニューのボタンがすべてお使いの言語で表示されるようになりました（以前は一部フランス語でした）。ヘルプ画面を刷新し、テキストを選択してコピーできるようになり、細かな表示の不具合も修正しました。",
-                                                 "zh":  "显示优化：菜单按钮现在在各处都以你的语言显示（之前部分为法语）。帮助窗口已改进——文本可以选中并复制——并修复了一些小的显示问题。",
-                                                 "ko":  "표시 개선: 메뉴 버튼이 이제 모든 곳에서 사용자의 언어로 표시됩니다(이전에는 일부 프랑스어). 도움말 창을 개선하여 텍스트를 선택하고 복사할 수 있으며, 사소한 표시 오류도 수정했습니다.",
-                                                 "nl":  "Weergave verbeterd: menuknoppen verschijnen nu overal in jouw taal (voorheen deels in het Frans). Het hulpvenster is vernieuwd – tekst kan worden geselecteerd en gekopieerd – en kleine weergavefouten zijn opgelost."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Hilfe-Fenster: Die häufigen Fragen erscheinen jetzt in deiner Sprache, lassen sich ein- und ausklappen, und es gibt mehr fertige Fragen.",
-                                                 "en":  "Help window: the common questions now appear in your language, can be collapsed and expanded, and there are more ready-made questions.",
-                                                 "es":  "Ventana de ayuda: las preguntas frecuentes ahora aparecen en tu idioma, se pueden plegar y desplegar, y hay más preguntas listas.",
-                                                 "fr":  "Fenêtre d\u0027aide : les questions fréquentes apparaissent maintenant dans ta langue, peuvent être repliées et dépliées, et il y a plus de questions prêtes.",
-                                                 "pt":  "Janela de ajuda: as perguntas frequentes aparecem agora no teu idioma, podem ser recolhidas e expandidas, e há mais perguntas prontas.",
-                                                 "it":  "Finestra di aiuto: le domande frequenti ora compaiono nella tua lingua, si possono comprimere ed espandere, e ci sono più domande pronte.",
-                                                 "ru":  "Окно помощи: частые вопросы теперь на вашем языке, их можно сворачивать и разворачивать, и добавлено больше готовых вопросов.",
-                                                 "tr":  "Yardım penceresi: sık sorulan sorular artık kendi dilinde görünür, açılıp kapatılabilir ve daha fazla hazır soru var.",
-                                                 "pl":  "Okno pomocy: częste pytania pojawiają się teraz w Twoim języku, można je zwijać i rozwijać, oraz jest więcej gotowych pytań.",
-                                                 "ja":  "ヘルプ画面：よくある質問が自分の言語で表示され、折りたたみ/展開ができ、用意された質問が増えました。",
-                                                 "zh":  "帮助窗口：常见问题现在以你的语言显示，可折叠和展开，并且有更多现成的问题。",
-                                                 "ko":  "도움말 창: 자주 묻는 질문이 이제 사용 언어로 표시되고 접고 펼칠 수 있으며, 준비된 질문이 더 많아졌습니다.",
-                                                 "nl":  "Hulpvenster: de veelgestelde vragen verschijnen nu in jouw taal, kunnen worden in- en uitgeklapt, en er zijn meer kant-en-klare vragen."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Mehr Komfort auf der BO2-PC-Seite: Sobald die Verbindung zu BO2 getrennt wird, wird die geladene Mod automatisch entladen – so ist beim nächsten Verbinden alles sauber.",
-                                                 "en":  "More convenient on the BO2 PC page: as soon as the connection to BO2 is lost, the loaded mod is unloaded automatically – so everything is clean the next time you connect.",
-                                                 "es":  "Más cómodo en la página de BO2 PC: en cuanto se pierde la conexión con BO2, la mod cargada se descarga automáticamente, así todo está limpio la próxima vez que conectes.",
-                                                 "fr":  "Plus pratique sur la page BO2 PC : dès que la connexion à BO2 est perdue, le mod chargé se décharge automatiquement – tout est donc propre à la prochaine connexion.",
-                                                 "pt":  "Mais prático na página BO2 PC: assim que a ligação ao BO2 é perdida, a mod carregada é descarregada automaticamente – assim está tudo limpo na próxima ligação.",
-                                                 "it":  "Più comodo nella pagina BO2 PC: appena la connessione a BO2 si interrompe, la mod caricata viene scaricata automaticamente, così è tutto pulito al collegamento successivo.",
-                                                 "ru":  "Удобнее на странице BO2 PC: как только связь с BO2 теряется, загруженный мод автоматически выгружается — при следующем подключении всё чисто.",
-                                                 "tr":  "BO2 PC sayfasında daha kullanışlı: BO2 bağlantısı kesilir kesilmez yüklü mod otomatik olarak kaldırılır – böylece bir sonraki bağlantıda her şey temiz olur.",
-                                                 "pl":  "Wygodniej na stronie BO2 PC: gdy tylko połączenie z BO2 zostanie przerwane, załadowany mod jest automatycznie wyładowywany – dzięki temu przy następnym połączeniu wszystko jest czyste.",
-                                                 "ja":  "BO2 PCページがより快適に：BO2との接続が切れると、読み込まれたModが自動的にアンロードされます。次に接続するときはクリーンな状態です。",
-                                                 "zh":  "BO2 PC 页面更顺手：一旦与 BO2 的连接断开，已加载的 Mod 会自动卸载——下次连接时一切都是干净的。",
-                                                 "ko":  "BO2 PC 페이지가 더 편리해졌습니다: BO2 연결이 끊기면 로드된 모드가 자동으로 언로드됩니다 – 다음에 연결할 때 깔끔한 상태가 됩니다.",
-                                                 "nl":  "Handiger op de BO2-pc-pagina: zodra de verbinding met BO2 wegvalt, wordt de geladen mod automatisch ontladen – zo is alles schoon bij de volgende verbinding."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Die häufigen Fragen im Hilfe-Fenster wurden stark erweitert und halten sich jetzt automatisch aktuell – häufige Kundenfragen kommen mit der Zeit von selbst dazu, in deiner Sprache.",
-                                                 "en":  "The common questions in the help window have been greatly expanded and now stay up to date automatically – frequent customer questions are added over time, in your language.",
-                                                 "es":  "Las preguntas frecuentes de la ventana de ayuda se ampliaron mucho y ahora se mantienen actualizadas solas: las preguntas habituales de los clientes se añaden con el tiempo, en tu idioma.",
-                                                 "fr":  "Les questions fréquentes de la fenêtre d\u0027aide ont été largement enrichies et se tiennent désormais à jour automatiquement – les questions fréquentes des clients s\u0027ajoutent avec le temps, dans ta langue.",
-                                                 "pt":  "As perguntas frequentes na janela de ajuda foram muito ampliadas e agora mantêm-se atualizadas sozinhas – as perguntas frequentes dos clientes são adicionadas com o tempo, no teu idioma.",
-                                                 "it":  "Le domande frequenti nella finestra di aiuto sono state molto ampliate e ora si tengono aggiornate da sole: le domande frequenti dei clienti si aggiungono col tempo, nella tua lingua.",
-                                                 "ru":  "Частые вопросы в окне помощи значительно расширены и теперь обновляются сами — частые вопросы клиентов добавляются со временем, на вашем языке.",
-                                                 "tr":  "Yardım penceresindeki sık sorulan sorular büyük ölçüde genişletildi ve artık kendiliğinden güncel kalıyor – sık gelen müşteri soruları zamanla kendi dilinde eklenir.",
-                                                 "pl":  "Częste pytania w oknie pomocy zostały mocno rozszerzone i teraz same są aktualne – częste pytania klientów dochodzą z czasem, w Twoim języku.",
-                                                 "ja":  "ヘルプ画面のよくある質問が大幅に増え、自動で最新に保たれるようになりました。よく聞かれる質問が時間とともに自動で追加されます（あなたの言語で）。",
-                                                 "zh":  "帮助窗口的常见问题大幅扩充，并会自动保持最新——常见的客户问题会随着时间自动加入，以你的语言显示。",
-                                                 "ko":  "도움말 창의 자주 묻는 질문이 크게 늘었고 이제 자동으로 최신 상태를 유지합니다 – 자주 들어오는 고객 질문이 시간이 지나며 자동으로 추가됩니다(사용 언어로).",
-                                                 "nl":  "De veelgestelde vragen in het hulpvenster zijn flink uitgebreid en blijven nu automatisch actueel – veelgestelde klantvragen komen er na verloop van tijd vanzelf bij, in jouw taal."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Aus „Hilfe“ wird „Support“: Button und Reiter heißen jetzt „Support“, das Fenster „MAGMAR Support Chat“. Außerdem erscheinen die häufigen Fragen jetzt sofort in deiner Sprache.",
-                                                 "en":  "“Help” is now “Support”: the button and tab are called “Support”, and the window is “MAGMAR Support Chat”. The common questions now also appear in your language right away.",
-                                                 "es":  "“Ayuda” ahora es “Soporte”: el botón y la pestaña se llaman “Soporte” y la ventana “MAGMAR Chat de Soporte”. Además, las preguntas frecuentes aparecen enseguida en tu idioma.",
-                                                 "fr":  "« Aide » devient « Support » : le bouton et l’onglet s’appellent « Support » et la fenêtre « MAGMAR Chat de support ». De plus, les questions fréquentes s’affichent tout de suite dans ta langue.",
-                                                 "pt":  "“Ajuda” passa a “Suporte”: o botão e o separador chamam-se “Suporte” e a janela “MAGMAR Chat de Suporte”. Além disso, as perguntas frequentes aparecem logo no teu idioma.",
-                                                 "it":  "“Aiuto” diventa “Supporto”: il pulsante e la scheda si chiamano “Supporto” e la finestra “MAGMAR Chat di Supporto”. Inoltre le domande frequenti compaiono subito nella tua lingua.",
-                                                 "ru":  "«Помощь» теперь «Поддержка»: кнопка и вкладка называются «Поддержка», а окно — «MAGMAR Чат поддержки». К тому же частые вопросы сразу отображаются на вашем языке.",
-                                                 "tr":  "“Yardım” artık “Destek”: düğme ve sekme “Destek” oldu, pencere ise “MAGMAR Destek Sohbeti”. Ayrıca sık sorulan sorular artık hemen kendi dilinde görünür.",
-                                                 "pl":  "„Pomoc“ to teraz „Wsparcie“: przycisk i zakładka nazywają się „Wsparcie“, a okno „MAGMAR Czat wsparcia“. Poza tym częste pytania pojawiają się od razu w Twoim języku.",
-                                                 "ja":  "「ヘルプ」は「サポート」になりました：ボタンとタブは「サポート」、ウィンドウは「MAGMAR サポートチャット」です。さらに、よくある質問がすぐにあなたの言語で表示されます。",
-                                                 "zh":  "“帮助”现在叫“客服”：按钮和标签改为“客服”，窗口为“MAGMAR 客服聊天”。此外，常见问题现在会立即以你的语言显示。",
-                                                 "ko":  "“도움말”이 “지원”으로 바뀝니다: 버튼과 탭이 “지원”으로, 창은 “MAGMAR 지원 채팅”으로 표시됩니다. 또한 자주 묻는 질문이 이제 바로 사용 언어로 나타납니다.",
-                                                 "nl":  "„Hulp“ heet nu „Support“: de knop en het tabblad heten „Support“ en het venster „MAGMAR Support Chat“. Bovendien verschijnen de veelgestelde vragen nu meteen in jouw taal."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Support-Chat: Mit Minimieren (—) klappt das Fenster in den Support-Button ein – der Chat bleibt aktiv (das Badge zeigt einen aktiven Chat und neue Nachrichten). Mit × wird der Chat gelöscht; läuft gerade ein Ticket, kommt vorher eine Sicherheitsabfrage.",
-                                                 "en":  "Support chat: Minimize (—) tucks the window into the Support button – the chat stays active (the badge shows an active chat and new messages). × deletes the chat; if a ticket is running, you get a confirmation first.",
-                                                 "es":  "Chat de soporte: Minimizar (—) pliega la ventana en el botón de Soporte – el chat sigue activo (el distintivo muestra un chat activo y mensajes nuevos). × borra el chat; si hay un ticket en curso, primero se pide confirmación.",
-                                                 "fr":  "Chat de support : Réduire (—) range la fenêtre dans le bouton Support – le chat reste actif (le badge indique un chat actif et de nouveaux messages). × supprime le chat ; si un ticket est en cours, une confirmation est demandée d\u0027abord.",
-                                                 "pt":  "Chat de suporte: Minimizar (—) recolhe a janela no botão de Suporte – o chat continua ativo (o selo mostra um chat ativo e novas mensagens). × apaga o chat; se houver um ticket em curso, primeiro há uma confirmação.",
-                                                 "it":  "Chat di supporto: Riduci a icona (—) ripiega la finestra nel pulsante Supporto – la chat resta attiva (il badge mostra una chat attiva e nuovi messaggi). × elimina la chat; se c\u0027è un ticket in corso, prima viene chiesta una conferma.",
-                                                 "ru":  "Чат поддержки: Свернуть (—) убирает окно в кнопку «Поддержка» – чат остаётся активным (значок показывает активный чат и новые сообщения). × удаляет чат; если идёт тикет, сначала запрашивается подтверждение.",
-                                                 "tr":  "Destek sohbeti: Küçült (—) pencereyi Destek düğmesine katlar – sohbet aktif kalır (rozet aktif sohbeti ve yeni mesajları gösterir). × sohbeti siler; bir ticket devam ediyorsa önce onay sorulur.",
-                                                 "pl":  "Czat wsparcia: Minimalizuj (—) zwija okno do przycisku Wsparcie – czat pozostaje aktywny (odznaka pokazuje aktywny czat i nowe wiadomości). × usuwa czat; jeśli trwa zgłoszenie, najpierw pojawia się potwierdzenie.",
-                                                 "ja":  "サポートチャット：最小化（—）でウィンドウをサポートボタンに収納します。チャットは有効なままです（バッジがアクティブなチャットと新着メッセージを表示）。×でチャットを削除します。チケットが進行中の場合は、先に確認が表示されます。",
-                                                 "zh":  "客服聊天：点击最小化（—）会把窗口收进客服按钮——聊天保持进行中（徽标会显示进行中的聊天和新消息）。× 会删除聊天；如果有进行中的工单，会先弹出确认。",
-                                                 "ko":  "지원 채팅: 최소화(—)를 누르면 창이 지원 버튼으로 접힙니다 – 채팅은 계속 활성 상태입니다(배지가 활성 채팅과 새 메시지를 표시). ×는 채팅을 삭제합니다. 진행 중인 티켓이 있으면 먼저 확인을 묻습니다.",
-                                                 "nl":  "Support-chat: Met Minimaliseren (—) klapt het venster in de Support-knop – de chat blijft actief (de badge toont een actieve chat en nieuwe berichten). Met × wordt de chat verwijderd; loopt er een ticket, dan komt er eerst een bevestiging."
-                                             }
-                                }
+
                             ],
                   "added":  [
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Neuer „Hilfe\"-Knopf: Bei Problemen kannst du jetzt direkt im Tool mit dem Hilfe-Assistenten chatten – mit häufigen Fragen, Schritt-für-Schritt-Hilfe und einem Ticket an MAGMAR, falls nichts hilft.",
-                                                 "en":  "New Help button: when you have a problem you can now chat with the help assistant right inside the tool – with common questions, step-by-step help and a ticket to MAGMAR if nothing helps.",
-                                                 "es":  "Nuevo botón de Ayuda: ahora puedes chatear con el asistente de ayuda dentro de la herramienta cuando tengas un problema – con preguntas frecuentes, ayuda paso a paso y un ticket a MAGMAR si nada funciona.",
-                                                 "fr":  "Nouveau bouton Aide : en cas de problème, tu peux maintenant discuter avec l\u0027assistant d\u0027aide directement dans l\u0027outil – questions fréquentes, aide pas à pas et un ticket à MAGMAR si rien ne marche.",
-                                                 "pt":  "Novo botão de Ajuda: quando tiver um problema, agora pode conversar com o assistente de ajuda dentro da ferramenta – com perguntas frequentes, ajuda passo a passo e um ticket para a MAGMAR se nada resolver.",
-                                                 "it":  "Nuovo pulsante Aiuto: in caso di problemi ora puoi chattare con l\u0027assistente di aiuto direttamente nello strumento – con domande frequenti, aiuto passo passo e un ticket a MAGMAR se niente funziona.",
-                                                 "ru":  "Новая кнопка «Помощь»: при проблеме теперь можно прямо в инструменте пообщаться с помощником — частые вопросы, пошаговая помощь и тикет в MAGMAR, если ничего не помогает.",
-                                                 "tr":  "Yeni Yardım düğmesi: bir sorun olduğunda artık araç içinde yardım asistanıyla sohbet edebilirsin – sık sorulanlar, adım adım yardım ve hiçbir şey işe yaramazsa MAGMAR\u0027a ticket.",
-                                                 "pl":  "Nowy przycisk Pomoc: w razie problemu możesz teraz rozmawiać z asystentem pomocy bezpośrednio w narzędziu – częste pytania, pomoc krok po kroku i zgłoszenie do MAGMAR, jeśli nic nie pomaga.",
-                                                 "ja":  "新しい「ヘルプ」ボタン：問題があるときツール内でヘルプアシスタントとチャットできます – よくある質問、手順ごとのヘルプ、解決しない場合はMAGMARへのチケット。",
-                                                 "zh":  "新增“帮助”按钮：遇到问题时，现在可以直接在工具内与帮助助手聊天——包含常见问题、逐步帮助，若仍无法解决可向 MAGMAR 提交工单。",
-                                                 "ko":  "새 \u0027도움말\u0027 버튼: 문제가 있을 때 이제 도구 안에서 도움말 어시스턴트와 채팅할 수 있습니다 – 자주 묻는 질문, 단계별 도움말, 해결되지 않으면 MAGMAR에 티켓.",
-                                                 "nl":  "Nieuwe Hulp-knop: bij een probleem kun je nu direct in de tool chatten met de hulp-assistent – met veelgestelde vragen, stapsgewijze hulp en een ticket naar MAGMAR als niets helpt."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Sprache und Hilfe schon im Anmeldefenster: Du kannst deine Sprache direkt beim Start wählen und bei Anmelde-Problemen sofort die Hilfe öffnen.",
-                                                 "en":  "Language and help right on the login screen: pick your language at startup and open the help instantly if you have login problems.",
-                                                 "es":  "Idioma y ayuda ya en la pantalla de inicio de sesión: elige tu idioma al arrancar y abre la ayuda al instante si tienes problemas de acceso.",
-                                                 "fr":  "Langue et aide dès l\u0027écran de connexion : choisis ta langue au démarrage et ouvre l\u0027aide immédiatement en cas de problème de connexion.",
-                                                 "pt":  "Idioma e ajuda já na tela de login: escolha o seu idioma ao iniciar e abra a ajuda na hora se tiver problemas de acesso.",
-                                                 "it":  "Lingua e aiuto già nella schermata di accesso: scegli la lingua all\u0027avvio e apri subito l\u0027aiuto se hai problemi di accesso.",
-                                                 "ru":  "Язык и помощь прямо на экране входа: выбирайте язык при запуске и сразу открывайте помощь при проблемах со входом.",
-                                                 "tr":  "Dil ve yardım artık giriş ekranında: başlangıçta dilini seç ve giriş sorununda yardımı hemen aç.",
-                                                 "pl":  "Język i pomoc już na ekranie logowania: wybierz język przy starcie i od razu otwórz pomoc, gdy masz problem z logowaniem.",
-                                                 "ja":  "ログイン画面で言語とヘルプを利用可能：起動時に言語を選べ、ログインで困ったらすぐヘルプを開けます。",
-                                                 "zh":  "登录界面即可选择语言和帮助：启动时选择语言，登录遇到问题可立即打开帮助。",
-                                                 "ko":  "로그인 화면에서 바로 언어와 도움말: 시작할 때 언어를 선택하고 로그인 문제 시 즉시 도움말을 열 수 있습니다.",
-                                                 "nl":  "Taal en hulp al op het inlogscherm: kies je taal bij het starten en open direct de hulp bij inlogproblemen."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Bei jedem Menü siehst du jetzt die passende Firmware (PS4/PS5). GTA 6: Menüs aktualisiert und neuer MarioLoader für PC-Mods – beim MarioLoader wählst du dein B33-Menü dazu, das Tool sendet beides automatisch nacheinander.",
-                                                 "en":  "Every menu now shows the matching firmware (PS4/PS5). GTA 6: menus updated and a new MarioLoader for PC mods – with MarioLoader you also pick your B33 menu, and the tool sends both automatically one after another.",
-                                                 "es":  "Cada menú muestra ahora el firmware adecuado (PS4/PS5). GTA 6: menús actualizados y nuevo MarioLoader para mods de PC – con MarioLoader eliges también tu menú B33 y la herramienta envía ambos automáticamente, uno tras otro.",
-                                                 "fr":  "Chaque menu affiche maintenant le firmware correspondant (PS4/PS5). GTA 6 : menus mis à jour et nouveau MarioLoader pour les mods PC – avec MarioLoader tu choisis aussi ton menu B33, et l\u0027outil envoie les deux automatiquement l\u0027un après l\u0027autre.",
-                                                 "pt":  "Cada menu agora mostra o firmware correspondente (PS4/PS5). GTA 6: menus atualizados e novo MarioLoader para mods de PC – com o MarioLoader você também escolhe o seu menu B33, e a ferramenta envia os dois automaticamente, um após o outro.",
-                                                 "it":  "Ogni menu mostra ora il firmware corrispondente (PS4/PS5). GTA 6: menu aggiornati e nuovo MarioLoader per le mod PC – con MarioLoader scegli anche il tuo menu B33 e lo strumento invia entrambi automaticamente uno dopo l\u0027altro.",
-                                                 "ru":  "У каждого меню теперь показана подходящая прошивка (PS4/PS5). GTA 6: меню обновлены и новый MarioLoader для ПК-модов — с MarioLoader вы также выбираете меню B33, и инструмент отправляет оба автоматически, одно за другим.",
-                                                 "tr":  "Artık her menüde uygun firmware görünüyor (PS4/PS5). GTA 6: menüler güncellendi ve PC modları için yeni MarioLoader – MarioLoader\u0027da B33 menünü de seçersin, araç ikisini otomatik olarak arka arkaya gönderir.",
-                                                 "pl":  "Przy każdym menu widzisz teraz pasujący firmware (PS4/PS5). GTA 6: menu zaktualizowane i nowy MarioLoader do modów PC – przy MarioLoaderze wybierasz też swoje menu B33, a narzędzie wysyła oba automatycznie, jedno po drugim.",
-                                                 "ja":  "各メニューに対応ファームウェア（PS4/PS5）が表示されます。GTA 6：メニューを更新し、PC Mod用の新しいMarioLoaderを追加 – MarioLoaderではB33メニューも選べ、ツールが両方を自動で順番に送信します。",
-                                                 "zh":  "现在每个菜单都会显示对应的固件（PS4/PS5）。GTA 6：菜单已更新，并新增用于 PC 模组的 MarioLoader —— 选择 MarioLoader 时可一并选择你的 B33 菜单，工具会自动依次发送两者。",
-                                                 "ko":  "이제 각 메뉴에 해당 펌웨어(PS4/PS5)가 표시됩니다. GTA 6: 메뉴 업데이트 및 PC 모드용 새 MarioLoader – MarioLoader에서 B33 메뉴도 함께 선택하면 도구가 둘을 자동으로 차례대로 전송합니다.",
-                                                 "nl":  "Bij elk menu zie je nu de bijpassende firmware (PS4/PS5). GTA 6: menu\u0027s bijgewerkt en een nieuwe MarioLoader voor pc-mods – bij MarioLoader kies je ook je B33-menu en de tool stuurt beide automatisch na elkaar."
-                                             }
-                                },
-                                {
-                                    "platform":  "",
-                                    "text":  {
-                                                 "de":  "Neu: Der Hilfe-Chat ist jetzt ein echter Live-Chat mit MAGMAR – gib einen Namen ein, schreib direkt mit MAGMAR hin und her und beende den Chat, wenn dein Problem gelöst ist. Am Hilfe-Knopf erscheint ein Zeichen, sobald eine Antwort da ist.",
-                                                 "en":  "New: The help chat is now a real live chat with MAGMAR – enter a name, message back and forth with MAGMAR directly, and end the chat once your problem is solved. A marker appears on the Help button when a reply arrives.",
-                                                 "es":  "Nuevo: el chat de ayuda ahora es un chat en vivo con MAGMAR: escribe un nombre, habla directamente con MAGMAR y cierra el chat cuando se resuelva tu problema. Aparece una marca en el botón de Ayuda cuando llega una respuesta.",
-                                                 "fr":  "Nouveau : l\u0027aide est maintenant un vrai chat en direct avec MAGMAR – indique un nom, discute directement avec MAGMAR et termine le chat quand ton problème est résolu. Un repère apparaît sur le bouton Aide quand une réponse arrive.",
-                                                 "pt":  "Novo: o chat de ajuda agora é um chat ao vivo com a MAGMAR – escreve um nome, fala diretamente com a MAGMAR e encerra o chat quando o problema estiver resolvido. Aparece uma marca no botão de Ajuda quando chega uma resposta.",
-                                                 "it":  "Nuovo: la chat di aiuto ora è una chat dal vivo con MAGMAR – inserisci un nome, scrivi direttamente con MAGMAR e chiudi la chat quando il problema è risolto. Sul pulsante Aiuto appare un segno quando arriva una risposta.",
-                                                 "ru":  "Новое: чат помощи теперь живой чат с MAGMAR — укажите имя, общайтесь напрямую с MAGMAR и завершайте чат, когда проблема решена. На кнопке помощи появляется значок, когда приходит ответ.",
-                                                 "tr":  "Yeni: Yardım sohbeti artık MAGMAR ile canlı sohbet – bir ad gir, doğrudan MAGMAR ile yazış ve sorunun çözülünce sohbeti bitir. Yanıt geldiğinde Yardım düğmesinde bir işaret belirir.",
-                                                 "pl":  "Nowość: czat pomocy to teraz czat na żywo z MAGMAR – podaj imię, pisz bezpośrednio z MAGMAR i zakończ czat, gdy problem zostanie rozwiązany. Na przycisku Pomoc pojawia się znak, gdy nadejdzie odpowiedź.",
-                                                 "ja":  "新機能：ヘルプチャットがMAGMARとのライブチャットになりました。名前を入力してMAGMARと直接やり取りし、問題が解決したらチャットを終了できます。返信が来るとヘルプボタンに印が表示されます。",
-                                                 "zh":  "新功能：帮助聊天现在是与 MAGMAR 的实时聊天——输入名字，直接与 MAGMAR 来回沟通，问题解决后结束聊天。有回复时，帮助按钮上会显示标记。",
-                                                 "ko":  "새 기능: 도움말 채팅이 이제 MAGMAR와의 실시간 채팅입니다. 이름을 입력하고 MAGMAR와 직접 대화하며, 문제가 해결되면 채팅을 종료하세요. 답변이 오면 도움말 버튼에 표시가 나타납니다.",
-                                                 "nl":  "Nieuw: de hulpchat is nu een live chat met MAGMAR – vul een naam in, chat rechtstreeks met MAGMAR en beëindig de chat als je probleem is opgelost. Op de Hulp-knop verschijnt een teken wanneer er een antwoord is."
-                                             }
-                                }
+
                             ]
               },
     "history":  [
@@ -764,5 +586,5 @@
                     }
                 ],
     "package":  "update.zip",
-    "size":  59826290
+    "size":  59826291
 }
